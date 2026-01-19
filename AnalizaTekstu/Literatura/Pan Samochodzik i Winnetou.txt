@@ -1,0 +1,4179 @@
+UUK Quality Books
+
+Background color: black <javascript:cb();> white <javascript:cw();>
+Font family: Tahoma <javascript:setcz(1);> Georgia
+<javascript:setcz(2);> Times <javascript:setcz(3);>
+
+------------------------------------------------------------------------
+
+Zbigniew Nienacki
+
+Pan Samochodzik i Winnetou
+
+ 
+
+------------------------------------------------------------------------
+
+
+  Spis treści
+
+•	/Do Czytelników/ <#ch1>
+•	ROZDZIAŁ PIERWSZY <#ch2>
+•	ROZDZIAŁ DRUGI <#ch3>
+•	ROZDZIAŁ TRZECI <#ch4>
+•	ROZDZIAŁ CZWARTY <#ch5>
+•	ROZDZIAŁ PIĄTY <#ch6>
+•	ROZDZIAŁ SZÓSTY <#ch7>
+•	ROZDZIAŁ SIÓDMY <#ch8>
+•	ROZDZIAŁ ÓSMY <#ch9>
+•	ROZDZIAŁ DZIEWIĄTY <#ch10>
+•	ROZDZIAŁ DZIESIĄTY <#ch11>
+•	ROZDZIAŁ JEDENASTY <#ch12>
+•	ROZDZIAŁ DWUNASTY <#ch13>
+•	ROZDZIAŁ TRZYNASTY <#ch14>
+•	ROZDZIAŁ CZTERNASTY <#ch15>
+•	ROZDZIAŁ PIĘTNASTY <#ch16>
+•	ROZDZIAŁ SZESNASTY <#ch17>
+•	ROZDZIAŁ SIEDEMNASTY <#ch18>
+•	ROZDZIAŁ OSIEMNASTY <#ch19>
+
+ 
+
+------------------------------------------------------------------------
+
+
+    /Do Czytelników/ [top] <#toc>
+
+//
+
+/ /
+
+/Do napisania tej książki skłoniły mnie namowy przyjaciół i młodych
+czytelników, którzy odwiedzając moje domostwo w Jerzwałdzie na
+Mazurach z troską zastanawiali się nad przyszłością Pojezierza
+Mazurskiego. Niewątpliwie bowiem traci ono swoje niepowtarzalne
+piękno na skutek zabudowania brzegów ośrodkami wczasowymi./
+
+/Pisząc tę książkę dałem się wziąć na lep pochlebstw, że jestem niejako
+predysponowany do podjęcia tego tematu, gdyż łączę w sobie dwie
+postawy: turysty-wodniaka, buszującego po jeziorach, i zarazem
+kogoś, kto mieszka tam na stałe. Widzę, jak mechaniczne piły obalają
+dwusetletnie sosny i buki, obserwuję z roku na rok zwiększającą się
+inwazję turystów, a biały żagiel mojego jachtu pozostaje na
+jeziorach aż do późnej jesieni; gdy pustoszeją akweny, na brzegach
+pozostają tylko sterty śmieci, butelek i opakowań, fale zaś kołyszą
+smugi rozlanej oliwy z silników motorówek i ślizgaczy./
+
+/Mogłem opisać w tej książce konkretne miejscowości i jeziora,
+wymienić z nazwy ośrodki wczasowe, których urządzenie i sposób
+użytkowania godne są największego potępienia. Wymyśliłem jednak ów
+Złoty Róg, Oślą Łąkę i Jezioro Zmierzchun, aby wielu mogło się w tej
+książce odnaleźć i zrozumieć swą winę./
+
+/Początkowo książka ta miała być pastiszem, naśladownictwem
+literackiej powieści indiańskiej i przygodowej. Czytelnicy i
+wielbiciele tego gatunku zapewne odnajdą u mnie jakby echo swoich
+lektur, strzępy i zbitki znanych im skądinąd sytuacji./
+
+/Ale w miarą tworzenia forma wymknęła się spod mojej kontroli,
+angażując mnie bardziej, niż się tego mogłem spodziewać.
+Oczywiście, brzmią w tej książce echa wspomnianych lektur, lecz już
+bez tej zamierzonej lekkiej drwiny. Albowiem odzywają się one w
+każdym z nas, gdy znajdzie się twarzą w twarz z niekłamaną
+przyrodą. Przypominają się wtedy historie o Winnetou i tropicielach
+śladów, o włóczęgach, trampach i wspaniałych żeglarzach. Na czas
+urlopu, oderwany od swych codziennych zajęć, niemal każdy turysta
+rozstawiający nad brzegiem jeziora płócienny „wigwam” zaczyna
+identyfikować się z idolami swojej młodości. Podnosząc żagiel na
+ukochanej mini-łajbie rusza, albo odkryć nieznany ląd i spotkać
+prawdziwą przygodę./
+
+/Żyje we mnie nadzieja, że podobnie jak oglądam młodych harcerzy z
+białymi sznurami, pilnujących porządku na ulicach naszych miast,
+zobaczę w przyszłości specjalnie przeszkolone zastępy i drużyny,
+zajmujące się ochroną przyrody, strzegące latem rezerwatów przed
+wandalizmem. Może zdarzy mi się spotkać w lasach patrole harcerskie
+z emblematami „Straż Ochrony Przyrody”, wdrażające niesfornych
+turystów w zasady przepisów o ochronie środowiska naturalnego.
+Komu bowiem jak nie ludziom młodym musi zależeć na tym, aby
+pozostało dla nich to, co było jeszcze i naszym udziałem — piękno i
+urok polskich jezior i lasów./
+
+/Ale powieść ta nie jest adresowana jedynie do młodzieży. Starałem
+się nadać jej taką formę, aby odrobinę zadowolenia znalazł w niej i
+czytelnik starszy. To my, dorośli, ponosimy odpowiedzialność za owe
+połacie obalonych starodrzewów, za zniszczone brzegi jezior, za
+smugi oliwy na wodach Pojezierza Mazurskiego. Będę szczęśliwy, jeśli
+ktoś z Was wstrzyma się wiosną z zerwaniem konwalii majowej, a
+któryś z kierowników ośrodka wczasowego zdejmie z drzew leśnych tuby
+gigantofonów. Albowiem ambicją chyba każdego pisarza jest nie tylko
+ukazywać złożoność spraw, bawić i uczyć, ale także i kształtować
+obyczaje./
+
+ 
+
+/Zbigniew Nienacki
+Jerzwałd , luty 1974 r./
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ PIERWSZY [top] <#toc>
+
+KTO DEWASTUJE RUINY ZAMKU? • ZŁOTY RÓG • OSIEM STOPNI W SKALI BEAUFORTA
+• DWA KLANY WODNIAKÓW • W OPARACH DYMU I W PIEKLE HAŁASU • JAK WYGLĄDA
+KRWAWA MARY? • ZAMACH NA WOLNOŚĆ • TAJEMNICZY ŻEGLARZ • „MOBY DICK” I
+„SWALLOW” • ZWYCIĘSTWO LATAJĄCEGO HOLENDRA • DZIWY W KAWIARNI •
+ZAGŁUSZACZ RADIOODBIORNIKÓW • MILCZĄCY WILK, WINNETOU I MISS KAPITAN
+
+ 
+
+To miały być prawdziwe wakacje. Bez rozwiązywania zagadek
+historycznych, bez przygód i tropienia przestępców, godzących w
+skarby kultury narodowej. Zamierzałem wyjechać na Mazury i
+wypoczywać: pływać i opalać się w słońcu.
+
+Ale w przeddzień mego wyjazdu na urlop — a było to na początku lipca
+— doszła do naszego departamentu w Ministerstwie Kultury i Sztuki
+wiadomość, że pewien wielki zakład przemysłowy, posiadający swój
+ośrodek wypoczynkowy w miejscowości Złoty Róg nad jeziorem
+Zmierzchun, postanowił rozebrać znajdujący się nie opodal stary zamek
+i na jego miejscu zbudować klub-kawiarnię. W tej sytuacji dyrektor
+Marczak, któremu podlegały nie tylko muzea, lecz i sprawa ochrony
+zabytków, polecił mi, abym jadąc na wypoczynek, niejako po drodze,
+zbadał sprawę na miejscu. Nie pierwszy to bowiem już raz musieliśmy
+przeciwdziałać zamachom na zabytkowe budowle, które przeróżne
+instytucje próbowały rozbierać lub przerabiać bez zgody głównego
+lub wojewódzkiego konserwatora. Usiłowano je „unowocześnić”,
+przystosować do nowych potrzeb nie uwzględniając jednak, że w ten
+sposób tracą swój pierwotny historyczny charakter.
+
+Tak było i tym razem. Dlatego nie namyślając się wiele wyszukałem na
+mapie jezioro Zmierzchun — nigdy bowiem tam nie byłem — i zabrawszy
+z archiwum teczkę z dokumentacją dotyczącą zamku w Złotym Rogu,
+nazajutrz wczesnym rankiem wsiadłem w swój wehikuł i wyruszyłem w
+drogę.
+
+Dzień był słoneczny, ale niezwykle wietrzny. Na niebie nie było ani
+jednej chmurki, wiał jednak tak silny wiatr, że na otwartych
+przestrzeniach samochód nieomal spychało do rowu. Aby utrzymać
+właściwy kierunek, trzeba było nieustannie nadrabiać kierownicą,
+jechać wolno i ostrożnie.
+
+I dlatego dopiero po pięciu godzinach jazdy od Warszawy zobaczyłem
+drogowskaz z napisem /Złoty Róg — 10 kilometrów/. Strzałka
+wskazywała boczną, wąską, asfaltową drogę, prowadzącą w głąb
+wielkiego kompleksu leśnego. Skręciłem w nią i odtąd po obydwu
+stronach drogi rozciągały się lasy pełne cienistego buka. Aż do
+Złotego Rogu nie dostrzegłem żadnej wsi, żadnego osiedla —
+wymarzone okolice dla kogoś, kto szuka spokoju i samotności.
+
+Lecz oto las się nagle skończył. Ujrzałem ogromną toń jeziora aż
+białego od piany, którą niosły potężne, rozkołysane przez wiatr
+grzywacze. Po prawej stronie las ciągnął się nieprzerwaną ciemną
+linią aż po horyzont, gdzie jezioro zwężało się w przesmyk, łączący
+je z drugim, nieco większym, i trzecim — jeszcze większym jeziorem.
+Dalej, jak to widziałem z mapy, prowadził kanał, wiążący te trzy
+akweny z potężnym zbiornikiem Śniardw.
+
+Asfaltowa szosa skręcała na lewy, nie zalesiony brzeg i kończyła się
+ślepo przed bramą dużego ośrodka wypoczynkowego, usytuowanego na
+piaszczystym półwyspie. Już z daleka widać było dziesiątki
+brzydkich domków campingowych, a nie opodal półwyspu, na
+niewysokim wzgórzu obrośniętym starymi drzewami — wznosiły się
+brunatne ruiny starego zamku: na wpół zrujnowana wieża i kawałek
+ściany z oczodołami okien. Wzdłuż szosy, prowadzącej do ośrodka
+wypoczynkowego, tuż nad brzegiem jeziora rozciągało się
+kilkanaście zagród chłopskich i domów. Najpierw widoczne były
+kompleksy czerwonych dachów zabudowań nadleśnictwa Złoty Róg,
+potem zagrody chłopskie i drewniany długi hangar nad wodą, zapewne
+rybaczówka. Jeszcze dalej stał, zbudowany z prefabrykatów
+betonowych i szkła, pawilonik kawiarni gminnej spółdzielni oraz
+czerwony budynek poczty, sklep, szkoła podstawowa i remiza
+strażacka. Na końcu znajdował się ośrodek wypoczynkowy i tu się
+kończyła szosa, a za ośrodkiem, już w lesie, rozciągała się duża
+polana pełna różnokolorowych namiotów i cumujących przy brzegu
+żaglówek — zapewne pole namiotowe.
+
+Turyści zasiedlili chyba także maleńką wysepkę, znajdującą się na
+przedłużeniu półwyspu i stanowiącą jakby małą kropkę nad i, bo
+właśnie literę „i” przypominał półwysep, zajęty przez ośrodek
+wczasowy. Wokół wysepki kołysało się na falach kilkanaście
+motorówek, w zieleni drzew i krzaków prześwitywały płótna namiotów.
+
+Czułem się zmęczony podróżą i przed przystąpieniem do czynności
+służbowych — obejrzenia zamku i rozmowy z kierownictwem ośrodka —
+postanowiłem się pokrzepić szklanką czarnej kawy. Zatrzymałem więc
+wehikuł na małym parkingu przed kawiarnią, gdzie stało już kilka
+samochodów. Wysiadając z wehikułu, rozprostowując nogi i plecy —
+zobaczyłem, że od strony jeziora kawiarnia posiada bardzo ładny taras
+ze stolikami, a od tarasu schodzi w wodę drewniany pomost, przy
+którym po lewej stronie kołysało się na falach kilka żaglówek, a po
+prawej kilka motorówek i łodzi motorowych. To zapewne wichura
+szalejąca na jeziorze spędziła wodniaków do brzegów, jednych pod
+namioty, innych do kawiarni, gdzie mogli w zaciszu poczekać, aż
+wiatr przestanie dąć i uspokoją się fale. Nawet taras kawiarniany
+okazał się zupełnie pusty, nikt bowiem nie chciał się wystawiać na
+uderzenia wichury, która w porywach osiągała chyba siłę ośmiu stopni
+w skali Beauforta.
+
+Otworzyłem drzwi kawiarni i nieomal cofnąłem się. W twarz uderzyły
+mnie gęste kłęby dymu tytoniowego, a bębenki uszu boleśnie
+zareagowały na wrzask kilku grających radioodbiorników
+turystycznych. Dym potrafię znieść, ponieważ sam palę, lecz na hałas
+reaguję gwałtownie i boleśnie. Nie ma dla mnie nic bardziej
+nienawistnego niż widok młodzieńca czy dziewczyny idących po
+ulicach lub alei parkowej, na brzegu morskim czy nad jeziorem — z
+grającym aparatem tranzystorowym w ręku. Uważam za szczyt chamstwa
+i nietaktu, gdy ktoś z grającym aparatem wchodzi do publicznego
+lokalu i zmusza wszystkich do słuchania tego, czego on sam słucha.
+
+Ale tu nie miałem wyboru. Chciałem się napić kawy, więc musiałem wejść
+w dym i hałas. Z trudem — poprzez siną zasłonę tytoniowego smrodu —
+odkryłem pusty stolik w rogu sali. Poprosiłem kelnerkę o szklankę
+podwójnie wzmocnionej kawy i zamierzałem zaproponować otworzenie
+okna, ale pomyślałem, że na nic to się nie zda, ponieważ to wichura
+na dworze spowodowała, że okna zostały zamknięte, aby nie wyrwało
+ich z futryn. Innymi słowy, należało przypuszczać, że w bezwietrzny
+dzień w kawiarni jest znośne powietrze. Ale ten hałas? Tych kilka
+radioodbiorników — czy wyły tutaj każdego dnia? Pamiętając o
+motorówkach, które widziałem koło wyspy i przy pomoście kawiarni,
+pomyślałem, że w takim hałasie przenigdy nie chciałbym spędzić urlopu
+w Złotym Rogu. Załatwię sprawę starego zamku i odjadę stąd
+natychmiast tam, gdzie jeszcze można posłuchać szumu wiatru i
+bełkotu fal.
+
+Kawa okazała się nad wyraz dobra. Pijąc ją drobnymi łykami zacząłem
+bezwiednie rozglądać się po sali, próbując się zorientować, jakich
+to turystów i wczasowiczów zwabiają lasy i jeziora w Złotym Rogu.
+
+Od razu się rzucało w oczy, że klientela kawiarni dzieliła się jakby
+na dwie zasadnicze grupy. Po prawej stronie siedzieli chyba żeglarze,
+co poznawało się po białych kurtkach, brodatych twarzach,
+fantazyjnych kapeluszach. Po lewej zaś zajmowali stoliki
+motorowodniacy — w skórzanych kurtkach, w wybrudzonych smarami
+spodniach. Motorowodniaka poznać zresztą bardzo łatwo. Na naszych
+wodach rzadko spotkasz łódź z silnikiem typu „Johnson” lub
+„Merkury”. Przeważają hałaśliwe bzykacze-dwusuwy: warty, tummlery,
+D-6, moskwy, wichry. A jeszcze nie zdarzyło mi się spotkać
+dwusuwowego silnika, który pracowałby na wodzie bezbłędnie, nie
+zalewałaby mu się świeca, sprawnie działał iskrownik, nie zatykał się
+gaźnik. Dlatego każdy właściciel takiego silnika po jakimś czasie ma
+za paznokciami i na ubraniu trudno usuwalne ślady oleju.
+
+I właśnie sprawa dość charakterystyczna: na stolikach
+motorowodniaków stały ryczące aparaty radiowe. No cóż, hałas motoru
+ślizgacza siłą rzeczy przytępia słuch. Gdy płynie się z takim
+silnikiem, trzeba głośno krzyczeć, aby się porozumieć, i nic
+dziwnego, że potem trzeba słuchać radia na pełny regulator.
+
+Inaczej zupełnie żeglarstwo. To sport cichy, wymagający skupienia i
+spokoju. Szanujący się żeglarz śródlądowy nie tylko nie wchodzi na
+żaglówkę w butach, ale nie zabiera z sobą w rejs aparatu radiowego.
+Etyka żeglarska zakazuje gwizdać i krzyczeć na wodzie, nawet
+podnoszenie głosu jest niemile widziane, i nic dziwnego, że sport ten
+wychowuje ludzi, którzy nie tylko kochają wiatr, lecz i szanują
+ciszę. Nawet gdy wyjdą na ląd.
+
+Nie dziwiłem się więc zauważając niechętne spojrzenia, jakie
+żeglarze posyłali w stronę motorowodniaków. Rozumiałem również,
+dlaczego siedzieli oddzielnie, dlaczego po przeciwnych stronach
+pomostu kawiarnianego cumowały żaglówki i motorówki, dlaczego
+przy brzegu polany leśnej widziałem same maszty, a wokół wysepki
+kołysały się same motorówki. W Złotym Rogu między dwiema grupami
+wodniaków panował ostry konflikt.
+
+Rzecz jasna, goście kawiarni nie składali się z samych żeglarzy i
+motorowodniaków. Było tu także kilku automobilistów, których
+samochody widziałem na parkingu, jacyś przejezdni turyści,
+przeważnie mężczyźni z żonami i dziećmi. Jeden z tych panów
+kilkakrotnie błagalnie składał ręce, zwracając się do
+motorowodniaków, aby ściszyli radia, lecz jego prośba pozostawała bez
+echa.
+
+W pewnej chwili kelnerka — młoda dziewczyna w krótkiej sukience i
+małym fartuszku — wyszła na zaplecze kawiarni i wróciła trzymając
+w ręku wywieszkę. Skierowała się w stronę stolików motorowodniaków
+i wywieszkę uczepiła do kinkietu na ścianie. Teraz mogliśmy
+odczytać treść wywieszki, wypisaną kolorowym flamastrem: /Uprasza
+się o ciszę i niewłączanie radioodbiorników/.
+
+Rzuciła mi się w oczy bardzo różna reakcja gości. Automobiliści
+odetchnęli z ulgą. Na ustach żeglarzy pojawiły się triumfujące
+uśmieszki. Natomiast twarze motorowodniaków stały się złe, zacięte. I
+jak na komendę ściszyli aparaty radiowe.
+
+Ale nie, nie dlatego, że przyjęli do wiadomości treść wywieszki. Po
+prostu zamierzali polemizować z kelnerką, a wrzask grających pudeł
+mógł im w tym przeszkodzić.
+
+Głos zabrał rosły brodacz z „afrykańską” czupryną.
+
+— Halo, proszę pani, co ma znaczyć ten napis?
+
+— Nie umie pan czytać? — kelnerka udała zdumienie.
+
+— Umiem, proszę pani. I dlatego właśnie pytam: kto wydał zakaz
+włączania radioodbiorników?
+
+— Nasza kierowniczka.
+
+— Ach, więc to sprawka Krwawej Mary — oburzył się Kudłacz. — Prosimy
+bardzo, niech ona tu przyjdzie i wytłumaczy się przed nami.
+
+Od stolika zerwał się mały blondynek w okularach i skórzanej kurtce:
+
+— Co to ma znaczyć? W żadnej kawiarni nie ma takich wywieszek.
+Nigdzie nie jest zabronione włączanie radioodbiorników. Wiem o
+tym, jako student prawa nieco orientuję się w przepisach.
+
+— Tak jest. Adwokat ma rację. Niech tu do nas przyjdzie Krwawa Mary —
+darło się bractwo motorowodniaków.
+
+Kelnerka wzruszyła ramionami i wyszła na zaplecze. Z
+niecierpliwością oczekiwaliśmy jej powrotu w towarzystwie
+kierowniczki kawiarni. Jedni, bo spodziewali się awantury, która
+urozmaicić mogła życie na wczasach, jeszcze inni, bo ciekawi byli
+osoby o tak groźnie brzmiącym przezwisku.
+
+Krwawa Mary? Wyobraziłem sobie rosłą, tęgą kobietę o groźnym
+wejrzeniu i rękach aż do łokci umazanych we krwi.
+
+A wyszła do nas bardzo młoda i ładna dziewczyna o jasnych, gładko
+zaczesanych włosach, związanych z tyłu kokardą. Miała na sobie
+obcisłe spodnie z welwetu i koszulę o męskim kroju. Rysy jej twarzy
+wydały mi się delikatne, choć jak na mój gust miała zbyt szeroko
+rozstawione oczy i wystające kości policzkowe. Spokojnym krokiem
+podeszła do motorowodniaków i powiedziała bez odrobiny irytacji w
+głosie:
+
+— Nie życzę sobie, żeby mnie nazywano Krwawą Mary. Na imię mam Maria.
+
+Podobały mi się jej słowa. Ja także nosiłem przezwisko Pan
+Samochodzik. Ale uważałem, że w ten sposób mogą o mnie mówić jedynie
+moi przyjaciele.
+
+— A co dotyczy wywieszki — ciągnęła dalej — zrobiłam ją na życzenie
+wielu gości. Od pewnego czasu zwracali mi oni uwagę, że w prowadzonej
+przeze mnie kawiarni jest zbyt głośno. A przecież jest to kawiarnia
+wczasowa, ludzie przyjeżdżają do Złotego Rogu, aby odpocząć od
+hałasów w mieście.
+
+Odkrzyknął jej Kudłacz:
+
+— My wiemy, jakich gości ma pani na myśli. Żeglarzy. Oni od dawna na
+nas krzywo patrzą. Ale my, motorowodniacy, którzy także jesteśmy
+klientami tej kawiarni, chcemy w niej słuchać młodzieżowej muzyki.
+Nasze życzenia też należy uwzględnić.
+
+Od stolika znowu zerwał się Adwokat:
+
+— Szanowna pani zapomniała, że do wielu kawiarń specjalnie kupuje
+się szafy grające, magnetofony, radia, a nawet sprowadza orkiestry,
+aby goście mogli posłuchać muzyki. Tak dzieje się nie tylko w
+kawiarniach miejskich, lecz i w kawiarniach wczasowych. Dlatego
+uważamy, że wydany przez panią zakaz jest bezprawny i nie będziemy
+się do niego stosować. Proszę mi pokazać okólnik, który zabrania
+włączać radioodbiorniki w publicznych lokalach.
+
+Niestety, miał rację. Jak do tej pory ani Ministerstwo Handlu
+Wewnętrznego, ani poszczególne dyrekcje zakładów
+gastronomicznych nie wydały w tej sprawie żadnego okólnika.
+
+Ale młoda kierowniczka kawiarni w Złotym Rogu była sprytną osóbką.
+
+— Pan ma tylko częściowo rację — odparła spokojnie. — Proszę nie
+zapominać, że każda kawiarnia ma swoją specyfikę. Na życzenie
+klientów i za zgodą kierownictwa lokalu można wprowadzić szafę
+grającą i w określonych godzinach organizować nawet wieczorki
+taneczne przy magnetofonie lub orkiestrze. Ale skoro moi goście
+życzą sobie ciszy, muszę uwzględnić ich żądania.
+
+— To bezprawie! Pani jest po stronie żeglarzy! — wołał Kudłacz.
+
+Krwawa Mary potrząsnęła głową:
+
+— Nie interesuje mnie rodzaj sportu uprawiany przez mych gości.
+Uwzględniam tylko ich życzenia. A panowie, jeśli nie zastosują się do
+wywieszki, odpowiadać będą za zakłócenie spokoju publicznego.
+
+— Co takiego? — zdumiał się Adwokat. — Ja znam przepisy, pani nie ma
+prawa tyranizować nas swymi lokalnymi zarządzeniami. Turystyczne
+radioodbiorniki są do kupienia w sklepach, a więc każdy obywatel
+ma prawo ich używać, bo po to są sprzedawane.
+
+Krwawa Mary znowu potrząsnęła głową:
+
+— Pan się myli, panie Adwokacie. Dam panu przykład. Czy wolno każdemu
+śpiewać? Tak. Są nawet specjalne budynki, zwane operami, gdzie się
+oklaskuje śpiewaków. Ale jeśli pan zechce śpiewać w kawiarni,
+zostanie pan ukarany za zakłócenie spokoju publicznego.
+
+Znowu odezwał się Kudłacz:
+
+— My wiemy, co się kryje za tą wywieszką. Doszła do nas wiadomość,
+że w Złotym Rogu powstała tajna grupa pod nazwą „Liga do Walki z
+Hałasem” i pani zapewne została jej członkiem.
+
+— Tak jest — podchwycił jego słowa Adwokat. — Doszły nas słuchy, że
+na czele owej ligi stoi Winnetou.
+
+Krwawa Mary wzruszyła ramionami:
+
+— Nie należę do żadnej tajnej organizacji. Nie mam też nic wspólnego z
+Winnetou. Od czasu, gdy zabiłam w naszym okręgu łowieckim jelenia o
+największym porożu, on wstąpił wobec mnie na ścieżkę wojenną.
+
+— Ale prawdą jest, że Winnetou napisał do Urzędu Rady Ministrów wielki
+memoriał, aby to jezioro objąć strefą ciszy — zawołał Kudłacz. — A to
+jest już koniec dla nas, motorowodniaków. I pod memoriałem Winnetou
+podpisali się żeglarze, a także i pani, jako kierowniczka kawiarni.
+Wczoraj cały wieczór warczał bęben na drugim brzegu jeziora.
+Wszyscy już wiedzą, że Winnetou chce wykopać przeciw nam swój topór
+wojenny. Tylko, że my się nie damy. Mamy potężnych przyjaciół. Z nami
+jest ośrodek wczasowy, bo oni też posiadają motorówkę. A z
+ośrodkiem wczasowym nie wygracie.
+
+— Tak jest — poderwał się z krzesła Adwokat. — Czy pani zdaje sobie
+sprawę, z kim zadzieracie? Ośrodek wczasowy podlega Ministerstwu
+Przemysłu Ciężkiego, czy pani to rozumie? To kluczowy przemysł,
+proszę pani. Co dają państwu żeglarze? Czy przysparzają dewiz, czy
+pomnażają dochód narodowy? Nie, nawet zabierają dewizy na swoje
+różne rejsy zagraniczne. Dlatego, jak pani myśli, czyje żądania
+zostaną uwzględnione? Żeglarzy, którzy chcą ciszy, czy ośrodka
+wczasowego? Kto wygra? Winnetou i garstka żeglarzy, czy pan Purtak,
+kierownik ośrodka wczasowego?
+
+Ten potok słów zdawał się zalewać młodą kierowniczkę kawiarni.
+Zdania brzmiały groźnie, argumenty były ważkie. Nic więc dziwnego,
+że Krwawa Mary milczała bezradnie, spoglądając to na żeglarzy, to
+na swoją wywieszkę.
+
+Jej chwilową słabość wykorzystał Kudłacz.
+
+— Panowie! — wrzasnął do swoich kolegów — grajcie na tranzystorach.
+Nie przyjmujemy do wiadomości zakazów Krwawej Mary. Jeśli
+Winnetou i ich tajna liga chce z nami wojny, to teraz ogłaszam wszem i
+wobec: my także wykopujemy topór wojenny i wypędzimy stąd nie tylko
+Winnetou, ale i wszystkich żeglarzy, jeśli im się nie podoba zapach
+naszych spalin i warkot naszych silników.
+
+I radioodbiorniki ryknęły jeszcze głośniej niż przedtem. Ciekawy
+byłem, jak w tej sytuacji zachowa się Krwawa Mary. Czy da spokój całej
+sprawie, uważając się za pokonaną? A może pobiegnie na posterunek,
+aby z pomocą milicjanta zaprowadzić spokój w swej kawiarni?
+
+Ale zdarzyło się coś, co uwagę i jej, i moją, i wszystkich gości
+zwróciło zupełnie w innym kierunku.
+
+Oto z przesmyku na jeziorze Zmierzchun wypłynął jacht — mimo
+sztormowej pogody i tak silnych szkwałów, że porywały pianę z fali i
+roznosiły ją po całym rozszalałym jeziorze. Żeglarz, który przy
+takim wietrze zdecydował się płynąć, musiał mieć nie lada odwagę, a i
+jego jacht posiadał chyba wielką odporność na fale.
+
+Może był to mały, stabilny kiler?[1] <#p1>. Ale kilery rzadko zjawiają
+się na jeziorach mazurskich, ponieważ trudno im dobić do płytkich
+brzegów, wody zaś obfitują w nie oznaczone mielizny. Wiatr wiał od
+przesmyku, jacht płynął fordewindem, czyli kursem wiatru pełnego,
+mógł więc osiągnąć dużą szybkość i nieomal rósł w naszych oczach, z
+każdą chwilą stając się większy i większy.
+
+— To jakaś śmieszna samoróbka — pogardliwie zawołał któryś z
+żeglarzy. — Właściciel zapewne sam ją sobie zrobił i sam uszył żagle,
+bo takie jakieś dziwne widać olinowanie. A widzicie, co to za żagiel?
+
+No cóż, nie dziwiło mnie ich zdumienie. Przy kawiarnianym pomoście
+widziałem tylko omegi, finny, BM-ki, hetki i cadety[2] <#p2>. Są to
+jachty jednomasztowe z dość prostym ożaglowaniem typu „Marconi”[3]
+<#p3>. Dziś na takich jachtach uczy się u nas żeglarstwa śródlądowego.
+
+Lecz ja zdobyłem patent sternika w swoich studenckich czasach, parę
+ładnych lat temu, gdy należałem do Akademickiego Zrzeszenia
+Sportowego. Widywało się wtedy na jeziorach najróżniejsze łajby.
+
+Zbliżała się ku nam niezwykle zgrabna jol z grot-masztem i
+bezanmasztem[4] <#p4> umieszczonym za sterem. Miała ożaglowanie
+typu gaflowego[5] <#p5> — dość rzadko dziś spotykane na jeziorach
+mazurskich. Z powodu silnego wiatru kierujący jachtem żeglarz
+zrefował[6] <#p6> wielki żagiel i zrzucił bezan.
+
+Nie dziwiła mnie też tak duża liczba fałów, czyli lin przy maszcie
+głównym. Albowiem żagiel gaflowy oprócz grotfału potrzebuje jeszcze
+dirka[7] <#p7> i pikfału. Z dziobu wystawał bukszpryt[8] <#p8>, a więc
+znaczyło to, że żeglarz mógł się posługiwać nie tylko fokiem, lecz i
+kliwerem, a i do spinakera musiał być osobny fał.
+
+Rzadko dziś na naszych jeziorach zobaczyć można żagiel bryfok,
+balonfok czy genuafok[9] <#p9> — stąd też i zdziwienie młodych
+żeglarzy śródlądowych, gdy trafi się jednostka z bardziej
+skomplikowanym ożaglowaniem.
+
+Jol była już blisko, widzieliśmy ją bardzo wyraźnie. Za sterem
+siedział rosły mężczyzna w grubym czarnym swetrze i z rozwianą szopą
+jasnych włosów.
+
+Bystre oko mogło już teraz przeczytać napis na burcie, wymalowany
+dużymi literami: MOBY DICK.
+
+Przypomniałem sobie wspaniałą książkę, która w dzieciństwie i
+latach młodości dała mi tyle niezwykłych przeżyć, zapładniała moją
+wyobraźnię. Historia o ogromnym białym wielorybie, zwanym Moby
+Dick, o szalonym, a może wspaniałym kapitanie, który go ścigał i
+zginął wraz z załogą swego wielorybniczego statku — dostarczała mi
+wiele tematów do rozmyślań.
+
+I byłem niemal pewien, że człowiek, który imieniem Moby Dicka nazwał
+swój jacht, nie mógł być przeciętnym żeglarzem, bo ci zazwyczaj dają
+swym łajbom imiona dziewcząt, ptaków, ryb. Na jeziorach roi się od
+„Neptunów”, „Rybitw”, „Wand”, „Mew” i tym podobnych.
+
+Nagle w przesmyku pokazał się znowu biały żagiel. Płynął drugi
+żeglarz, nie mniej odważny od tego na „Moby Dicku”. Nie, był chyba po
+stokroć odważniejszy, albowiem płynął na pełnych żaglach.
+
+Wydawało się, że po prostu leci po falach z każdą sekundą
+pochłaniając przestrzeń jeziora. Przed chwilą jeszcze jacht był
+maleńki, ledwie widoczny, a już teraz zbliżał się do „Moby Dicka”,
+pędząc w ślizgu z niepojętą szybkością. Zaiste, słusznie uczynił
+jego właściciel malując na burtach nazwę „Swallow”, co znaczy
+„Jaskółka”. Jacht bowiem zdawał się unosić na swoich dwóch napiętych
+żaglach jak na skrzydłach.
+
+„Swallow” miał na żaglu litery FD, co znaczy Flying Dutchman. Ale nawet
+bez tych liter doświadczony żeglarz natychmiast rozpozna sylwetkę
+takiego jachtu wśród dziesiątków innych.
+
+Oto płynął ku nam Latający Holender — wyczynowy jacht regatowy, o
+jakim marzą setki żeglarzy. Jest to jeden z najszybszych jachtów
+dwuosobowych, jakie można spotkać na wodach śródlądowych.
+
+Pływanie na Latającym Holendrze wymaga ogromnego doświadczenia. To
+nie omega ani nawet finn. Rzadko płynie się na nim siedząc w
+kokpicie[10] <#p10>, częściej balastować trzeba na trapezie, to na
+lewej, to znów na prawej burcie. Zbyt powolne wyjście na trapez albo
+zbyt powolny powrót do kokpitu grozi wywrotką. Prawdziwej akrobacji
+trzeba, aby utrzymać nad wodą piętnaście metrów kwadratowych żagla
+na łajbie stosunkowo wąskiej i lekkiej, o niewielkim zanurzeniu.
+
+A na „Swallowie” płynęła kobieta. I to samotnie, podobnie jak
+samotnie płynął żeglarz na „Moby Dicku”. Widzieliśmy ją na trapezie,
+zwieszoną nad wzburzonymi falami. Miała białe włosy i biały kapok[11]
+<#p11>.
+
+Nie patrzyłem na zegarek, ale minęło chyba tylko kilka minut, gdy
+„Swallow” dopędził „Moby Dicka”, zrównał się z nim, a potem wyprzedził.
+
+— Brawo! — zawyli żeglarze w kawiarni. — Brawo, „Swallow”!
+
+Żeglarka na „Swallowie” zapewne nie zamierzała jednak dobijać do
+pomostu kawiarni. Raptem zrobiła zwrot, kierując jacht do
+obozowiska żeglarzy.
+
+I wtedy wiatr ją położył. Upadła na wodę jak motyl ze zwartymi
+skrzydłami.
+
+Sternik na „Moby Dicku” zerwał się z miejsca, gotów skierować swój
+jacht na pomoc tonącej. Ale ona dała mu ręką znak, że nie potrzebuje
+pomocy. Błyskawicznie wskoczyła na miecz swego jachtu i w mgnieniu
+oka postawiła go na wodzie, dziobem do wiatru. Potem z kocią
+zręcznością wskoczyła na trapez i ostrożnie, prawym halsem[12]
+<#p12> ruszyła w kierunku obozowiska żeglarzy. Albowiem nie może
+płynąć na Latającym Holendrze ten, kto nie zna sztuki
+błyskawicznego stawiania jachtu na wodzie.
+
+Obramowanie okna i ściana kawiarni zasłoniły wkrótce Latającego
+Holendra. Pozostał nam tylko widok „Moby Dicka”, który szedł wprost na
+brzeg. Lecz gdy mijał pomost kawiarni, sternik nagle dokonał zwrotu,
+ustawił jacht pod wiatr i zrzucił żagiel. Silny podmuch osłabił pęd
+„Moby Dicka” do tego stopnia, że wolniutko zbliżył się do desek
+pomostu prawą burtą. Zwój grubej liny, zwany „buchtą”, ochronił brzeg
+burty przed otarciem o kant pomostu. Żeglarz wyskoczył na pomost,
+przytrzymał jacht i zarzucił linę cumowniczą na wystający
+pachołek. Potem wyjął z kabiny torbę podróżną i puścił wolno jacht,
+który porwany przez fale odszedł kilka metrów od pomostu i szarpał się
+na linie jak narowisty koń trzymany cuglami.
+
+Za chwilę żeglarz wszedł do kawiarni. I podobnie jak ja zatrzymał się
+w drzwiach uderzony boleśnie wrzaskiem tranzystorowych
+radioodbiorników. Wyraz jego twarzy zdawał się mówić „O Boże, czemu
+tu taki hałas?” Bezradnie rozglądał się po zadymionej sali, na
+próżno szukając wolnego stolika.
+
+Ale oto naprzeciw niemu ruszyła Krwawa Mary. I ona, podobnie jak
+goście z kawiarni, podziwiała samotnego żeglarza, który w tę
+wietrzną pogodę wypłynął na jezioro. Być może zachwyciła ją także
+jego rosła sylwetka, opalona, piękna twarz i ogromna szopa jasnych
+włosów. Zapraszającym gestem wskazała mu służbowy stolik,
+znajdujący się przy bufecie.
+
+Olbrzym skinieniem głowy podziękował jej za tę uprzejmość. Nie
+wyrzekł ani słowa, bo i tak zagłuszyłby je wrzask aparatów
+radiowych. Skromnie usiadł przy wskazanym mu stoliku, postawił swoją
+podróżną torbę. Gdy przyjrzałem mu się dokładniej, doszedłem do
+wniosku, że ma chyba około czterdziestu lat, ale odmładzała go
+szczupła, młodzieńcza sylwetka.
+
+Podeszła do niego kelnerka, aby przyjąć zamówienie. Olbrzym mówił
+coś do niej, ale ona widocznie go nie słyszała. Kręciła głową,
+wskazując ryczące pudełka na stolikach.
+
+Olbrzym zmarszczył groźnie brwi. A potem włożył dłoń do swej torby
+podróżnej. I w tym momencie stało się coś zadziwiającego. Jak za
+dotknięciem czarodziejskiej różdżki umilkły wszystkie turystyczne
+radioodbiorniki. W kawiarni nastała taka cisza, że chyba i
+bzyczenie muchy by się usłyszało, gdyby mucha mogła żyć w takim dymie.
+
+— Proszę o szklankę herbaty i ciastko drożdżowe — zabrzmiał w
+kawiarni tubalny głos olbrzyma.
+
+Motorowodniacy zaczęli oglądać swoje aparaty radiowe. Pukali w nie
+zagiętymi palcami, przykładali uszy do głośników, kręcili gałkami,
+wyjmowali i sprawdzali baterie. Na próżno. Aparaty radiowe ucichły,
+choć wydobywał się z nich cichuteńki szmer, najlepszy dowód, że nic
+się w nich nie zepsuło. Sprawiały wrażenie, jakby ktoś — jakaś dziwna
+siła — odepchnął od nich fale radiowe lub zakłócił ich odbiór w taki
+sposób, że tylko szemrały niewyraźnie i bełkotliwie.
+
+Domyślałem się przyczyny tego zjawiska. Podczas swej podróży do
+Francji, przejeżdżając przez Republikę Federalną Niemiec,
+widziałem w tamtejszych sklepach aparaty do zagłuszania aparatów
+radiowych w cenie trzydziestu siedmiu dolarów i więcej, w
+zależności od tego, czy działały one w promieniu stu, czy czterystu
+metrów. Były to aparaty zminiaturyzowane, niektóre wielkości
+płaskiej latarki elektrycznej, inne jeszcze mniejsze — wielkości
+pudełka papierosów. I podobnie jak radiowe aparaty tranzystorowe,
+zasilane były przez baterie elektryczne.
+
+Nie ulegało wątpliwości, że jasnowłosy, żeglarz włączył taki właśnie
+„zagłuszacz radiowy”. Trzymał go w torbie podróżnej i
+zdenerwowany hałasem — uruchomił. A teraz z najniewinniejszą
+miną obserwował motorowodniaków, opukujących swoje
+radioodbiorniki. Postąpił oczywiście wbrew prawu, gdyż podobnie
+jak nie wolno nikogo zmuszać do słuchania radia, tak samo nie wolno
+nikomu zabraniać słuchania. W jednym i drugim wypadku jest to zamach
+na wolność obywatela.
+
+— Panowie! — wrzasnął nagle Kudłacz: — To jakaś granda! Ktoś nam
+zrobił głupi kawał.
+
+Szczupły, wysoki chłopak w ciemnych okularach, także motorowodniak
+— oskarżycielskim gestem wyciągnął rękę w stronę jasnowłosego
+żeglarza.
+
+— Chcecie wiedzieć, kto zagłuszył nasze radioodbiorniki? To on.
+Ten osobnik, który przypłynął tu przed chwilą. Ja go znam, panowie.
+On był, i chyba jest nadal, docentem na wydziale elektroniki na
+politechnice. Przez niego oblałem trzeci semestr i wyrzucili mnie z
+uczelni. Przez niego musiałem powtórnie zdawać egzamin na inną
+uczelnię. Jestem przekonany, że posiada aparat, który zagłusza głos
+naszym radioodbiornikom.
+
+Spojrzenia wszystkich gości w kawiarni skierowały się na
+jasnowłosego żeglarza. Ale on zdawał się tego nie widzieć, podobnie
+jak udawał, że nie słyszy oskarżeń, które padały pod jego adresem. Z
+największym spokojem jadł ciastko i popijał je gorącą herbatą.
+
+Krwawa Mary patrzyła na niego z uwielbieniem.
+
+— Proszę państwa — powiedziała — nie wiem, kto włączył ten cudowny
+zagłuszacz. Ale w imieniu wielu tu obecnych pragnę mu za to
+serdecznie podziękować.
+
+Jej słowa spowodowały lawinę wrzasku od stolików motorowodniaków.
+Żeglarze klaskali w ręce, aby wyrazić swój podziw dla tajemniczego
+właściciela „zagłuszacza”, przyłączyli się także do nich
+automobiliści. Motorowodniacy jednak wołali jeden przez drugiego:
+
+— To skandal! To bezprawie! To nikczemność! Kupiliśmy
+radioodbiorniki w państwowych sklepach! Nikt nie ma prawa
+zabraniać nam na nich grać. Niech ktoś pójdzie na milicję. Tego
+osobnika powinno się aresztować!
+
+Ale mimo pogróżek, żaden z nich nie ruszył się od stolika. Czuli się
+również winni, ponieważ wbrew wywieszce włączyli przedtem swoje
+turystyczne radioodbiorniki.
+
+Olbrzym jadł i pił spokojnie, udając, że nic nie słyszy i nic nie
+rozumie. A gdy skończył, zapłacił kelnerce i wstał. Gotował się
+właśnie do wyjścia, gdy do kawiarni wszedł średniego wzrostu
+szczupły brunet, o gładko zaczesanych włosach i pięknie opalonej
+twarzy. Mógł mieć około trzydziestu dwóch lat, ubrany był z wyszukaną
+sportową elegancją. Ani jedna rzecz, którą miał na sobie, nie
+pochodziła ze sklepu ze standardową konfekcją, a była szyta na
+zamówienie, według indywidualnego pomysłu. Na nogach miał wąskie
+zamszowe spodnie beżowego koloru, wpuszczone w oryginalne
+indiańskie mokasyny, obcisłe i miękkie. Zamszowa bluza włożona była
+w spodnie, wokół rozchylonego kołnierza czerwieniła się jedwabna
+chustka.
+
+Jasnowłosy znieruchomiał na widok tego człowieka. Otworzył szeroko
+ramiona i zawołał na całą kawiarnię:
+
+— Winnetou, mój bracie i przyjacielu...
+
+I obydwaj padli sobie w ramiona, obejmując się mocnym, braterskim
+uściskiem.
+
+— Idąc nad jeziorem widziałem kanu Milczącego Wilka, który
+kierował się w tę stronę — powiedział Winnetou. — I natychmiast
+przybiegłem tutaj, aby uradować oczy widokiem mojego brata.
+Dlaczego Milczący Wilk ominął wigwam Winnetou i przybył do
+zadymionego wigwamu bladych twarzy? Czy serce Milczącego Wilka nie
+mówiło mu, że Winnetou czeka na niego z utęsknieniem?
+
+— Nie chciałem zakłócać spokoju Winnetou — odparł olbrzym. — Wiem,
+że mój brat lubi samotność. Dusza moja tęskniła za lasem i jeziorem w
+Złotym Rogu, dlatego przybyłem tutaj znowu. Nie chciałem narzucać się
+Winnetou.
+
+— Mój wigwam jest twoim wigwamem — powiedział Winnetou kładąc rękę
+na ramieniu Milczącego Wilka. — Płyńmy stąd zaraz, bracie mój.
+Winnetou nie lubi hałaśliwego wigwamu Krwawej Mary.
+
+I obojętnie rozejrzał się po twarzach gości siedzących w kawiarni.
+A oni wpatrywali się w niego ze zdumieniem i zaciekawieniem,
+niektórzy nawet z rozbawieniem. Nie codziennie się przecież zdarza
+zobaczyć dwóch mężczyzn, którzy mówią do siebie językiem znanym
+każdemu, kto w młodości rozczytywał się w książkach indiańskich
+Karola Maya.
+
+Wzrok Winnetou spoczął dłużej tylko na Krwawej Mary. Widziałem, jak
+dziewczyna się zarumieniła pod tym spojrzeniem, a chcąc ukryć
+rumieniec, szybko odwróciła twarz.
+
+Winnetou także odwrócił się gwałtownie i ruszył do drzwi kawiarni.
+Milczący Wilk podjął z podłogi swoją torbę podróżną i pośpieszył
+tuż za nim. Gdy mijali mój stolik, usłyszałem, jak Milczący Wilk
+szepnął do swego towarzysza:
+
+— Widziałem dziś na jeziorze Miss Kapitan. Popłynęła na bindugę.
+
+Winnetou przystanął gwałtownie. Jego twarz stała się ponura, usta
+miał mocno zaciśnięte.
+
+— I ja ją widziałem, mój bracie. Winnetou ma złe przeczucie.
+
+W zamyśleniu potrząsnął głową, jakby starał się pozbyć złych myśli,
+które go ogarnęły. Potem otworzył drzwi kawiarni i przepuścił
+przodem Milczącego Wilka.
+
+Przez okna kawiarni widzieliśmy, jak obydwaj zgrabnie wskoczyli na
+jacht. Milczący Wilk ustawił „Moby Dicka” pod wiatr i wciągnął żagiel
+gaflowy, a Winnetou uwolnił jacht od cumy. Odeszli od pomostu prawym
+halsem, potem Milczący Wilk wyostrzył żagiel i zrobił zwrot przez
+sztag. Teraz lewym halsem przecięli jezioro i skierowali się do
+zarośniętego lasem brzegu.
+
+Odpłynęli od kawiarni najwyżej czterysta metrów, gdy znowu ryknęły
+aparaty radiowe. Niewielką salę na powrót wypełnił wrzask. Ale po
+tym, co się tu przed chwilą stało — motorowodniacy mieli uczucie
+klęski. Kolejno wyłączali swoje pudła, a potem zaczęli ze sobą
+półgłosem rozmawiać. Byłem pewien, że mówią o Winnetou i Milczącym
+Wilku. I że nie wyrażają się o nich z sympatią.
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ DRUGI [top] <#toc>
+
+ZDEWASTOWANE RUINY • OŚRODEK WCZASOWY CZY TWIERDZA? • JAK ROZGRABIA SIĘ
+LASY I JEZIORA • ZŁA REALIZACJA PIĘKNEJ IDEI • KTO LUBI GIGANTOFONY? •
+SKUTKI PEWNEJ OMYŁKI • TAJNE PLANY KIEROWNIKA PURTAKA • WYKŁADAM SWOJE
+KARTY • PROŚBY I POGRÓŻKI • CO LUBIĄ ROBOTNICY? • KIM JEST WINNETOU? •
+KTO UKRADŁ PSA?
+
+ 
+
+Zamek nad jeziorem Zmierzchun zbudowany został w roku 1386 przez
+prepozyta katedry pomezańskiej, Henryka ze Skolina. Kiedyś służył
+ku obronie i posiadał kilka baszt oraz wysokie mury otoczone fosą
+połączoną z jeziorem. Przebudowany w XV, XVI i XVIII wieku utracił
+swój obronny charakter i stał się rezydencją mieszkalną ze wspaniałą
+wieżą bramną, zwieńczoną renesansowym pięknym szczytem. Ale w
+następnych wiekach popadł w ruinę i do dziś ocalały tylko fragmenty
+kilku baszt, resztki murów obronnych, wspaniała wieża bramna i dwie
+ściany mieszkalnego skrzydła w południowym narożu.
+
+Ruiny porosła wysoka trawa, kikuty sterczały pośród starych buków,
+które wyrosły na niewielkim wzgórzu zamkowym. Wieża i resztki ścian
+z oczodołami okien widoczne były z daleka, aż z drugiego brzegu,
+malowniczo rysując się w tle zielonych lasów i jasnego nieba. O
+odbudowie tego zamku nikt oczywiście nie myślał, zbyt wielki byłby to
+bowiem koszt i chyba zupełnie niepotrzebny. Niemniej jednak, ze
+względu na swój historyczny charakter, a także dlatego, że stanowił
+piękny element krajobrazu, stary zamek podlegał opiece Ministerstwa
+Kultury i Sztuki — stanowił obiekt chroniony prawem, o czym
+informowała czerwona tabliczka z godłem państwowym. W obiekcie
+tego rodzaju nie wolno przeprowadzać jakichkolwiek zmian bez zgody
+konserwatora wojewódzkiego. Nawet przesunięcie kilkunastu
+cegieł jest karalne, nie mówiąc o zabieraniu stąd cegieł czy
+kamieni jako materiału budowlanego dla innych obiektów.
+
+A tymczasem w ruinach zamku w Złotym Rogu ujrzałem kilka pryzm
+starannie ułożonych renesansowych cegieł, pochodzących z
+rozbiórki. Wewnątrz murów walały się nowe deski przygotowane do
+wzniesienia jakiegoś rusztowania, leżały worki z cementem i kupy
+nawiezionego żwiru oraz pojemniki do rozrabiania zaprawy
+murarskiej. Innymi słowy, ktoś chciał tu coś zbudować, wykorzystując
+stare cegły jako materiał budowlany.
+
+Nie spotkałem w ruinach robotników ani w ogóle żadnego człowieka,
+ale i nie musiałem wypytywać o sprawcę. Wiedziałem przecież, że to
+położony po drugiej stronie drogi ośrodek wczasowy jednego z
+wielkich zakładów pracy prawem kaduka zaanektował ruiny i
+postanowił przebudować je na klub-kawiarnię.
+
+Jak wspomniałem, ośrodek wczasowy mieścił się na półwyspie, dość
+głęboko wchodzącym w jezioro. Nasadę półwyspu przecięto wysoką
+siatką z dodatkową ochroną w postaci dwóch linii drutów kolczastych.
+Tylko wąska brama z budką portiera prowadziła na półwysep, gdzie
+stało kilka szeregów, podobnych do psich bud, domków campingowych i
+długi, jaskrawo pomalowany barak, stanowiący zapewne stołówkę i
+pomieszczenie administracji.
+
+— Pan do kogo? — zatrzymał mnie przy bramie głos brodatego staruszka.
+
+— Do kierownictwa ośrodka — odpowiedziałem.
+
+— Pan nie jest u nas na wczasach?
+
+— Nie. Mam sprawę służbową.
+
+— W takim razie muszę panu wypisać przepustkę do kierownika
+ośrodka, pana Purtaka. Proszę dać mi dowód osobisty albo legitymację
+służbową. A przepustkę, proszę pamiętać, żeby kierownik podpisał,
+bo inaczej ja pana stąd nie wypuszczę.
+
+W milczeniu podałem swoją legitymację służbową i uśmiechając się
+pod nosem oczekiwałem, aż portier wypełni kilka rubryczek
+przepustki. Uśmiechałem się, choć ogarnęło mnie uczucie irytacji.
+Jest bowiem czymś oczywistym, że bez przepustki nie wpuszcza się
+nikogo do żadnego poważnego zakładu pracy, gdyż nie jest sprawą
+słuszną, aby kręcili się tam ludzie obcy i nie upoważnieni. Ale tu był
+przecież tylko ośrodek wypoczynkowy, gdzie nie kryły się żadne
+tajemnice produkcji, a co najwyżej obcy przybysz mógł stwierdzić —
+ładne czy brzydkie panienki przyjechały na wypoczynek. Irytowały
+mnie także wysoka siatka i drut kolczasty nad nią rozpięty. Wydawało
+mi się, że wystarczyłby zwykły niski płot, aby oddzielić teren
+ośrodka wypoczynkowego. Wysokie ogrodzenie jak gdyby chciało dać
+wszystkim do zrozumienia: wara wam od nas, nikt nie ma tu prawa wstępu,
+tylko my mamy prawo korzystać z wody i słońca.
+
+Idea, aby nad jeziorami budować ośrodki wczasowe, gdzie ludzie
+mogliby znaleźć wypoczynek po całorocznej pracy — jest słuszna i
+trzeba ją upowszechniać. Ale niekiedy po prostu można odnieść
+wrażenie, że poszczególne wielkie zakłady pracy chciałyby niemal
+rozdrapać między siebie polskie rzeki i jeziora, pozostawiając innym
+tylko brzydkie, mało atrakcyjne okolice. Wypacza się też tę piękną
+ideę budując ośrodki na łapu-capu, bez uwzględnienia życzeń
+konserwatorów przyrody. Brzegi rzek i jezior zostają upstrzone
+setkami szkaradnych budek, z prymitywnymi urządzeniami, których
+ścieki zatruwają wody tychże jezior i rzek.
+
+— Proszę, oto pańska przepustka — obudził mnie z zamyślenia głos
+brodatego portiera.
+
+Podziękowałem skinieniem głowy i ruszyłem w kierunku jaskrawo
+pomalowanego baraku. Szedłem wyasfaltowaną uliczką, obsadzoną
+lampami jarzeniowymi. Tu i ówdzie na słupach latarń wisiały ogromne
+gigantofony, z których rozlegały się jazgotliwe dźwięki skocznych
+walczyków i starych, ogranych piosenek. Muzyczkę nadawano z płyt
+mocno zdartych, gigantofony skrzeczały bardzo głośno. A że po wodzie
+głos biegnie szeroko, nie było chyba miejsca na jeziorze, gdzie nie
+dochodziłby ten hałas. I jakże w takich warunkach napawać się ciszą
+lasu i wody, słuchać szumu trzcin przybrzeżnych, plusku fal, gawędy
+dzikiego ptactwa? Pomyślałem z żalem, że na skutek hałasu wkrótce
+zapewne wyniosą się stąd łabędzie i dzikie kaczki, siwe czaple i
+kormorany. A robotnik, który prawie cały rok pracuje w zgiełku maszyn
+i przybędzie tu z nadzieją znalezienia ciszy i spokoju — przeżyje
+ogromne rozczarowanie.
+
+— Poszła Karooolinka do Gogolinaaa... — chrypiały gigantofony
+starą piosenkę sprzed lat.
+
+Melodia ta towarzyszyła mi aż do drzwi z napisem /Administracja
+Ośrodka/. Przycisnąłem klamkę i znalazłem się w niedużym, jasnym
+pokoiku. Za ogromnym biurkiem z telefonem przełącznikowym
+siedziała młoda, ładna blondyneczka. Nie miała chyba zbyt wiele
+pracy, bo na biurku leżała otwarta saszetka z przyrządami do
+manicure. Ale w tej chwili blondyneczka udawała bardzo zajętą i z
+surową miną przemawiała do brzydkiej, młodej panienki, której
+towarzyszył starszy pan z sumiastymi wąsami, w okularach w drucianej
+oprawce. Przypominał wyglądem majstra z oglądanej kiedyś przeze mnie
+sztuki czeskiej zatytułowanej /Brygada szlifierza Karhana/.
+Brzydka panienka była w kostiumie kąpielowym, a starszy pan w
+garniturze i z walizeczką w ręku. Domyśliłem się, że panienka
+dopiero co przyjechała na wczasy, gdyż ciało miała białe, a starszy pan
+właśnie chyba opuszczał ośrodek wczasowy, gdyż twarz miał ogorzałą
+od słońca. Zresztą, przed bramą ośrodka zauważyłem duży autokar, przy
+którym zbierały się gromadki ludzi. Zapewne kończył się właśnie
+jeden turnus, a zaczynał następny.
+
+— Mówiłam już państwu, że pan kierownik Purtak jest bardzo zajęty —
+wyjaśniała sekretarka. — Ma konferencję z instruktorem
+kulturalno-oświatowym, panem Noskiem. A poza tym, mogę wam z góry
+oświadczyć, że wasze życzenie nie będzie spełnione. Pan kierownik
+musi się trzymać programu.
+
+Starszy pan wzruszył ramionami.
+
+— Spędziłem tu dwa tygodnie urlopu. Myślałem, że będę mógł łapać
+rybki i wypocząć. Ale ryby zostały wytrute przez te diabelskie
+motorówki, a gigantofony nie dawały mi spać. Koledzy upoważnili
+mnie, abym wniósł tę sprawę pod rozwagę kierownika ośrodka. Wracam
+do Warszawy, ale ta młoda osoba tu pozostaje i będzie musiała
+słuchać wrzasków gigantofonów. Ją upoważniła młodzież naszego
+zakładu, żeby interweniowała u kierownika.
+
+— Bez przerwy tylko „Paryski Gavroche” albo „Karolinka” — burknęła
+panienka. — Czy to już nie można nadawać innych, nowszych melodii?
+
+— Zwróćcie się do dyrekcji fabryki, żeby dała pieniądze na nowe płyty
+— wzruszyła ramionami sekretarka.
+
+— Ach, nie o to chodzi. Po co w ogóle ciągle uruchamiać radiowęzeł? —
+powiedział starszy pan.
+
+Panienka zza biurka spojrzała na niego ze zdumieniem.
+
+— Taki jest program, proszę pana. Dyrektor naczelny oświadczył panu
+kierownikowi Purtakowi, że robotnicy mają odpoczywać w atmosferze
+przyjemnej i radosnej. A czy można ją stworzyć bez muzyki?
+
+— Dyrektor naczelny nie przyjeżdża tu na wczasy, tylko jeździ do
+Jugosławii — mruknął starszy pan. — Gdyby tu choć raz przyjechał na
+kilka dni, to by mu się odechciało tej muzyczki. Ale ja o tym
+wszystkim poinformuję naszą radę zakładową. Chcemy ciszy, pani rozumie?
+
+Blondyneczka zza biurka doszła do wniosku, że ta rozmowa przybiera
+niewłaściwy obrót, bo nagle raczyła zwrócić uwagą na moją osobę.
+
+— A pan w jakiej sprawie? Słyszał pan chyba, że kierownik Purtak jest
+zajęty. Ma konferencję.
+
+— Wiem. Z instruktorem kulturalno-oświatowym, panem Noskiem —
+przytaknąłem złośliwie. — Ale proszą mu powiedzieć, że przyjechał
+do niego gość z Warszawy. Z ministerstwa...
+
+Nawet nie dała mi dokończyć. Pisnęła radośnie i jak bomba wpadła do
+drugiego pokoju.
+
+— Panie kierowniku! Przedstawiciel ministerstwa przyjechał...
+
+Natychmiast na progu ogromnego gabinetu pokazał się młody,
+przystojny brunecik w białej koszuli, krawacie, nienagannie
+skrojonym ciemnym garniturku.
+
+— Przedstawiciel z ministerstwa — powtórzył z entuzjazmem i
+szerokim gestem wskazał mi wnętrze gabinetu. — Proszę, bardzo
+proszę, właśnie na pana czekamy już od kilku dni.
+
+Zaprezentował mi instruktora kulturalno-oświatowego, pana Noska,
+malutkiego, wścibskiego człowieczka z wydatnym nosem, którym co
+chwila pociągał, jakby wietrzył coś nieprzyjemnego albo miał katar
+sienny. Zasiadłem w głębokim klubowym fotelu naprzeciw lśniącego
+biurka. Takich foteli i takiego biurka nie miał nawet minister kultury
+i sztuki, do którego raz w życiu zostałem wezwany. Na podłodze
+leżał gruby dywan, na ścianie wisiała jakaś mapa lub obraz okryty
+zasłonką.
+
+Chciałem wyłuszczyć swoją sprawą, ale pan Purtak nie dał mi dojść do
+głosu. Ciągle mówił i mówił:
+
+— Konferowałem właśnie z panem Noskiem na temat naszej dalszej
+działalności. Z wielką niecierpliwością oczekiwaliśmy pańskiego
+przyjazdu. Potrzebna jest nam aprobata i pomoc ministerstwa.
+Chcemy, aby ministerstwo dopomogło nam w realizacji naszych
+wspaniałych planów. Trzeba bowiem panu wiedzieć, że napotykamy
+kolosalne trudności, a z naczelnej dyrekcji pomoc otrzymujemy
+bardzo niewielką. Dyrektor naczelny ograniczył się tylko do
+jednego. Powiedział mi: „Purtak, rób pan, co chcesz, a my musimy mieć
+najwspanialszy ośrodek wypoczynkowy w Polsce. Jeśli okaże się, że
+ma pan zdolności organizacyjne, zabiorę pana do siebie do
+Warszawy”. I staram się jak mogę, ale napotykam trudności, które
+tylko ministerstwo może pokonać. Zacznę od wtajemniczenia pana w
+nasze plany...
+
+Otworzyłem usta, aby wyjaśnić mu, że zaszła pomyłka, bierze mnie za
+przedstawiciela Ministerstwa Przemysłu Ciężkiego, gdy ja jestem z
+Ministerstwa Kultury i Sztuki. Ale Purtak znowu nie dał mi dojść do
+słowa. Zerwał się z krzesła i odsłonił mapę wiszącą na ścianie.
+
+— Oto, proszę pana, tak będzie w najbliższej przyszłości wyglądał
+nasz ośrodek...
+
+Umiem szybko czytać mapy. Ujrzałem zarys jeziora, wysepkę, ruiny
+zamku, polankę, gdzie mieszkali żeglarze. Gruba czerwona krecha,
+oznaczająca granice ośrodka, obejmowała na planie i wysepkę
+motorowodniaków (połączona była z półwyspem czymś w rodzaju mostu),
+i polanę żeglarzy, i ruiny zamku. Niemal cały lewy brzeg był na planie
+własnością ośrodka.
+
+W zrozumieniu sprawy dopomógł mi zresztą sam Purtak.
+
+— Wysepka jest na razie własnością zespołu państwowych gospodarstw
+rybackich i zamieszkują ją turyści motorowodniacy. Dyrekcja
+zespołu nie chce nam wysepki wydzierżawić. Z uwagi na turystów. Ale
+my, to znaczy ja i pan Nosek, znamy już sposób na wykurzenie z niej
+motorowodniaków. Ta polana pozostaje miejscem campingowym dla
+żeglarzy i stanowi własność nadleśnictwa, gdyż jest to stara
+binduga. Wspólnie z panem Noskiem opracowaliśmy plan usunięcia
+stamtąd żeglarzy. Jeśli jeszcze ministerstwo dokona odpowiedniego
+nacisku na nadleśnictwo, wejdziemy w posiadanie także i bindugi.
+
+— Naprawdę? Macie sposób na żeglarzy i motorowodniaków? —
+zapytałem zaciekawiony.
+
+— A tak — roześmiał się szyderczo Purtak. — Po prostu napuścimy
+jednych na drugich, bo oni się strasznie nie lubią. Turyści wezmą się
+za łby, a my wezwiemy milicję, aby zaprowadziła spokój, czyli innymi
+słowy — wyprosiła ich z jeziora. Wtedy będzie już łatwiej wejść w
+posiadanie i wyspy, i polany. Zresztą, pan Nosek opracował
+piekielnie sprytny plan, w który pana wtajemniczymy, jeśli pan
+zechce nam okazać pomoc.
+
+— Rozumiem — kiwnąłem głową, choć wyznaję, że zimny dreszcz
+przeszedł mi po plecach. — A te ruiny? — wskazałem mapę.
+
+— Ruiny wkrótce rozbierzemy i stanie tam nasz klub. Mamy już
+zatwierdzone plany. Będzie salka z telewizorem, kawiarnia, sale
+bilardowe oraz sala kinowa.
+
+— Chcecie rozebrać ruiny? — udałem zdumienie. — A czy nie lepiej
+wybudować nowy klub z własnego materiału?
+
+— Dyrektor naczelny oświadczył mi, że wyczerpano już fundusze na
+inwestycje. Natomiast są nie wykorzystane fundusze na remont
+kapitalny. Jednym słowem — kierownik Purtak chytrze zmrużył lewe
+oko — dokonamy „remontu kapitalnego” ruin zamkowych. Rozbierzemy
+stare mury i postawimy nowy klub.
+
+Nabrałem w piersi duży haust powietrza i oświadczyłem:
+
+— Przykro mi, ale to się nie uda. Przyjechałem tu właśnie w tej
+sprawie. Jestem przedstawicielem Ministerstwa Kultury i Sztuki.
+Stwierdziłem dewastację obiektu zabytkowego, za chwilę spiszę
+protokół i prześlę go do prokuratury w celu rozpoczęcia dochodzenia.
+Jednocześnie zakazuję jakichkolwiek dalszych prac na terenie zamku
+i w jego pobliżu.
+
+To mówiąc wyjąłem swoje pełnomocnictwo i położyłem je na biurku
+kierownika Purtaka.
+
+Czy wyobrażacie sobie zdumienie, a zarazem przerażenie Purtaka i
+pana Noska?
+
+Żaden z nich przez dłuższą chwilę nie był w stanie wydusić z siebie
+choćby słowa. Nosek poczerwieniał jak burak i głośno pociągał
+nosem. Purtak machnął gniewnie rękami i zanim wreszcie przemówił
+szybko zakrył mapę. Albowiem na tej mapie zamiast ruin zamkowych
+widniał zarys klubu.
+
+— Pan jest z Ministerstwa Kultury i Sztuki? — szepnął wreszcie,
+zaledwie rzuciwszy okiem na moje dokumenty.
+
+— Tak. I zabraniam dalszej dewastacji obiektu zabytkowego —
+powtórzyłem twardo.
+
+Purtak usiłował całą sprawę obrócić w żart. Roześmiał się z udaną
+radością:
+
+— Pan chyba nie mówi poważnie, że to jest obiekt zabytkowy. To kupa
+gruzu, proszę pana. Zupełnie bezużyteczna kupa gruzu. A my chcemy dla
+klasy robotniczej naszego wielkiego zakładu zbudować klub,
+wspaniały obiekt kulturalno-oświatowy. Wydaje mi się, że właśnie
+Ministerstwo Kultury i Sztuki powinno nam w tym pomóc.
+
+— Myli się pan — odparłem zimno. Cieszy nas, gdy jakiś zakład buduje
+klub dla swojej załogi. Ale nie może to nastąpić kosztem pozbycia się
+pamiątki historycznej. Jeśli w tym roku nie macie pieniędzy,
+zbudujecie klub w innym terminie. Ale ruin zamkowych rozbierać nie
+wolno. Stanowią one własność narodową, a także są pięknym
+elementem krajobrazu.
+
+Kierownik Purtak zmienił ton. Zaczął mi grozić:
+
+— Nasz ośrodek wczasowy nie należy do Ministerstwa Kultury i
+Sztuki. Podlegamy Ministerstwu Przemysłu Ciężkiego i tylko to
+ministerstwo może nam coś zakazać. Nasi robotnicy muszą mieć klub i
+będą go mieli, choćby dziesięć takich ruin zamkowych trzeba było
+rozebrać.
+
+— Znowu się pan myli — odrzekłem twardo. — Wiem, że ten ośrodek
+wczasowy należy do jednego z kluczowych zakładów pracy. Będę się
+cieszył, jeśli jego załoga znajdzie tu wypoczynek. Ale nie wolno
+zapominać, że robotnicy przyjeżdżają tutaj nie tylko po to, aby
+opalać się na słońcu i pływać po jeziorze. Chcą przede wszystkim
+zetknąć się z przyrodą i pięknym krajobrazem. Nie wolno go szpecić,
+bo tym samym odbiera się możliwość pełnego wypoczynku.
+
+— Wiem, kto pana tu nasłał! Winnetou! — histerycznie zawołał Purtak.
+— Ale my i jego stąd także potrafimy wykurzyć. To całe jezioro będzie
+wkrótce należeć do naszej fabryki. Załatwiamy to na najwyższym
+szczeblu. Nasz zakład to potęga. Czy sądzi pan, że istnieje siła,
+która potrafi przeciwstawić się nam, gdy zechcemy rozebrać ruiny i
+postawić klub dla załogi?
+
+— Tak — odpowiedziałem wcale nie przestraszony. — Tą wielką siłą
+będzie rozsądek. To prawda, że ośrodek należy do kluczowego
+zakładu. Jesteśmy dumni z waszej fabryki i z tego, co ona robi. Na
+pewno nie znajdzie się nikt w naszym kraju, kto by nie zechciał pomóc
+w tym, aby ośrodek był piękny i dobrze się w nim wypoczywało. Ale to
+nie może nastąpić kosztem niszczenia piękna krajobrazu, starych
+ruin, zabierania całego jeziora. Jeśli na półwyspie jest wam za mało
+miejsca, zamiast dziesiątków budek campingowych zbudujcie
+piętrowe pawiloniki. Wasz zakład stać na to. Dziwię się zresztą, że do
+tej pory nie zjawił się nikt z Ministerstwa Gospodarki Terenowej i
+Ochrony Środowiska i nie opieczętował waszego radiowęzła. Jeszcze
+teraz żyją na jeziorze dzikie łabędzie, dzikie kaczki, siwe czaple i
+kormorany. Ale przy takim wrzasku gigantofonów za rok wasi
+wczasowicze będą mogli te piękne ptaki oglądać jedynie w kinie, na
+ekranie telewizora albo na rycinie w książce.
+
+Odezwał się Nosek. Zachrypiał jak stary głośnik.
+
+— Realizujemy program opracowany w naczelnej dyrekcji. Program
+przewiduje: przy śniadaniu, obiedzie i kolacji — muzyka z
+głośników. A także przejażdżki motorówkami po jeziorze. Co wieczór
+potańcówka w stołówce. Dyrektor zapowiedział, że ma być wesoło.
+Ludzie przyjechali tu na wczasy, a nie na uroczystości pogrzebowe.
+
+— A może pan znowu się myli? — powiedziałem. — Może właśnie ten i ów z
+waszych robotników chce w ciszy postać z wędką nad wodą, a wasza
+motorówka zatruwa jezioro i powoduje zdychanie ryb?
+
+— Mówi pan jak Winnetou, który tu pana nasłał — zachrypiał znowu
+Nosek. — Ale to jezioro wkrótce będzie nasze.
+
+Doszedłem do wniosku, że dalsza dyskusja nie ma żadnego sensu.
+Napisałem przez kalkę protokół w trzech egzemplarzach, w którym
+opisałem dewastacje ruin zamkowych. Zakazałem w protokole
+dalszych prac w ruinach. Jeden egzemplarz protokołu pozostawiłem
+panu Purtakowi, drugi postanowiłem wysłać do prokuratury, a trzeci
+do Ministerstwa Kultury i Sztuki. Na tym skończyłem swoje czynności
+służbowe. Pożegnałem się z obydwoma panami bez podania ręki.
+Skłoniłem się im i poprosiłem o podpisanie przepustki. Gdy
+opuszczałem budynek administracji słyszałem, jak kierownik Purtak
+krzyczał na swoją sekretarkę:
+
+— Dlaczego pani nie sprawdziła, co to za jeden? To był opryszek z
+Ministerstwa Kultury i Sztuki, a nie z naszego ministerstwa. Przez
+panią zdradziłem mu nasze plany...
+
+Na ławeczce, tuż przy asfaltowej uliczce prowadzącej do portierni,
+siedzieli brzydka panienka w kostiumie kąpielowym i starszy pan w
+drucianych okularach na nosie. Wyglądało na to, że czekali, aż
+opuszczę gabinet kierownika i wyjdę z budynku.
+
+Na mój widok starszy pan wstał z ławki i zagrodził mi drogę.
+
+— Nazywam się Rudziński — oświadczył. — Pracuję w naszej fabryce w
+dziale głównego mechanika. Słyszał pan, co mówiłem sekretarce pana
+Purtaka? Pan jest z ministerstwa, prawda? Czy nie mógłby pan wpłynąć
+na Purtaka, żeby wyłączył gigantofony i przestał obwozić
+wczasowiczów tą przeklętą motorówką? Kąpać się nie można, przy
+brzegu pełno rozlanej oliwy.
+
+Bezradnie rozłożyłem ręce.
+
+— Jestem z Ministerstwa Kultury i Sztuki. Tomasz mam na imię —
+podałem rękę panu Rudzińskiemu, który od razu wzbudził moją
+sympatię. Może dlatego, że podobnie jak i ja nie lubił hałasu.
+
+— Mam na imię Halina — dygnęła przede mną młoda panienka. — Pracuję w
+księgowości. Szkoda, że pan nie jest z Ministerstwa Przemysłu
+Ciężkiego, bo potrafiłby pan zmusić Purtaka, żeby nadawał jakieś
+nowocześniejsze melodie albo rzeczywiście wyłączył gigantofony.
+Gdziekolwiek się popłynie jeziorem, wszędzie je słychać. Człowiek
+ma wrażenie, że jest na skrzyżowaniu Alej Jerozolimskich i
+Marszałkowskiej, a nie na wczasach. I kąpać się nie można, bo
+wychodzi się z wody pobrudzonym oliwą.
+
+Doszedłem do wniosku, że pracownicy tej fabryki powinni zostać
+poinformowani o bezprawnych poczynaniach Purtaka. Usiedliśmy
+więc na ławeczce i opowiedziałem im o dewastacji ruin zamkowych.
+Wspomniałem też o tym, co zdarzyło się w kawiarni, wspomniałem o
+tajemniczej Lidze do Walki z Hałasem, a także o tajnych planach
+Purtaka i Noska, zmierzających do wyrugowania z jeziora
+motorowodniaków i żeglarzy, i zawładnięcia wysepką i bindugą.
+
+— Ależ to okropne — oburzył się pan Rudziński — jeszcze dziś będę w
+Warszawie, a jutro zjawię się w fabryce. Może pan być pewien, że o tych
+wszystkich sprawach opowiem na najbliższym zebraniu rady
+zakładowej. Po co nam wyspa i binduga, skoro nie jesteśmy w stanie
+dobrze zagospodarować półwyspu? Przede wszystkim należy
+skanalizować ośrodek wypoczynkowy, bo teraz wszystkie ścieki
+spływają do jeziora, w którym się kąpiemy. Przez prawie cały rok
+pracuję w huku maszyn i na wczasach chciałbym odpocząć, a nie
+wysłuchiwać wrzasku gigantofonów.
+
+— I to ze starymi melodiami — dodała Halina.
+
+— Lubiłem chodzić na spacer do ruin zamkowych — dodał pan
+Rudziński. — Zauważyłem, że tam kręcą się jacyś robotnicy i
+rozbierają wewnętrzne mury. Myślałem, że zamek będzie
+odrestaurowany. Nawet mi przez myśl nie przeszło, że pan Purtak
+zamierza zbudować tam klub-kawiarnię. Czy pan sądzi, że robotnik
+nie docenia piękna starych budowli? Nasz zakład stać na to, aby
+zbudować nowy klub, może jeszcze nie w tym roku, ale w następnym.
+Roczne plany wykonujemy z dużą nadwyżką i mamy ogromny fundusz
+socjalny właśnie na tego rodzaju cele.
+
+Uściskałem mocno jego prawicę.
+
+— Cieszę się, że znalazłem u pana zrozumienie. I bardzo będę rad,
+jeśli rzeczywiście poinformuje pan o tych wszystkich sprawach
+waszą radę zakładową.
+
+Usłyszeliśmy klakson autokaru.
+
+— To na mnie trąbią — rzekł pan Rudziński. — Żegnam więc. I proszę mi
+zaufać. Ja już poruszę niebo i ziemię, aby tu przyjechali
+przedstawiciele dyrekcji i rady zakładowej.
+
+Pan Rudziński truchtem pobiegł do autokaru, a ja pocałowałem rączkę
+panny Haliny.
+
+— Pozwolę sobie panią pożegnać. Wykonałem swój obowiązek służbowy i
+także wyjeżdżam ze Złotego Rogu. Wprawdzie właśnie od dziś
+rozpoczynam urlop, ale nie zamierzam go spędzać nad jeziorem, gdzie
+panuje taki hałas.
+
+Oddałem przepustkę i po chwili już siedziałem w wehikule, który
+oczekiwał na mnie w pobliżu ruin zamkowych. Zakręciłem starterem i
+uruchomiłem silnik. Potem ruszyłem ostro, rad, że za chwilę opuszczę
+Złoty Róg i jezioro Zmierzchun.
+
+Lecz po chwili zacząłem odczuwać narastający we mnie niepokój,
+jakbym chciał pozostawić jakąś nie załatwioną sprawę. A przecież
+chyba właściwie wypełniłem polecenie służbowe w Złotym Rogu.
+Dokonałem lustracji, spisałem protokół i zabroniłem dalszej
+dewastacji zamku. Więc czemu ów niepokój i niezadowolenie ciągle
+mnie nie opuszczały?
+
+I gdy podjeżdżałem do kawiarni, przyczyna mego nastroju stała się
+jasna. Zrozumiałem, że potępiam siebie za chęć ucieczki znad tego
+jeziora. Należał mi się wprawdzie zasłużony wypoczynek, jak wszystkim
+pracującym ludziom, ale czy leżało w moim charakterze przechodzić
+obojętnie obok dziejącego się zła? Czy przez przypadek nie stałem się
+posiadaczem tajemnicy ujawnionej mi przez Purtaka?
+
+Nad jeziorem Zmierzchun szykowała się podstępna intryga, mająca na
+celu usunięcie stąd żeglarzy i motorowodniaków. Kierownik Purtak
+zamierzał przejąć kontrolę nad całym jeziorem i wyrzucić stąd
+tajemniczego Winnetou. Czyż mogłem pozostać na uboczu tych wydarzeń?
+
+Są ludzie, którzy narzekają na brak przygód. Ja ich mam zawsze
+nadmiar. Albowiem tylko obojętnych na zło omija przygoda.
+
+Zatrzymałem się przed kawiarnią w Złotym Rogu i znowu wszedłem do
+wnętrza.
+
+Jak przedtem, zobaczyłem w kawiarni gromadkę motorowodniaków i
+żeglarzy, z szeklami uczepionymi do pasków spodni. Zmieniło się tu
+tylko tyle, że panowała teraz cisza. Poprosiłem kelnerkę, aby
+umożliwiła mi rozmowę z kierowniczką kawiarni.
+
+— Mam na imię Tomasz — przedstawiłem się Krwawej Mary. —
+Przyjaciele nazywają mnie Pan Samochodzik, ponieważ posiadam
+bardzo dziwaczny samochód. Pracuję w Ministerstwie Kultury i Sztuki
+i przybyłem tutaj służbowo, aby uniemożliwić ośrodkowi
+wypoczynkowemu dalszą rozbiórkę zabytkowych ruin. Załatwiłem tę
+sprawę i zamierzałem stąd odjechać, ale zainteresowała mnie osoba
+Winnetou i postanowiłem go odwiedzić. Czy mogłaby mi pani
+powiedzieć, któż to jest naprawdę ów Winnetou i jak do niego dojechać?
+
+Krwawa Mary popatrzyła na mnie z dużym zainteresowaniem.
+
+— Uniemożliwił pan dalszą rozbiórkę ruin? To wspaniale! Wyobrażam
+sobie, jak wściekał się kierownik Purtak, który miał zamiar wybudować
+tam klub. Cieszę się z tego, bo lubiłam chodzić na spacery do ruin.
+
+Usiedliśmy przy służbowym stoliku, gdzie można było swobodnie
+porozmawiać. Zauważyłem, że gdy tylko wspomniałem o Winnetou, jej
+oczy zabłysły i wydawało mi się, że dojrzałem w nich jak gdyby
+mgiełkę rozmarzenia.
+
+— Pyta pan o Winnetou? — odezwała się po chwili. — No cóż, niewiele
+mogę panu o nim powiedzieć. Przybył tu przed trzema laty z Warszawy.
+Porzucił miasto i postanowił osiedlić się w głuszy leśnej. Jest
+plastykiem z wykształcenia, o ile wiem, zajmuje się przede wszystkim
+ilustrowaniem książek. Przed czterema laty otrzymał nagrodę
+państwową I stopnia, a z nią dość dużą sumę pieniędzy. Wtedy kupił tu
+kawałek nieużytku i zbudował dom z bali drewnianych, ten swój
+słynny wigwam.
+
+— A skąd u niego te skłonności indiańskie, jeśli tak to można określić?
+
+— Podobno już od dzieciństwa lubił rysować Indian. Potem zyskał
+uznanie w Polsce i na świecie jako znakomity ilustrator książek
+Karola Maya. Nawet otrzymał stypendium do Stanów Zjednoczonych,
+był tam jakiś czas, ilustrując książki o Indianach i poznając
+indiański folklor. Przywiózł do kraju wiele indiańskich strojów i
+innych przedmiotów, pióropuszy i tomahawków, nawet bęben wojenny.
+Jego dom nad jeziorem to takie małe muzeum indiańskiego folkloru.
+Młodzież w Złotym Rogu przezwała go Winnetou, a on przyjął to
+przezwisko jako własne imię i posługuje się nim w rozmowie z
+przyjaciółmi.
+
+— Dobrze mu się powodzi?
+
+— Nie wiem — rzekła w zamyśleniu. — Nikomu o tym nie mówi, ale myślę,
+że zarabia bardzo mało. Mieszka daleko od Warszawy, daleko od
+wydawnictw i redakcji. Bardzo rzadko przysyłają mu jakieś zlecenia
+na wykonanie ilustracji. Ale on ma też małe wymagania. Jest samotny,
+upitrasi sobie byle co i byle jak. Drzew tu pod dostatkiem, więc ma
+czym ogrzewać swój wigwam. Kocha przyrodę i jest szczęśliwy, że może
+codziennie oglądać jezioro i przebywać w sąsiedztwie ogromnego
+lasu. Na tym tle ma zresztą bardzo wiele przeróżnych dziwactw. Należy
+do naszego koła łowieckiego, ale krzywo patrzy na wszystkich
+myśliwych, którzy strzelają do zwierzyny z nowoczesnej broni. On sam
+posiada staroświecką dubeltówkę i oczywiście nigdy nic nie potrafi
+upolować. Kiedyś, wydaje mi się, że mnie nawet lubił. Ale od czasu,
+gdy przybyli tu zagraniczni turyści na polowanie i ja im pomagałam
+(dostałam potem od nich w nagrodę sztucer z lunetą), on powiedział,
+że jestem morderczynią zwierząt i nazwał mnie Krwawą Mary. Jego
+cichym marzeniem jest, aby myśliwi polowali za pomocą łuku i strzał.
+To śmieszne, prawda? A gdy zabiłam rogacza o rekordowym porożu, uznał
+mnie niemal za swego wroga i ledwo mi się kłania...
+
+— Czy słyszała pani o Miss Kapitan?
+
+— Nie. Nie mam pojęcia, kto to taki...
+
+W tym momencie przed drzwi kawiarni zajechał żółty terenowy łazik i
+do wnętrza wszedł szybko wysoki, barczysty mężczyzna w zielonym
+mundurze z dystynkcjami nadleśniczego.
+
+— To mój ojciec — rzekła Krwawa Mary i podniosła się od stolika.
+
+Nadleśniczy stanął w drzwiach kawiarni i groźnym wzrokiem omiótł
+gości. Miał wielki czerwony nos i bardzo niski, huczący bas.
+
+— Panowie żeglarze — zabrzmiał donośnie jego głos — zrobiliście mi
+wielką krzywdę. Oświadczam wam, że jeśli w ciągu dwudziestu czterech
+godzin nie znajdzie się mój ukochany pies, wypędzę was z bindugi i,
+na Jowisza, oddam bindugę panu Purtakowi.
+
+Krwawa Mary podeszła do ojca.
+
+— Co się stało, tato? — zapytała zdumiona.
+
+— A co, nic nie wiesz? — oburzył się. — Słyszałem, że i ty należysz
+do Ligi do Walki z Hałasem. Mówiłem ci przecież, że dostałem list z
+pogróżkami, podpisany przez tę ligę. Zagrozili mi, że jeśli wezmę
+się do żywicowania starodrzewu na prawym brzegu jeziora, zginie mój
+pies. Wczoraj miałem naradę z żywiczarzami i kazałem im rozpocząć
+prace w starodrzewie. I dziś mój Bil zniknął, przepadł. Nie ma go
+koło domu, nie ma go w lesie, pół dnia straciłem na szukanie. Porwano
+mojego ukochanego wyżła.
+
+Od stolika podniósł się jakiś żeglarz:
+
+— Proszę pana, to nie my. Nic o tej sprawie nie wiemy.
+
+Znowu zahuczał bas nadleśniczego:
+
+— Panowie żeglarze! Nie przyjmuję do wiadomości żadnych
+wyjaśnień. Oświadczam publicznie, że dałem rozkaz żywicowania, a
+następnie wycięcia starodrzewu nad jeziorem, bo taki mamy plan
+wyrębu. Nie lękam się waszych metod terroru. Bindugę, na której
+biwakujecie, mogę oddać robotnikom leśnym jako pastwisko dla krów i
+owiec lub przekazać w użytkowanie ośrodkowi wczasowemu. I zrobię
+tak, jeśli mój wyżeł nie znajdzie się w ciągu dwudziestu czterech godzin.
+
+To mówiąc nadleśniczy wyszedł z kawiarni, mocno trzaskając
+drzwiami. A w kawiarni zrobił się tumult. Żeglarze opuścili stoliki
+i otoczyli Krwawą Mary.
+
+— Proszę pani, to nie my. Nikt z nas nie ukradł psa pani ojcu. Niechże
+pani jakoś wpłynie na nadleśniczego. Poszukamy tego psa...
+
+Nie mogłem się już docisnąć do Krwawej Mary i opuściłem kawiarnię.
+Doszedłem do wniosku, że muszę jak najszybciej odnaleźć wigwam
+Winnetou i porozmawiać z nim o sytuacji nad jeziorem Zmierzchun.
+Moim zdaniem, sytuacja ta wyglądała bardzo groźnie.
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ TRZECI [top] <#toc>
+
+NA DRODZE DO WINNETOU • KTO BRUDZI JEZIORO? • CZY WOLNO GWIZDAĆ W LESIE?
+• SPOTKANIE • W LABIRYNCIE ŚCIEŻEK • STRZAŁ DO ODYŃCA • CZY JESTEM
+GREENHORNEM? • W WIGWAMIE • BLADA TWARZ • OPOWIEŚĆ WINNETOU • KTO JEST
+WROGIEM PRZYRODY? • PRZECIW KOMU NALEŻY WYKOPAĆ TOPÓR WOJENNY? • LIST OD
+TAJNEJ LIGI
+
+ 
+
+Nie uzyskałem adresu Winnetou, ale pamiętając, w jakim kierunku
+popłynęła jol Milczącego Wilka, domyśliłem się, że mieszka on
+najprawdopodobniej na prawym brzegu jeziora. Najłatwiej chyba
+byłoby znaleźć jego dom od strony wody, poszukując miejsca, gdzie
+przycumowano „Moby Dicka”. Ale choć wiatr uspokoił się już i na
+jeziorze pokazało się mnóstwo żaglówek i motorówek, nie
+zaryzykowałem wypłynięcia swoim wehikułem. Nie lubiłem bez
+potrzeby ujawniać wszystkich właściwości mego samochodu.
+Zdecydowałem więc, że pojadę wehikułem wzdłuż prawego brzegu
+(musiała tam być jakaś leśna droga), a potem napotkawszy kogoś w
+lesie, zapytam o właściwy kierunek.
+
+Zjadłem obiad w gospodzie ludowej w Złotym Rogu, nie chcąc tracić
+czasu na przygotowywanie sobie posiłku na kuchence gazowej. Z
+tego też względu nie przebrałem się w strój podróżny, lecz pozostałem
+w garniturze i białej koszuli z krawatem, jak przystało na urzędnika
+Ministerstwa Kultury i Sztuki. W tym to stroju wyjechałem z
+Warszawy, pomny, że jadę służbowo i będę musiał złożyć oficjalną
+wizytę w ośrodku wczasowym, a tego nie wypada przecież robić w
+gumiakach, welwetowych spodniach i wytartym swetrze.
+
+Dość szybko znalazłem na prawym brzegu piaszczystą leśną drogę, która
+to zbliżała się do jeziora, to znów od niego oddalała, ciągle jednak
+pozostając w pobliżu wody. Rósł tu ogromny sosnowy starodrzew,
+stosunkowo rzadki zresztą, ale o pięknym trawiastym podszyciu. W
+niebo sterczały wielkie sosny, przepuszczające ku ziemi dużo światła
+słonecznego, tak że teren ten przypominał wspaniały park. To o ten
+starodrzew walczyła z nadleśnictwem tajemnicza Liga do Walki z
+Hałasem, uciekając się nawet do terroru i porywając nadleśniczemu
+ulubionego psa.
+
+Wkrótce jednak starodrzew skończył się i napotkałem mnóstwo
+młodników świerkowo-sosnowych. Potem nad brzegiem jeziora otworzyła
+się niewielka polanka, gdzie zobaczyłem dwie syrenki i dwa żółte
+namioty, a więc zapewne przypadkowy biwak turystów. Pozostawiłem
+wehikuł na drodze i ruszyłem pieszo ku biwakowi, łudząc się, że może
+owi turyści wskażą mi drogę do Winnetou.
+
+Ale trafiłem niefortunnie. Obydwaj właściciele syrenek i żółtych
+namiotów oraz żon o pokaźnej tuszy i po dwojgu dzieci do lat
+dziesięciu — kłócili się ze sobą zawzięcie. Obydwaj zresztą
+postawili swoje namioty na dwóch końcach polany. Z wyglądu także
+stanowili swoje przeciwieństwa. Jeden był mały, łysy i gruby, a drugi
+wysoki, z obfitą czupryną, chudy.
+
+Mały, gruby, łysy wołał:
+
+— Jakim prawem myje pan swój samochód w wodzie z jeziora? Czy pan
+wie, że nawet jeziora mazurskie są już zatrute przez smary, benzynę i
+olej oraz przeróżne ścieki fabryczne? Około trzech procent
+powierzchni Wielkich Jezior Mazurskich stało się zupełnie martwe.
+Zanieczyszczono Niegocin i Bełdany, a teraz tacy jak pan chcą
+zanieczyścić jezioro Zmierzchun.
+
+Wysoki, owłosiony, chudy pogroził pięścią małemu:
+
+— A pan co robi? Pańska żona prała bluzkę w jeziorze w proszku ixi. Czy
+pan nie wie, że detergenty nie rozkładają się w wodzie i zatruwają
+ją na zawsze? A co ona zrobiła z dziećmi? Czy nie myła im głów
+szamponem i nie płukała w jeziorze? To pan zatruwa wodę, a nie ja. Ja
+myłem samochód w pewnym oddaleniu od jeziora i nosiłem wodę w
+kubełku. Natomiast takich jak pan, którzy zatruwają środowisko
+naturalne, powinno się usuwać znad wody.
+
+— Co takiego? Pan mi grozi?! — krzyczał gruby. — Co zaś tyczy mojej
+żony, to ona używała szamponu jajecznego, więc nie zatruła wody.
+
+Panowie kłócili się, ich żony pitrasiły obiad na kuchenkach
+gazowych, głośno grały tranzystorowe radia. Jednym słowem,
+prawdziwa „urlopowa sielanka” w gronie rodzinnym z miłym
+sąsiedztwem. Tym przyjemniejsza, że latorośle obydwu panów
+pluskały się przy brzegu, piszcząc i wrzeszcząc straszliwie.
+
+Czy tacy ludzie mogą wskazać drogę do Winnetou? — pomyślałem. I już
+chciałem zawracać do wehikułu, gdy nagle za moimi plecami cicho jak
+duch pojawił się mężczyzna w mundurze leśniczego, z dubeltówką
+przewieszoną przez ramię. Leśniczy był młody, w okularach,
+szczupły. Zasalutował i wyjąwszy z raportówki bloczek z mandatami
+oświadczył obydwu kłócącym się panom:
+
+— Zmuszony jestem obciążyć panów mandatami, po sto złotych od
+każdego. Panowie złamali przepisy, i to czterokrotnie.
+
+Kłótnia urwała się. Skłóceni panowie poczuli się solidarni, albowiem
+zaatakowała ich trzecia osoba.
+
+— Co takiego? Mandaty? Łamanie przepisów? Pan się myli, panie
+leśniczy, nie jesteśmy żadnymi chuliganami. Ja pracuję jako główny
+technolog w wielkim zakładzie. A ten pan jest inżynierem w
+zakładach jedwabniczych. Przyjechaliśmy tu na wypoczynek!
+
+Leśniczy rozłożył ręce.
+
+— Po pierwsze: rozbiliście obóz w miejscu nie wyznaczonym do tego
+celu. Po drugie: używacie kuchenek turystycznych także w miejscu do
+tego celu nie wyznaczonym. Po trzecie: jak wskazują ślady kół,
+przejechaliście przez młodnik i uprawę leśną, a, jak wiadomo, nie
+wolno wchodzić do młodników i upraw, zanim nie osiągną wysokości
+jednego metra i dwudziestu centymetrów. Po czwarte:
+zlekceważyliście napis na drodze: „Ostoja zwierzyny”.
+
+— To jest polanka leśna nad jeziorem, a nie żadna ostoja zwierzyny! —
+wołali solidarnie dwaj panowie. — Nie łamiemy tu krzaków, nie
+niszczymy drzewostanu.
+
+Leśniczy pokręcił głową:
+
+— Na tej polance leśnej zasialiśmy rośliny motylkowe, aby mogła się
+żywić zwierzyna leśna i nie szkodziła rolnikom w polu. A panowie
+swoimi namiotami i nogami zniszczyli kawałek poletka.
+
+Panowie spojrzeli pod nogi:
+
+— To nie jest trawa, lecz rośliny motylkowe? Nie jesteśmy rolnikami,
+nie znamy się na roślinach. Myśleliśmy, że to trawa.
+
+Leśniczy wzruszył ramionami i zaczął wypisywać mandat. Dodał przy tym:
+
+— A po piąte: i panowie, i wasze dzieci bardzo hałasują, co też jest
+zakazane.
+
+Oburzenie obydwu mężczyzn osiągnęło szczyt. Aż zachłystywali się,
+wołając na przemian:
+
+— Jak to? Gdzie mają się wyszumieć nasze dzieci? W domu krzyczeć im
+nie wolno, bo to przeszkadza sąsiadom. W szkole też nie wolno. To
+samo na ulicy. Zawsze im mówiliśmy: „Czego się drzesz, nie jesteś w
+lesie”. A teraz okazuje się, że i w lesie nie mogą się wykrzyczeć?
+
+Leśniczy wręczył im mandaty.
+
+— Niestety, nie mam dzieci i nie wiem, czy one muszą się wykrzyczeć.
+Natomiast znam przepisy, a te mówią, że w lesie hałasować nie wolno.
+Nie należy tu krzyczeć oraz jeździć pojazdami z zepsutymi tłumikami.
+Nie wolno także używać sygnałów dźwiękowych.
+
+— Do licha! — zawołał gruby jegomość — w takim razie w lesie nic
+nie wolno? To ja przez cały rok ciężko pracuję, kupiłem na raty
+samochód, żeby móc wyskoczyć z rodziną na zieloną trawkę, a tu się
+okazuje, że nigdzie nie wolno wypoczywać.
+
+— Wolno. Ale tylko w miejscach do tego celu przeznaczonych —
+cierpliwie wyjaśniał leśniczy. — Właśnie dlatego, że coraz więcej
+ludzi posiada samochody i coraz więcej ludzi chce korzystać z zieleni,
+wydano odpowiednie przepisy, aby zapobiec niszczeniu dobra, które
+należy do wszystkich. Las rośnie przez dziesiątki lat, a zniszczyć go
+można w jednej chwili. Jeśli turystyka będzie się rozwijać w takim
+tempie jak dotąd, być może przyjdzie czas, gdy wstęp do lasu będzie
+miał tylko ten, kto wykaże się znajomością przepisów obowiązujących
+w lesie; podobnie jak nie dopuszcza się na drogi publiczne nikogo,
+kto nie zna przepisów o poruszaniu się po drogach. Las ma określoną
+pojemność. Naukowcy twierdzą, że może on wchłonąć bez szkody
+najwyżej dwadzieścia osób na jeden hektar pod warunkiem, że osoby
+te będą jedynie spacerować po wyznaczonych ścieżkach, nie śmiecić i
+nie hałasować. Na biwaki wyznaczyliśmy specjalne pola namiotowe.
+
+— Ale tam nie można wytrzymać, taki jest hałas! — zawołał chudy
+jegomość. — Ciągle grają radia i gitary. W nocy spać nie można.
+
+— To jest chyba wina samych turystów. Panowie także włączyli swoje
+radia, a twierdzą, że szukają ciszy.
+
+Obydwaj panowie z bólem serca wyciągnęli z portfeli stuzłotowe
+banknoty. Widziałem na ich twarzach ogromne rozczarowanie. Nie
+tyle przykro im było z powodu utraty pewnej sumy pieniędzy, ile
+przykrość sprawiła świadomość, że rozwiały się ich wyobrażenia o
+urlopie spędzonym „sam na sam z naturą”, na łonie przyrody.
+
+Powróciłem na drogę do wehikułu, oczekując, aż leśniczy skończy
+rozmowę z turystami. To była osoba, która mogła mi wskazać drogę do
+Winnetou.
+
+— Pan na mnie czeka? — zapytał zdziwiony. — Muszę panu się przyznać,
+że nie lubię wypisywać mandatów. Niestety, muszę to robić bardzo
+często. Ot, na przykład w maju na skraju lasu natknąłem się na
+stojący wspaniały wóz. Właśnie wracali do niego dwie młode panie i
+pan. Nieśli bukieciki konwalii. Byli zdumieni, gdy obciążyłem ich
+mandatami, ponieważ konwalia majowa jest częściowo chroniona,
+wolno ją tylko zrywać dla celów leczniczych. Ów pan z bukiecikiem
+konwalii okazał się wybitnym konstruktorem, który buduje nasze
+okręty. A w lesie zachował się jak chuligan. Nie miał pojęcia, że nie
+wolno zrywać pachnących konwalii. W naszym społeczeństwie ciągle
+jeszcze żyje wyobrażenie, że w lesie można robić, co się chce.
+
+— Ma pan rację — zgodziłem się z nim. — Ale to sprawa całego naszego
+systemu wychowawczego. Jak mało ludzi wie, które rośliny są
+chronione. Do szkół wkroczyła już nauka o przepisach ruchu
+drogowego. Ale nikt nie uczy ludzi od młodych lat, co wolno robić w
+lesie lub nad jeziorem. Kiedy gwizdałem w domu, mój ojciec mówił do
+mnie: „Idź do lasu z tym gwizdaniem”. Za czasów mojego ojca wolno było
+gwizdać na wodzie i w lesie. Ale teraz trzeba się zachowywać cicho.
+
+— Cieszę się, że pan to rozumie — uśmiechnął się przyjaźnie leśniczy
+— choć wygląda pan na niedzielnego turystę, a tacy na ogół nie
+wykazują zrozumienia dla tych spraw.
+
+— Jestem z Ministerstwa Kultury i Sztuki. Szukam drogi do Winnetou
+— wyjaśniłem.
+
+Obejrzał mnie od stóp do głów z nowym zainteresowaniem. Wydawało mi
+się, że jak gdyby ironiczny uśmieszek przemknął po jego ustach na
+widok mojej białej koszuli, krawata, białej chusteczki w kieszonce
+marynarki.
+
+— Do niego nie dojedzie pan samochodem — oświadczył. — Od strony lądu
+wigwam Winnetou otaczają bagna, na których powstanie rezerwat
+łosi. Kiedyś można było przez nie przejechać samochodem, ale od
+czasu, jak się zerwał most na kanale melioracyjnym, do Winnetou
+prowadzą już tylko ścieżki. Wiele z nich jest fałszywych,
+wydeptanych przez zwierzynę, łatwo więc zabłądzić.
+
+— Nie można było mostu naprawić?
+
+— Po co? Tam będzie rezerwat łosi, na bagnach nie prowadzimy zrębów i
+trzebieży. A Winnetou woli chodzić ścieżkami, więc nikt nie jest
+zainteresowany w odbudowie mostu. Najłatwiej dostać się do
+Winnetou od strony wody. Niech pan wróci do Złotego Rogu, wynajmie
+łódkę i trzyma się prawego brzegu. Ujrzy pan leśną zatokę, wpłynie
+pan tam i zobaczy wigwam z drewnianych bali.
+
+Spojrzałem na zegarek.
+
+— Trochę za późno na powrót do Złotego Rogu. Mam do niego pilną
+sprawę, więc zaryzykuję pieszą wędrówkę. Do licha, potrafię chyba
+odróżnić ścieżkę łosi od ścieżki wydeptanej przez ludzką stopę.
+Gdybym tylko mógł tu gdzieś zostawić swój wehikuł...
+
+Znowu coś w rodzaju uśmieszku przemknęło po twarzy leśniczego.
+Wydawało mi się, że ubawiła go myśl o mojej wędrówce przez bagna.
+
+— O pół kilometra dalej znajduje się moja leśniczówka — powiedział
+— na podwórku może pan pozostawić samochód.
+
+Zapraszającym gestem wskazałem mu miejsce w wehikule. Wsiadł i
+ruszyliśmy do jego domu. Gdy powiedziałem, że przybyłem, aby
+wstrzymać rozbiórkę starego zamku na lewym brzegu, nabrał do mnie
+sympatii.
+
+— Ośrodek wczasowy bardzo się tutaj szarogęsi — stwierdził. —
+Ciągle są z nimi jakieś kłopoty. Na lewym brzegu też mam trochę lasu i
+aż serce mi się kraje, że każdej jesieni odkrywam sterty śmieci, całe
+połacie papierzysk i puszek po konserwach, puste butelki, które na
+słońcu działając jak soczewka, mogą wzniecić pożar. Ale trudno
+zabronić wczasowiczom spacerów po lesie. Na szczęście, na prawy
+brzeg rzadko im się chce przychodzić. Co najwyżej dopływają
+łódkami i zaśmiecają tylko sam brzeg jeziora. Najgorsze są jednak
+te wieczorne krzyki w ośrodku, dźwięki muzyki, nawoływania i
+oczywiście jazgot motorówek. Kormorany już się od nas wyniosły,
+uciekną także i siwe czaple, które tu miały swoje miejsca lęgowe.
+
+— Czy to prawda, że Winnetou wykopał topór wojenny przeciw
+motorowodniakom i ośrodkowi wczasowemu? — zapytałem.
+
+— Nic o tym nie wiem — rzekł. — Słyszałem tylko, że napisał memoriał
+do Państwowej Rady Ochrony Przyrody i Urzędu Rady Ministrów z
+propozycją, aby nasze jezioro objąć strefą ciszy.
+
+Rozmowa urwała się, bo droga doprowadziła nas do zbudowanej z
+czerwonej cegły i krytej dachówką dużej leśniczówki. Dość szeroki,
+zielony od rzęsy kanał łączył leśniczówkę z jeziorem Zmierzchun. Na
+czerwonym domu widniał napis: Bukownica. Leśniczówka składała się z
+kilku budynków gospodarczych ogrodzonych płotem z siatki. Na drugim
+brzegu kanału rozciągał się bukowy las. Dostać się tam było można
+przechodząc przez wąski most z pni drzewnych.
+
+Okazało się, że w tym ustronnym zakątku leśniczy mieszka tylko z
+żoną, nauczycielką w szkole w Złotym Rogu. Na podwórku kręciło się
+kilka białych gęsi i stado kur, między którymi biegał młody piesek,
+skrzyżowanie wyżła z terrierem. Wczasowiczów nie zauważyłem, więc
+pomyślałem, czy nie warto by zatrzymać się tu na wypoczynek
+urlopowy. Ale była to sprawa przyszłości, na razie zamierzałem
+nawiązać kontakt z Winnetou.
+
+— Musi pan przejść przez kanał i dalej maszerować leśną drogą, a
+później ścieżkami, trzymając się jednak brzegu jeziora — objaśniał
+leśniczy. — Ostrzegam jednak, że to droga trudna i niebezpieczna.
+
+Nie bałem się ani trudów, ani niebezpieczeństw. Wehikuł
+pozostawiłem na podwórku i natychmiast wyruszyłem w drogę.
+
+Jak wspomniałem, po południu wiatr ucichł i zaraz zrobiło się
+upalnie, a nawet duszno. Im bardziej zagłębiałem się w las, tym
+trudniej mi się w nim oddychało. I im bliżej byłem bagien, tym
+zacieklej atakowały mnie ogromne roje komarów i wielkich
+krwiożerczych bąków. Lubią one bytować na terenie o wilgotnym
+podłożu, a są tak natrętne i spragnione krwi, że nie odstrasza ich
+wymachiwanie rękami. Dopiero uderzenie dłonią i śmierć kładzie kres
+ich krwiożerczemu atakowi. Każde zaś ukąszenie to bolesny bąbel na
+skórze.
+
+Wkrótce trafiłem na miejsce, gdzie droga leśna skręcała raptownie w
+prawo, aby ominąć rozległą dolinę, porośniętą bagiennym lasem.
+Domyśliłem się, że do Winnetou należało iść na wprost, wąską ścieżką
+przez bagna.
+
+Las, przez który odtąd maszerowałem, był to tak zwany ols jesionowy.
+Królowały tu jesiony i olsze, rosły też wiązy, dęby i brzozy, a na
+wzgórkach trafiały się świerki. Widziałem też krzaki leszczyny,
+czeremchy, czarnego bzu i czarnej porzeczki, podlegającej
+częściowej ochronie. Jej owoce i liście, a także młode pędy mają
+zastosowanie w lecznictwie i przemyśle; tyle jej zbierano, że ta
+kiedyś tak popularna smorodina trafia się już coraz rzadziej. Na dnie
+lasu zasiedlił się bluszcz kurdybanek, kozłek lekarski, przytulia i
+rzadki u nas, podlegający całkowitej ochronie — kruszczyk błotny o
+lancetowatych liściach na długiej, półmetrowej, niemal nagiej łodydze.
+
+Ścieżka wiła się jak wąż, omijając trzęsawiska ze smrodliwą wodą i
+spróchniałe trupy przewróconych drzew. Gęste liście starych jesionów
+i olsz zasłaniały słoneczne światło. Panująca duchota czyniła
+jeszcze bardziej zjadliwymi żyjące tu komary i bąki bydlęce. Rzecz
+ciekawa — samczyk bąk żywi się jedynie nektarem kwiatów, a tylko
+samica jest tak krwiożercza.
+
+Na pniach jesionów i olsz widziałem stojące na wyprostowanych
+nóżkach gzy sarnie i jelenie, oczekujące tu na swoje ofiary —
+zwierzynę płową. Pozostawiają one na ich skórze swoje jaja, które
+potem zwierzę zlizując — wchłania. Larwy gzów wędrują przez ciało
+zwierzęcia i w końcu usadawiają się blisko jego grzbietu, ujawniając
+się na skórze w formie wstrętnego ropiejącego wrzodu.
+
+Od czasu do czasu atakował moją twarz, ręce i szyję owad podobny do
+muchy — strzyżak jelenica — twardy, brunatno-czarny, o dużej głowie
+i ostrej kłujce. Jego ukąszenie jest bolesne i zwykłe klapnięcie
+dłonią nie wystarcza, aby go zabić. Bez żadnego bólu traci skrzydła i
+dalej boleśnie kąsa.
+
+Szedłem więc wolno, bo nie tylko musiałem oganiać się od żądnych
+mojej krwi owadów, ale i uważać, aby w swych płytkich pantoflach nie
+wdepnąć w błoto, kryjące się pod zdradliwym, miękkim kożuchem mchów
+lub trawy.
+
+W tym lesie było chyba mnóstwo przeróżnej zwierzyny. Świadczyły o
+tym nie tylko ślady racic łosi i jeleni, saren i kozłów, wyraźnie
+odbite w błocie, ale tu i ówdzie widziało się całe połacie ziemi
+zrytej kłami dzików, czyli jak się to mówi w języku myśliwych,
+„zbuchtowanej”. Nieliczne świerki, widoczne na małych
+wzniesieniach, nosiły ślady „spałowania” przez rogacze, czyli na
+wysokości ich łbów zostały odarte z kory. Tak osłabione drzewa łatwo
+potem atakuje kornik, największa plaga naszych lasów.
+
+Ścieżka nagle rozdzieliła się na trzy wąskie dróżki. Która z nich
+prowadziła do Winnetou?
+
+Wybrałem tę od strony jeziora, bo przecież podobno nad wodą znajduje
+się wigwam tego arcyciekawego człowieka. Ale po kilkudziesięciu
+krokach drogę zagrodził mi szeroki i głęboki kanał odwadniający.
+Musiałem zawrócić aż do rozstaju ścieżek i tym razem wybrałem dróżkę
+od prawej strony, a więc najdalszą od brzegu jeziora.
+
+Szedłem i szedłem, a nogi coraz bardziej zapadały się w porośniętą
+mchem ziemię. Pantofle pokryło mi błoto, twarz oblepiły rozciągnięte
+między pniami grube pajęczyny. Potem trafiłem na szeroko rozlaną
+kałużę zielonkawego błota. Może zawrócić? — pomyślałem. Na błocie
+leżał jednak omszały pień starego jesionu. Postanowiłem przejść po nim
+aż na drugą stronę rozlewiska. Wydawało mi się bowiem, że dalej już
+teren jest suchy i trochę wzniesiony, a więc może właśnie tam
+zaczynało się królestwo Winnetou...
+
+Wstąpiłem na pień i balansując na nim jak linoskoczek wolno
+szedłem nad zieloną pokrywą błota. Pień nie był na szczęście
+spróchniały i szło się po nim zupełnie dobrze. Tyle tylko, że
+musiałem utrzymywać równowagę za pomocą szeroko rozstawionych
+rąk, przez co łatwy dostęp do mojej twarzy miały stada komarów i
+wściekłych gzów. Skorzystały z okazji i gryzły mnie niemiłosiernie,
+nieomal oblepiając mi twarz, kark i dłonie.
+
+Raptem jakiś giez uderzył mnie w oko tak boleśnie, że dłońmi
+złapałem się za twarz. Ta chwila wystarczyła, abym stracił
+równowagę i zsunął się z pnia wprost w zielonawo-czarną maź.
+
+Wpadłem w bagno po kolana. Na domiar złego przewróciłem się i od
+stóp do głów umazałem swój garnitur. W opłakanym stanie były teraz
+moja koszula, krawat i biała chusteczka wyglądająca z kieszonki.
+
+Na brzegu chciałem się osuszyć z błota, lecz okazało się, że jeszcze
+gorzej się brudzę, ręce bowiem miałem uwalane w mule. A rąk nie było
+gdzie umyć.
+
+Rozejrzałem się po lesie i stwierdziłem, że znajduję się jakby na
+dość sporej wysepce wśród bagien. Rosły tu stare świerki i
+przychodziło mnóstwo dzików, bo pnie u dołu nosiły ślady czochrania
+się zwierząt. Dziki ocierały się tak długo, aż obdarły pień z kory i
+świerk puścił żywicę. Na pniach pozostały kłaki i przylepiona do nich
+szczecina.
+
+Na chwilę stanąłem nieruchomo, aby odpocząć po niefortunnej
+wędrówce. Ciągle miałem wątpliwości, czy jestem na właściwej
+drodze. Może należało jednak pójść środkową ścieżką?
+
+Wtem usłyszałem łomot i trzask łamanych gałęzi. A potem jak
+błyskawica wyskoczył z gęstwiny ogromny odyniec. Równocześnie,
+nieomal nad swoim uchem, usłyszałem strzał z dubeltówki. Niecelny
+był to strzał, bo odyniec w ogromnych susach przebiegł obok mnie i
+przepadł w drugim końcu wyspy. Jeszcze jakiś czas słyszałem łomot jego
+racic i szelest liści na krzakach, przez które się przedzierał.
+
+Za moimi plecami zabrzmiał głos ludzki:
+
+— Jakiż zły duch sprowadził tutaj bladą twarz?
+
+Spoza pnia grubego świerka wyszedł Winnetou z dubeltówką w ręku.
+Tak, to był on — ogorzała twarz, myśliwsko-indiański strój, na
+nogach mokasyny z miękkiej skóry.
+
+Obrzucił mnie niechętnym spojrzeniem. Oczywiście nie uszedł jego
+uwagi mój urzędniczy garnitur uwalany błotem, zielonkawa od bagna
+biała koszula i chusteczka. Twarz też chyba miałem ubrudzoną błotem i
+zakrwawioną od ukąszeń komarów.
+
+— Blada twarz wybrała się na spacer? — rzekł. — A ja od dwóch miesięcy
+na próżno zaczajam się tutaj na odyńca. Szable jego oceniam na
+dwadzieścia cztery centymetry długości, a fajki mają obwody co
+najmniej osiem centymetrów. Ale blada twarz tego zapewne nawet nie
+rozumie, bo wygląda na greenhorna.
+
+Byłem zły, że ogląda mnie w tak opłakanym stanie, i odburknąłem:
+
+— Spudłował pan i to wszystko. Trzeba było celniej strzelać. Miał pan
+go od siebie na czterdzieści metrów.
+
+— Słusznie — skinął głową. — Ale moja strzelba niesie celnie tylko na
+małą odległość. Nie używam sztucera z japońską lunetą, nie jestem
+mordercą zwierząt jak owa Krwawa Mary, która buszuje w tych lasach.
+Ale blada twarz, która jest greenhornem, nie odpowiedziała jednak na
+moje pytanie: co robi na tych bagnach? Proszę mi wybaczyć moją
+ciekawość, mam jednak prawo o to pytać.
+
+To mówiąc odgiął klapę swojej kurtki i pokazał mi błyszczący i
+kolorowy znaczek ze stylizowanym żubrem i świerkami oraz wyraźnym
+napisem: /Straż Ochrony Przyrody/.
+
+Tak, miał prawo pytać, co robię na tych bagnach i czy w sposób
+właściwy przeszedłem przez teren leśny.
+
+— Przyszedłem tutaj, aby spotkać się z panem, jeśli to pan jest owym
+słynnym Winnetou.
+
+— Tak, ja nim jestem, choć nie wiem, czy słynnym.
+
+— Pracuję w Ministerstwie Kultury i Sztuki. Przybyłem do Złotego
+Rogu, aby zapobiec dewastacji starego zamku. Zadanie swoje
+wykonałem, ale jednocześnie dowiedziałem się o sprawach, które i
+pana mogą zainteresować.
+
+— To ja zasygnalizowałem pańskiemu ministerstwu, że Purtak
+rozbiera stary zamek — stwierdził. — Cieszę się, że mój sygnał
+wywołał oddźwięk.
+
+I dodał, patrząc na mój uwalany błotem garnitur:
+
+— Musi się pan doprowadzić do porządku. Zapraszam bladą twarz do
+swego wigwamu. To już bardzo blisko od tego miejsca.
+
+Zgodziłem się pójść do niego, bo zamierzałem porozmawiać o
+sytuacji nad jeziorem. Traktował mnie nieco pogardliwie, jak
+niedzielnego turystę, ale miałem nadzieję, że przy bliższym
+poznaniu nabierze do mnie zaufania.
+
+Poprowadził mnie znaną tylko sobie ścieżką, ledwo widoczną na
+bagnach. Wkrótce wydostaliśmy się z grząskiej kotliny i stanęliśmy
+na twardym gruncie, wśród starych buków. Po kilkudziesięciu krokach
+otworzyła się przed nami mała polana, ograniczona kanałem
+melioracyjnym, brzegiem jeziora i wysoką palisadą zaostrzonych
+pni świerkowych. Na środku polanki ujrzałem mały dom, niski a długi,
+zbudowany z grubych bali. Pokrywał go stromy dach z białego
+eternitu. Do brzegu jeziora prowadziła ścieżka, a przy brzegu
+znajdował się drewniany pomost. Cumowały tu „Moby Dick” i dwie
+podługowate łodzie wyrobione z pnia drzewa, prawdziwe indiańskie kanu.
+
+Piękne to było miejsce. Zaplecze stanowiły las bukowy i bagnisty ols
+jesionowy, z drugiej zaś strony rozlewała się zatoka. Spokojną jej
+toń pokrywały ogromne liście grążeli, nenufarów i lilii wodnych,
+brzegi obrastały trzciny i sitowie. W pobliżu dostrzegłem ogromne
+gniazdo łabędzia, tu i ówdzie buszowały łyski, nurki i cyranki. Nie
+docierały tutaj motorówki, a Winnetou w swym kanu sunął chyba przez
+wodę bezszelestnie jak duch, była to więc prawdziwa ostoja dzikiego
+ptactwa.
+
+Winnetou otworzył furtkę w palisadzie i wprowadził mnie na
+podwórze, a potem do wnętrza domu.
+
+Nie było tam ścian działowych, lecz tylko jedna ogromna izba o
+ścianach wyłożonych drewnem i obelkowanym suficie. Izba miała jakby
+trzy poziomy, które oddzielały od siebie balustradki. W środkowej
+części, najniższej — znajdował się ogromny kominek z wielkim
+paleniskiem, a przy nim ławy z bali drzewnych. Na wyższym podeście
+były sypialnia i pracownia Winnetou — zobaczyłem tam prosty,
+zrobiony z desek tapczan i stół zarzucony kartonami papieru. Na
+drugim, wyższym poziomie znajdowała się sypialnia dla gości,
+zauważyłem tam także tapczan i niski stolik z ławami. Podłogi na
+podestach pokrywały skóry dzików, na drewnianych ścianach wisiały
+pióropusze indiańskie, łuki, maski, tomahawki, dzidy, jednym słowem
+— prawdziwe muzeum indiańskiego folkloru.
+
+Elektrycznego oświetlenia tu nie było, wszędzie widziało się
+drewniane świeczniki i ozdobne stare lampy naftowe.
+
+— Oto i mój wigwam — z dumą w głosie oświadczył Winnetou.
+
+Na kominie płonął ogień, w garnku zawieszonym nad płomieniem coś
+się gotowało. A przy kominie siedział Milczący Wilk i juzingiem[13]
+<#p13> obszywał kausze[14] <#p14> liny fałowej do wciągania żagla.
+
+Zobaczywszy mnie Milczący Wilk odłożył swoją robotę i pytająco
+spojrzał na przyjaciela.
+
+— Przyprowadziłem bladą twarz, która zabłąkała się na bagnach i
+wygląda na greenhorna — przedstawił mu Winnetou moją osobę. — Ta
+blada twarz pracuje w Ministerstwie Kultury i Sztuki i dokonała
+wspaniałego czynu: zabroniła Purtakowi rozbiórki starego zamku.
+Dlatego Winnetou przyjął ją życzliwie i pomoże jego szaty
+doprowadzić do porządku.
+
+Milczący Wilk wstał ze swego miejsca i skłonił się kładąc rękę na piersi:
+
+— Wrogowie Purtaka są przyjaciółmi Milczącego Wilka. Blada twarz
+znajdzie wygodne miejsce na ławie koło komina.
+
+Uśmiechnąłem się. W tym dziwnym domu, gdzie na ścianach wisiały
+indiańskie pióropusze, łuki i kołczany pełne strzał, nagle doznałem
+uczucia, jakbym odbył podróż w krainę dzieciństwa. Wtedy także
+mówiono do mnie takim właśnie językiem. Na podwórku wielkiej
+kamienicy, gdzie mieszkałem, nosiłem pióropusz, podarunek od ojca.
+Mój starszy brat był Duchem Puszczy, a ja Sokolim Okiem. Potem
+przeżywaliśmy przygody Skórzanej Pończochy, byliśmy bohaterami
+powieści Kiddy — dziecię obozu: Janem Wilczą Łapą i innymi postaciami
+ze wspaniałych książek o życiu westmanów i Indian. I oto nagle znowu
+wkroczyłem w tę krainę. Było dla mnie oczywiste, że ci dwaj ludzie —
+ów Winnetou i żeglarz przezwiskiem Milczący Wilk — jak gdyby
+prowadzili dalej dawną, piękną zabawę. Może robili to, aby wyzwolić
+się od trosk codzienności? A może krył się w tej ich zabawie jeszcze
+jakiś inny, głębszy sens, który miałem dopiero w przyszłości
+zrozumieć? Czymś niegrzecznym byłoby nieprzestrzeganie w tym domu
+stylu, jaki narzucał gospodarz. Jeśli chciałem znaleźć w tych
+ludziach przyjaciół, powinienem był włączyć się w ich zabawę. I nie
+powiem, abym czynił to z przykrością. W głębi duszy tliła i we mnie
+tęsknota za tamtymi beztroskimi latami.
+
+Przyłożyłem więc także dłoń do piersi w miejscu, gdzie bije serce,
+skłoniłem się i oświadczyłem:
+
+— Przybyłem do tego wigwamu ze słowami przyjaźni na ustach i sercem
+pełnym życzliwości. Cieszę się, że mogłem poznać sławnego męża,
+Winnetou, i jego przyjaciela i brata, wspaniałego żeglarza,
+Milczącego Wilka. Przygnała mnie tu troska o los tej okolicy, której
+zagraża wielkie niebezpieczeństwo. Przybyłem także, aby was ostrzec.
+Imię moje nie jest wam zapewne znane. Przyjaciele nazywają mnie Pan
+Samochodzik.
+
+Winnetou, który w tym momencie niósł dla mnie miskę pełną wody,
+zatrzymał się tak raptownie, że woda chlusnęła na podłogę.
+
+— Czy to znaczy, że blada twarz jest wielbicielem owych cuchnących,
+blaszanych koni zwanych automobilami?
+
+Nie od razu odpowiedziałem na pytanie. Odebrałem od Winnetou miskę
+z wodą. Czyszcząc ubranie, twarz i ręce widziałem ich niechętne
+spojrzenia skierowane na mnie i nie przestawałem się uśmiechać.
+Bawiła mnie ta sytuacja. Śmieszyła mnie myśl, że oto ja, człowiek,
+któremu nieustannie towarzyszyła przygoda, uznany zostałem za
+niedzielnego turystę, wielbiącego zapach spalin samochodowych.
+
+Gdy skończyłem czyszczenie ubrania, odezwałem się:
+
+— Posiadam starego grata, którym jeżdżę po kraju, bo tego wymagają
+moje czynności służbowe. Od czasu do czasu słucham radia. Niekiedy
+także oglądani program w telewizji. Czasami chodzę do kina. Ale
+kocham także ciszę lasów i jezior, jestem wrogiem tych, co ją
+zakłócają. Wiem, jak należy zachować się na ulicy, na szosie, w
+lesie, na jeziorze. Korzystam z dorobku cywilizacji, ale to nie
+znaczy, że nie będę bronił przyrody przed cywilizacją i jej zgubnym
+wpływem. Howgh — zakończyłem po indiańsku, pamiętając jeszcze
+lekturę książek Karola Maya.
+
+— Pshaw — zaklął cicho Winnetou. — Blada twarz przemawia bardzo dumnie.
+
+A ja mówiłem dalej:
+
+— Nad tą okolica zawisło wielkie niebezpieczeństwo. Winnetou i
+Milczący Wilk popełnili kilka błędów. Obawiam się, że jeśli nie
+weźmiecie do serca tego, co chcę wam powiedzieć, wasze plany
+uczynienia z tej okolicy oazy spokoju wezmą w łeb, a i was stąd
+wkrótce wyrzucą. Po wykonaniu swego służbowego zadania miałem
+zamiar wyjechać. Ale pozostałem i przyszedłem tutaj, ponieważ
+również kocham przyrodę.
+
+— Pshaw — zaklął cicho Winnetou. — Blada twarz ma twarz? I czy mamy
+otworzyć uszy dla człowieka, który nie rozróżnia ścieżki łosi od
+ścieżki ludzi?
+
+— Zmylił mnie pański trop — odparłem. — Szedł pan ścieżką łosi, aby
+zapolować na dzika. Dlatego zabłądziłem na bagnach. Ale zanim wyłożę
+swoją sprawę, zadam wam jedno pytanie i bardzo proszę o szczerą
+odpowiedź. Od tego zależy bardzo wiele.
+
+— Proszę, niech blada twarz nas pyta — kiwnął głową Winnetou.
+
+— Gdy przyjechałem do Złotego Rogu, usłyszałem, że powstała tu tajna
+Liga do Walki z Hałasem. Czy naprawdę istnieje taka liga i czy
+panowie do niej należą?
+
+— Nie — odparł Winnetou. — Nie należymy do tej ligi. Ale sercem i
+duszą jesteśmy po jej stronie.
+
+— Wierzę — kiwnąłem głową. — Świadczy to jednak, że
+niebezpieczeństwo wygląda groźniej, niż mogłem przypuszczać.
+
+— Niech blada twarz mówi, bo tracę cierpliwość... — mruknął Winnetou.
+
+— Gdy zjawiłem się w ośrodku wczasowym, kierownik Purtak,
+wprowadzony w błąd przez sekretarkę, wziął mnie za przedstawiciela
+Ministerstwa Przemysłu Ciężkiego i wtajemniczył w swoje plany.
+Otóż zamierza on powiększyć ośrodek o bindugę, gdzie biwakują
+żeglarze, i o wyspę, gdzie cumują swoje łajby motorowodniacy. W
+dalszych planach przewiduje wypędzenie stąd także i Winnetou.
+
+Na twarzy Milczącego Wilka dostrzegłem wyraz rozczarowania.
+
+— I to wszystko, co chciała nam powiedzieć blada twarz? My o tym bardzo
+dobrze wiemy i potrafimy obronić tę ziemię przed niebezpieczeństwem
+białego diabła, który nosi nazwisko Purtak. Winnetou jest wodzem
+wszystkich opalonych mężów, którzy kochają wiatr, ciszę jezior, wodne
+ptactwo, las i spokój. Przyjdzie dzień, gdy wykopie on swój topór
+wojenny, a wówczas w popłochu uciekną stąd wszystkie blade twarze, a
+na miejscu ich ohydnych, drewnianych wigwamów wyrośnie wysoka
+trawa. Winnetou napisał memoriał do Wielkich Wodzów w Warszawie,
+aby jezioro to i okolice stały się strefą ciszy i spokoju. Gdy
+przyjdzie zgoda Wielkich Wodzów z Warszawy, wówczas zdejmiemy
+skalp każdemu, kto zechce hałasować grającym pudłem, ośmieli się
+pędzić po jeziorze smrodliwym diabłem zwanym motorówką. Umilkną
+też krzykliwe usta zwane gigantofonami. I tak się stanie, howgh.
+
+Odezwał się Winnetou. Mówił śpiewnie z odrobiną smutku:
+
+— Był czas, gdy nad tym jeziorem unosiły się nieprzeliczone stada
+ptactwa, a w lasach przebiegały rącze sarny i jelenie. Nad jeziorem
+leżała wielka cisza, szumiał tylko wiatr w trzcinach i fale zalewały
+piasek na półwyspie Złotego Rogu, pozostawiając na nim piękne białe
+muszle. I tylko od czasu do czasu przemykała przez jezioro cicha
+wiosłowa kanu lub pokazał się biały żagiel. Aż pewnego dnia
+wtargnęły tutaj krzykliwe blade twarze. Kupiły półwysep w Złotym
+Rogu. Ogrodziły teren wysoką siatką, zbudowały ohydne drewniane
+wigwamy i doły kloaczne, z których brud ścieka do czystego dawniej
+jeziora. Wraz z nimi przybyły smrodliwe diabły zwane motorówkami.
+Wkopano w ziemię słupy z krzyczącymi ustami. Całą noc palą się u nich
+światła jarzeniowe, z nocy czyniąc dzień i budząc grozę u ptactwa. Na
+jeziorze pływają smugi smarów, bo wraz z bladymi twarzami z ośrodka
+ośmieliły się tu przybyć blade twarze zwane motorowodniakami. One
+to zasiedliły wyspę, gdzie dawniej dzikie kaczki budowały swoje
+gniazda i wysiadywały pisklęta. Co roku woda jest brudniejsza, co
+roku ubywa ptactwa i zwierzyny, która ucieka spłoszona przez blade
+twarze, spacerujące wszędzie z grającymi pudłami w rękach. Ale
+przelał się już dzban ze złem. Blade twarze drżą słysząc co noc bęben
+wojenny Winnetou. Głos wojennego bębna zagłuszy krzyczące usta
+bladych twarzy i wleje odwagę w serca wszystkich mężów kochających
+las i wiatr. I, jak nam wiadomo, tu i ówdzie mężowie ci zrywają się
+do walki z hałasem. Cieszy nas to, bo wkrótce nadejdzie dzień, gdy
+wykopiemy topór wojenny. Nie mogąc jeździć na swych smrodliwych
+diabłach, nie mogąc słuchać grających pudeł, blade twarze same się
+stąd wyniosą i trawa porośnie miejsca po ich wigwamach na półwyspie.
+
+— Czy mówiąc o opalonych mężach, którzy tu i ówdzie zrywają się do
+walki z hałasem, Winnetou ma na myśli ową tajemniczą ligę? Obawiam
+się, że za działalnością ligi kryje się właśnie Purtak.
+
+— Dziwnie mówi blada twarz — wzruszył ramionami Winnetou. —
+Wszyscy, którzy walczą o ciszę, są naszymi braćmi. A Purtak kocha
+hałas i swoje krzyczące usta.
+
+— Liga do Walki z Hałasem ukradła psa nadleśniczemu —
+powiedziałem. — Nadleśniczy otrzymał list od ligi, w którym
+ostrzeżono go, że jeśli zdecyduje się wyciąć sosnowy starodrzew,
+zniknie jego ulubiony pies myśliwski. I pies zginął.
+
+— Wspaniale — zawołał Milczący Wilk. — Nadleśniczy nie ośmieli się
+teraz wycinać starodrzewu, o którym Winnetou wspominał w swym
+memoriale do Wielkich Wodzów w Warszawie.
+
+Sceptycznie pokręciłem głową.
+
+— Obawiam się, że skutki tego będą opłakane. Nadleśniczy sądzi, że
+członkami ligi są żeglarze i Winnetou. I że kradzież psa to wasza
+sprawka. Postanowił wypędzić żeglarzy z bindugi. W tej sytuacji
+Purtak bez trudu ją dostanie.
+
+— Co takiego? — oburzył się Winnetou.
+
+— Proszę, niech blada twarz mówi — uspokoił go gestem Milczący Wilk.
+
+— Purtak postanowił wykorzystać wasz memoriał dla swoich celów.
+Zanim Państwowa Rada Ochrony Przyrody i Urząd Rady Ministrów
+ustosunkują się do memoriału, on już wejdzie w posiadanie i
+bindugi, i wyspy. A gdy lewy brzeg jeziora stanie się własnością
+ośrodka, bez trudu będzie mógł storpedować treść memoriału.
+
+— Oskalpuję go — warknął Winnetou.
+
+— Takie pogróżki na nic się nie zdadzą — powiedziałem. — Sprawa
+wygląda poważnie. On wpadł na bardzo sprytny pomysł. Postanowił
+zrazić wszystkich do koncepcji strefy ciszy. Aby przekreślić wasze
+plany, wilk przybrał skórę jagnięcia. Podejrzewam, że to on założył
+Ligę do Walki z Hałasem i postanowił na jej konto robić przeróżne
+brewerie. Wiem, że zamierza skłócić żeglarzy z motorowodniakami,
+doprowadzić konflikt na jeziorze do stanu wrzenia, a potem przy
+pomocy milicji rozpędzić całe towarzystwo i stać się panem jeziora.
+Dam wam przykład: w kawiarni w Złotym Rogu znalazła się wywieszka
+zakazująca włączania radioodbiorników. Motorowodniacy
+podejrzewają, że kryje się za tym działalność ligi. I jakby na
+potwierdzenie tego faktu pojawił się tam Milczący Wilk, przyjaciel
+Winnetou, i wygłuszył aparaty tranzystorowe. Teraz wszyscy są
+przekonani, że Winnetou przewodzi tajnej lidze. A tym samym to on
+kryje się za sprawą kradzieży psa nadleśniczego. Purtakowi chodzi o
+to, aby zrazić wszystkich do Winnetou, a także zdyskredytować jego
+memoriał. Obawiam się, że liga będzie dalej działać na konto
+Winnetou. Dlatego trzeba wystąpić do walki z ligą. Należy zjednoczyć
+wszystkie siły dla tej sprawy, wciągnąć do walki takich ludzi jak
+Krwawa Mary...
+
+Winnetou przerwał mi gwałtownie:
+
+— Tajna liga? To wspaniałe, że są ludzie, którzy walczą z hałasem. To
+nasi bracia. Ukradli psa nadleśniczemu? Bardzo dobrze. Leśniczy mógł
+zrezygnować z wyrębu starodrzewu. To śmieszne radzić mi wystąpić do
+walki z ludźmi, którzy, podobnie jak i ja, nienawidzą hałasu. I to
+śmieszne proponować mi wypalenie fajki pokoju z Krwawą Mary, która
+poluje za pomocą sztucera i lunety japońskiej.
+
+Wstałem z ławy, obciągnąłem na siebie oczyszczony z błota garnitur.
+
+— Spełniłem swój obowiązek. Ostrzegłem was — powiedziałem. —
+Przyszłość pokaże, kto miał rację: ja czy wy. Pozostanę tu jeszcze
+jakiś czas nad tym jeziorem. Jeśli dojdziecie do wniosku, że jednak
+słuszność leży po mojej stronie, gotów jestem wypalić z wami fajkę
+pokoju i wykopać topór wojenny przeciw tajnej lidze, za którą kryje
+się Purtak.
+
+To mówiąc skłoniłem się obu mężczyznom i opuściłem wigwam Winnetou.
+
+Ale jeszcze pewna okoliczność zatrzymała mnie na krótką chwilę. Oto
+na zewnętrznej stronie drzwi spostrzegłem przyczepiony pinezką
+list. Podczas naszej rozmowy w wigwamie Winnetou, ktoś zakradł się
+na podwórze i niepostrzeżenie zdołał pozostawić list na drzwiach.
+
+Winnetou wziął do ręki kartkę i odczytał ją głośno:
+
+/Winnetou! Liga do Walki z Hałasem na swoim konspiracyjnym zebraniu
+wybrała Cię jednogłośnie swoim Wielkim Wodzem. Czy zgadzasz się na
+ten wybór? Jeśli tak, to przypłyń dziś na przystań.../
+
+W tym momencie Winnetou przerwał czytanie i spojrzał na mnie
+znacząco. Pojąłem, że daje mi do zrozumienia, abym sobie poszedł,
+gdyż nie zamierza zdradzać mi miejsca swego spotkania z członkami ligi.
+
+Chciałem jeszcze raz ostrzec go przed ligą, ale wydało mi się, że jest
+zachwycony wyborem na Wielkiego Wodza. W takiej sytuacji nie
+przemówiłyby do niego moje argumenty. Czy miałem zresztą jakieś
+dowody na to, że za działalnością ligi krył się Purtak?
+
+W milczeniu opuściłem podwórze i pomaszerowałem ścieżką przez bagna.
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ CZWARTY [top] <#toc>
+
+JAK WYGLĄDA STAROŚWIECKI ROMANTYZM? • CZY LAS PRZYPOMINA FABRYKĘ? •
+SZUKAM SOJUSZNIKÓW • NARADA WOJENNA • GDZIE JEST UKRYTY PIES
+NADLEŚNICZEGO? • PODEJRZANI OSOBNICY • JAK ZOSTAŁEM DON KICHOTEM • CZY
+MOŻNA ZWYCIĘŻYĆ PURTAKA? • KTO WŁAMAŁ SIĘ DO RADIOWĘZŁA? • PANNA HALINKA
+LUBI KRYMINAŁY
+
+ 
+
+Leśniczy Piątkowski okazał duże zrozumienie dla mojej osoby,
+pogryzionej przez komary i oblepionej błotem. Na moje pytanie, czy nie
+mógłbym w pobliżu leśniczówki rozbić biwaku, zaproponował mi nocleg
+w wolnym pokoju. Żona leśniczego, sympatyczna pani Anna, zaprosiła
+mnie nawet do kuchni, gdzie przyrządziłem sobie kolację. Od pani Anny
+dowiedziałem się, że obydwoje, ona i jej mąż, choć mogli pracować w
+dużym mieście, wybrali jednak zagubioną w lasach leśniczówkę, aby
+pozostać w bliskim kontakcie z przyrodą.
+
+Czy wobec takich ludzi miało sens ukrywanie celu mej wizyty u Winnetou?
+
+— Spodziewałem się, że pana źle przyjmie — pokiwał głową leśniczy.
+— Już sam pana ubiór, garnitur i biała koszula mogły w nim wzbudzić
+niechęć. Nie cierpi samochodziarzy i niedzielnych turystów.
+Oczywiście, nie wiedziałem, że poszedł pan do niego, aby go ostrzec.
+Wielka szkoda, że nie wziął sobie do serca pańskich rad.
+
+— Czy zalicza się pan do przyjaciół Winnetou? — zapytałem. —
+Mieszkacie w najbliższym sąsiedztwie i zapewne często spotykacie
+się z sobą. Może właśnie panu uda się namówić Winnetou, aby się odciął
+od działalności Ligi do Walki z Hałasem.
+
+Leśniczy zastanowił się chwilę, a potem przecząco pokręcił głową:
+
+— Niestety, nie mam na niego żadnego wpływu. Odniosłem wrażenie, że
+od pewnego czasu nawet boczy się na mnie. Ma pretensje, że nie
+przyłączyłem się do jego walki o zachowanie starodrzewu nad
+jeziorem. W jego pojęciu nie dosyć kocham las i przyrodę. A może
+myśli, że się obawiam narazić nadleśniczemu?
+
+— A jak jest naprawdę?
+
+— Wydaje mi się, że Winnetou reprezentuje staroświecki, naiwny
+romantyzm. Jego stosunek do przyrody jest zbyt krańcowy. Dla nas,
+leśników, las to nie tylko obszar ziemi porośniętej drzewami, ostoja
+ciszy i spokoju, rezerwuar świeżego powietrza, ale także swoista
+fabryka produkująca drzewo potrzebne dla innych gałęzi naszej
+gospodarki. Stare, dwusetletnie drzewa są bardzo piękne, ale
+przedstawiają mniejszą wartość gospodarczą niż drzewa młodsze.
+Niekiedy lepiej jest wyciąć je i na ich miejsce posadzić nowy młody
+las. Nasze państwo potrzebuje papierówki dla fabryk papieru,
+kopalnie żądają kopalniaka dla ochrony podziemnych korytarzy. Do
+lasu trzeba podchodzić z miłością, ale bez staroświeckiego
+sentymentalizmu. I tak jest chyba w sprawie starodrzewu, o który
+walczy Winnetou. Gdyby Winnetou podszedł do tego bez walenia w bęben
+wojenny i porozmawiał z nadleśniczym, być może potrafiłby
+przekonać wojewódzki zarząd, aby pozostawić wąski pas starych drzew
+nad samym jeziorem, resztę zaś wyciąć. Ale on napisał swój memoriał i
+zaatakował nas jako niszczycieli środowiska. I nadleśniczy
+postanowił swoje zadanie wykonać, to znaczy cały starodrzew
+wyżywicować i potem wyciąć. A teraz nadleśniczemu ukradziono psa,
+aby go zmusić do zmiany planów państwowych. Ma pan słuszność
+podejrzewając, że nadleśniczy widzi za tą sprawą osobę Winnetou i
+jego zwolenników, zgromadzonych w lidze. Może zdołam wytłumaczyć
+nadleśniczemu, że Winnetou nie ma nic wspólnego z tajną ligą?
+
+— Ba — wzruszyłem ramionami — on nie miał z nią nic wspólnego jeszcze
+dzisiaj. Ale czy to samo będzie można powiedzieć jutro?
+
+Leśniczy westchnął:
+
+— Obawiam się, że sprawa przybrała zły obrót. Czym się to wszystko
+skończy? Winnetou i jego idea stworzenia strefy ciszy nad jeziorem
+zyska wroga w nadleśniczym, choć sam nadleśniczy kocha las, ciszę i
+przyrodę. Nadleśniczy zabierze żeglarzom bindugę, bo ich również
+posądza o przynależność do ligi. Zostaną nad jeziorem
+motorowodniacy i Purtak, który w końcu zawładnie jeziorem i zaleje
+je hałasem z gigantofonów i paliwem z motorówek. A gdy władze
+połapią się, że jezioro nie nadaje się nawet do kąpieli, będzie już za
+późno. Trzeba lat, aby oczyścić wodę ze smarów, trzeba wielu lat, aby
+powróciło tu ptactwo i wyrósł nowy las.
+
+— Dlatego uważam, że powinniśmy coś przedsięwziąć nie oglądając
+się na Winnetou — powiedziałem z mocą. — Jestem gotów pozostać tutaj
+i spędzić tu urlop. Trzeba odnaleźć psa nadleśniczego i zdemaskować
+tajną ligę. Czy mogę liczyć na pana?
+
+— Tak — odparł szczerze. — Ma pan moją rękę. Zrobię wszystko, co w
+mojej mocy.
+
+Uścisnęliśmy sobie dłonie. A w tym momencie doszedł nas, odbity przez
+las, głuchy, monotonny dźwięk.
+
+— Słyszy pan? To warczy bęben wojenny Winnetou. Jest to prawdziwy
+indiański bęben, który przywidzi z Ameryki.
+
+Wyszliśmy przed leśniczówkę. Zapadła już noc, otaczał nas mrok i las
+pełen łagodnych poszumów. Nad kanałem krzyczały dzikie kaczory.
+
+Nabrałem w płuca głęboki haust powietrza przesyconego aromatem lasu.
+I pomyślałem, że wielu ludzi w miastach tęskni do takiej chwili, do
+takiego wieczoru, do zapachu lasu. Taki wieczór pozwala rozprężyć
+się nerwom zmęczonym pracą, daje nowe siły, budzi energię do
+dalszego działania.
+
+A jednak znajdują się ludzie, którzy właśnie w imieniu tych
+spragnionych ciszy i spokoju niszczą jedyne miejsca, gdzie człowiek
+może rozprężyć swoje nerwy i odzyskać zdrowie.
+
+Oto przez wąski pas drzew oddzielających nas od jeziora, z drugiego
+brzegu, gdzie rozłożył się ośrodek wczasowy, dobiegły nas hałaśliwe
+dźwięki gigantofonów. Na jeziorze zaś bzyczały jazgotliwe motorówki.
+
+I w lesie głucho warczał bęben wojenny, wzywający do walki
+wszystkich ludzi, którzy kochają przyrodę...
+
+— We dwójkę, pan i ja — odezwałem się do leśniczego — niewiele
+potrafimy zdziałać. Co pan sądzi o Krwawej Mary? Czy nie mogłaby
+nam pomóc?
+
+— Tak, to świetny pomysł — zgodził się — zaraz do niej zadzwonię i
+poproszę, aby tu przyjechała. O tej porze kończy pracę w kawiarni.
+Jest córką nadleśniczego i dzięki niej możemy uzyskać pewien wpływ
+na niego.
+
+Poszedłem z nim do kancelarii leśnictwa. Piątkowski pokręcił korbką
+staroświeckiego aparatu telefonicznego i poprosił o połączenie z
+kawiarnią w Złotym Rogu.
+
+W pół godziny później przed leśniczówką pojawił się ruchliwy
+strumień światła i zawarczał motorowerek „Komar”. Przyjechała nim
+Krwawa Mary uzbrojona w swój sztucer z japońską lunetą.
+
+— Mam wrażenie — powiedziała dziewczyna do Piątkowskiego — że w
+Złotym Rogu dzieje się coś złego. Gdy tu jechałam, dwukrotnie
+spotkałam jakichś typków, którzy nieśli coś, co wyglądało na tablice
+ogłoszeniowe. Ale na mój widok schowali się w krzaki. Nie mieli chyba
+uczciwych zamiarów, skoro tak zrobili.
+
+— Zbadamy tę sprawę — zdecydowałem. — Ale na razie proponuję naradę
+wojenną.
+
+— Szykujecie, panowie, jakiś spisek? — zaśmiała się dziewczyna. — A
+może jesteście członkami tajnej ligi, która ukradła psa mojemu ojcu?
+
+Usiedliśmy we trójkę w kancelarii. W krótkich słowach
+opowiedziałem Krwawej Mary o swej wizycie w ośrodku wczasowym i
+ujawnionych planach Purtaka. Zrelacjonowałem także odwiedziny u
+Winnetou i wyjawiłem swoje podejrzenie w sprawie działalności
+tajemniczej ligi.
+
+— Postanowiłem spędzić tutaj urlop — oświadczyłem na zakończenie. —
+Lubię przygody, a ta zapowiada się wspaniale. Stawką jest
+osiągnięcie spokoju nad jeziorem, wyeliminowanie stąd ludzi, którzy
+odbierają innym możliwość prawdziwego odpoczynku. Pan Piątkowski
+zadeklarował mi swą pomoc. A pani?
+
+— Ma pan moją rękę — podała mi małą, kobiecą dłoń.
+
+— Więc jest nas teraz troje — powiedziałem. — Winnetou i Milczący
+Wilk reprezentują, niestety, skrajne poglądy. Takich ludzi nazywa się
+ekstremistami. Winnetou chciałby, aby ludzkość wróciła do epoki
+kamienia łupanego. Nie tędy droga. Jezioro nie może być ani
+własnością Purtaka, ani Winnetou, albowiem jest wspólnym dobrem.
+
+— Rozumiem — kiwnęła głową Krwawa Mary — i zgadzam się z panem.
+Rzecz jednak w tym, w jaki sposób zamierza pan działać?
+
+— Naszym podstawowym zadaniem będzie zdemaskowanie Purtaka —
+powiedziałem. — Jestem przekonany, że to on kryje się za ową ligą.
+Niech pani postara się przekonać o tym swego ojca.
+
+— To niemożliwe — westchnęła — ojciec nie uwierzy, że Purtak ukradł
+mu psa. On jest przekonany, że na czele ligi stoi Winnetou, a do ligi
+należą żeglarze. Wszystkie fakty na to wskazują.
+
+— Zgadzam się z panią. Dlatego przede wszystkim musimy odnaleźć psa
+pani ojca. Niech on nam da na to dwa, trzy dni...
+
+— Porozmawiam z ojcem — obiecała Krwawa Mary — ale on jest bardzo
+rozgoryczony tą sprawą. Trzeba panu wiedzieć, że do tej pory tylko
+dzięki osobistej interwencji ojca wolno było biwakować żeglarzom na
+bindudze. Albowiem jest to miejsce, które wiosną służy do spławiania
+drzew i w zasadzie wstęp obcym jest tam wzbroniony. Również
+robotnicy leśni, którym pozwolono na bindudze paść bydło, mają za
+złe ojcu, że wpuścił tam turystów, ponieważ żeglarze depczą trawę, a
+także gubią haczyki od wędek. Był wypadek, że krowa haczyk połknęła
+i zdechła. Ojciec mój jest jedynym człowiekiem, który tu nad
+jeziorem bronił interesów żeglarzy.
+
+— I właśnie dlatego zaatakował go Purtak — stwierdziłem. — Chce
+zdobyć bindugę dla ośrodka wczasowego. Tym szybciej musimy odnaleźć
+psa i udowodnić nadleśniczemu, że nie zrobili tego żeglarze, ale
+właśnie Purtak.
+
+— Ach, to byłoby wspaniałe — aż klasnęła w ręce Krwawa Mary. —
+Wytarguję u ojca te dwa, trzy dni, zanim podejmie decyzję co do
+bindugi. Ale czy uda się nam odnaleźć psa? Jak pan myśli, gdzie go
+schowano?
+
+— Nie wiem. I właśnie panią chciałem o to zapytać. Czy są w lesie
+miejsca, gdzie można by trzymać psa, tak aby go nikt nie usłyszał?
+
+Leśniczy Piątkowski i Krwawa Mary zastanawiali się długo. A wreszcie
+oświadczyli zgodnie:
+
+— Nie, w lesie psa nie można ukryć. Są składziki na beczki z żywicą i
+oczywiście można tam zamknąć skradzionego psa. Ale pozostawione
+samotnie zwierzę będzie wyło i szczekało. Usłyszą go gajowi albo
+robotnicy leśni i uwolnią.
+
+— W takim razie pies został ukryty w ośrodku wczasowym —
+oświadczyłem. — Przypuszczam, że znajduje się tam sporo zakamarków.
+Zdaje mi się również, że widziałem tam wczasowiczów z pieskami i
+jeśli ktoś usłyszy szczekanie, pomyśli, że to jeden z tych psów daje
+znać o sobie. Łatwo też uwięzionemu psu dostarczyć jedzenie z
+wczasowej stołówki.
+
+— Być może, że ma pan rację — zgodził się leśniczy — ale w jaki sposób
+to stwierdzić?
+
+— Trzeba znaleźć jakiś pretekst, aby się dostać na teren ośrodka
+wczasowego, rozejrzeć się i posłuchać. Przede wszystkim pani, panno
+Mary, potrafi rozpoznać szczekanie waszego psa. I to będzie nasze
+pierwsze bojowe zadanie — zdecydowałem, patrząc na zegarek.
+
+Albowiem pora była kończyć naszą naradę. Zrobiło się późno. Krwawa
+Mary powinna była wrócić do Złotego Rogu. Ja zaś z leśniczym
+zamierzaliśmy jeszcze przespacerować się nad brzegiem jeziora, aby
+stwierdzić, czy nie kręcą się tam ludzie, o których wspomniała
+dziewczyna.
+
+Ale po godzinnym spacerze po lesie powróciliśmy do domu nie
+spotkawszy w ogóle żadnego człowieka. Podejrzani osobnicy
+przepadli w ciemnościach nocnych.
+
+Spałem na piętrze w pokoiku z oknem wychodzącym na las i kanał do
+jeziora. Szumiały mi drzewa za oknami, przez otwarte okno osłonięte
+siatką wpływało do pokoju leśne powietrze. Gdy obudziłem się, było
+po ósmej rano. Leśniczy już od dawno przebywał w lesie, a nawet
+zdążył na motorowerze wpaść do nadleśnictwa w Złotym Rogu. Wrócił do
+domu przywożąc zaskakujące wieści.
+
+Liga ożywiła swoją działalność. W kilku miejscach nad brzegiem
+jeziora odkryto przybite do drzew drewniane tablice: /Strefa Ciszy/.
+Był to czyn sprzeczny z prawem, ponieważ memoriał Winnetou nie
+został jeszcze rozpatrzony i nie wiadomo było, czy władze wyrażą
+zgodę. A ponadto wydarzyło się coś jeszcze groźniejszego w
+skutkach. W nocy włamano się do radiowęzła ośrodka wczasowego i
+zdemolowano urządzenia nadawcze, połączone z gigantofonami. Na
+miejscu włamania znaleziono kartkę z napisem /Liga do Walki z Hałasem/.
+
+Kierownik Purtak wezwał telefonicznie milicję, aby zajęła się
+odnalezieniem sprawców włamania. Jak opowiadał leśniczy, zdaniem
+Purtaka sprawcy włamania nie trzeba było daleko szukać. Podobno
+krytycznej nocy, o godzinie dwunastej, widziano kanu Winnetou
+dobijające do przystani ośrodka.
+
+— Czyżby Winnetou dał się wciągnąć w aferę i wziął udział we włamaniu
+do radiowęzła? — zastanawiałem się głośno. — A może po prostu
+wciągnięto go w pułapkę?
+
+Idąc za pierwszym odruchem serca chciałem już maszerować do wigwamu
+Winnetou, aby dopomóc mu wybrnąć z kłopotów. W porę jednak
+przypomniałem sobie o jego wczorajszym zachowaniu się wobec mnie i
+doszedłem do wniosku, że być może znowu potraktuje mnie niechętnie.
+Kłopoty z tajną ligą uczynią go może bardziej skłonnym do zaufania
+moim słowem — pomyślałem.
+
+Poprosiłem leśniczego o wypożyczenie łódki, zacumowanej w kanale.
+Postanowiłem popłynąć do kawiarni w Złotym Rogu, a petem
+ewentualnie do ośrodka wczasowego, aby nawiązać kontakt z panienką,
+którą tam wczoraj poznałem. Mogłem oczywiście pojechać lub
+popłynąć wehikułem, który był amfibią, doszedłem jednak do wniosku,
+że wehikuł zbyt rzuca się w oczy. A nie chciałem, aby Purtak lub Nosek
+wiedzieli, że zostałem w Złotym Rogu, ba, że kręcę się koło ośrodka,
+co mogło wzbudzić ich podejrzenia.
+
+Płaskodenna, zrobiona z desek łódź leśniczego sunęła po wodzie
+lekko i szybko. Po kilkunastu ruchach wiosłami wypłynąłem z kanału
+na szeroko rozlaną toń jeziora. Dzień był od rana ciepły, bezchmurny,
+po wodzie szły tylko lekkie szkwały, marszczące złocistą od słońca toń.
+Przy drugim brzegu, koło bindugi, widziałem stojące nieruchomo
+żaglówki, oczekujące na silniejszy wiatr, który — jak wiem to ze
+swego żeglarskiego doświadczenia — w taki dzień jak dzisiaj zrywa się
+dopiero koło południa. Zaroiło się natomiast od motorowodniaków. Od
+wysepki do brzegu, gdzie znajdowały się kawiarnia, sklep,
+restauracja i poczta, pracowicie warczały małe tummlery, doczepione
+do kajaków i puntów wędkarskich, brzęczały głośno ślizgacze z
+dwudziestokonnymi silnikami. Na całym jeziorze nie znalazłby nikt
+miejsca, dokąd nie dochodziłby przenikliwy jazgot silników. Na
+szczęście milczały gigantofony w ośrodku wczasowym i hałas na
+jeziorze był dziś chyba znacznie mniejszy niż wczoraj.
+
+Przywiązałem łódkę do pala przy pomoście kawiarni i wszedłem do
+wnętrza. O tej porze gości było bardzo niewiele, usiedliśmy z
+Krwawą Mary przy służbowym stoliku i mogliśmy swobodnie porozmawiać
+o naszych sprawach.
+
+— Jeszcze wczoraj, po powrocie z leśniczówki, długo w noc
+dyskutowałam z ojcem — opowiadała dziewczyna. — Niestety, ojciec
+nie chce wierzyć, że za szyldem Ligi do Walki z Hałasem kryje się
+Purtak, a nie Winnetou i żeglarze. Żąda dowodów, a przecież pan ich
+nie ma, prawda?
+
+— To są tylko moje przypuszczenia.
+
+— No właśnie. Dlatego z największym trudem wymogłam na ojcu, aby
+wstrzymał się z ustawieniem tablicy, zabraniającej biwakowania na
+bindudze. Ojciec jest bardzo zmartwiony zaginięciem swojego
+ukochanego myśliwskiego psa. Opowiedziałam mu o panu i
+obiecałam, że zajmiemy się poszukiwaniami. Oświadczył mi: „Daję wam
+dwa dni. Albo uda wam się odnaleźć psa, albo dostarczyć dowodów, że
+to nie Winnetou i żeglarze, lecz Purtak”.
+
+— A co ze starodrzewem? Oglądałem go. Jest bardzo piękny. W naszym
+kraju już nie ma tak wiele starych kompleksów leśnych.
+
+— Ech, to trudna sprawa. Jeśli ojciec wstrzyma żywicowanie
+starodrzewu, dla wielu będzie to znaczyło, że uląkł się
+terrorystów. Obawia się, że to może zachęcić członków ligi do
+dalszych ekscesów. Poza tym ma w planie wycięcie starodrzewu i
+zasadzenie tam młodego lasu. Ojciec jest starym leśnikiem,
+zakochanym w lasach i swojej pracy. Jemu też żal tego starodrzewu. Co
+robić w tej sytuacji? Wyjaśnię panu w największej tajemnicy, że i
+on po cichu jest po stronie Winnetou. Wiem, że w największym
+sekrecie rozkazał pozostawić w stanie nienaruszonym dość szeroki
+pas starodrzewu nad samym brzegiem jeziora. A do Ministerstwa
+Leśnictwa napisał list z prośbą o korektę planu wyrębu uzasadniając
+to względami krajobrazowo-widokowymi. Jest nadzieja, że
+ministerstwo zgodzi się na korektę planu. Ale nikt nie może o tym
+wiedzieć. Albowiem terroryści z ligi zaczną mówić, że to dzięki ich
+poczynaniom uratowano część starodrzewu. I znowu ruszą do ataku. Pan
+chyba już słyszał, co się stało minionej nocy?
+
+— Tak. Rozstawiono nad jeziorem tablice z napisem /Strefa Ciszy/.
+
+— To znowu akt bezprawia. Chyba nikt bardziej od leśników nie
+pragnie, aby tu była strefa ciszy. Ale z drugiej strony nikt, poza
+nadleśnictwem, nie ma prawa rozstawiania jakichkolwiek tablic na
+terenie lasów państwowych. I ojciec kazał gajowym usunąć tablice, a
+straż leśna rozpoczęła dochodzenie w tej sprawie. I w pojęciu wielu
+ludzi ojciec okaże się człowiekiem, który rzekomo kocha hałas.
+
+— Przede wszystkim należy odszukać psa. Wtedy uda się pani przekonać
+ojca, że Liga do Walki z Hałasem to jedno, a Winnetou i jego memoriał
+to drugie.
+
+Popatrzyła mi w oczy:
+
+— Czy pan jest tego aż tak pewien? W nocy zdemontowano urządzenia
+radiowęzła. Widziano Winnetou i Milczącego Wilka na przystani ośrodka.
+
+Milczałem. Bo naprawdę nie miałem żadnej pewności, czy Winnetou i
+Milczący Wilk nie wzięli udziału w nowym terrorystycznym akcie ligi.
+
+A ona nacierała dalej:
+
+— Pamięta pan, że to właśnie Milczący Wilk w kawiarni zagłuszył
+wczoraj radia tranzystorowe. Każdy domyśla się, że on jest
+członkiem Ligi do Walki z Hałasem. A teraz, gdy zmuszono do
+milczenia radiowęzeł ośrodka, na kogo padną podejrzenia?
+
+— Szatański plan. Piekielnie sprytna intryga.
+
+— W dalszym ciągu sądzi pan, że za tą sprawa kryje się Purtak?
+Przecież to nie ma sensu. Purtak nie działa przeciw sobie.
+
+— A może właśnie chodziło mu o to, aby odsunąć od siebie podejrzenia?
+
+Z powątpiewaniem potrząsnęła głową:
+
+— Poza panem nikt nie posądza go o związki z ligą. Więc on nie musi się
+niczego obawiać.
+
+— Łacińskie przysłowie mówi: „Ten jest winien, kto ma z tego
+korzyść”. Wkrótce przekona się pani, kto odniesie największa
+korzyść ze zdemontowania urządzeń radiowęzła. Podejrzenia, jak
+pani sama wie, kierują się w stronę Winnetou. Może właśnie chodziło o
+to, aby narobić kłopotów najpoważniejszemu przeciwnikowi Purtaka?
+Taki postępek nazywa się prowokacją.
+
+Odniosłem wrażenie, że nie przekonałem jej. Wprawdzie nie wysuwała
+przeciw moim słowom żadnych zastrzeżeń, ale też i nie podchwyciła
+moich argumentów.
+
+— Była pani w ośrodku wczasowym? — zapytałem.
+
+— Tak. Jeszcze wczoraj ośrodek zamówił u mnie trzy tace ciastek na
+dzisiejszą wieczorną potańcówkę. Pojechałam więc tam pod
+pretekstem, że nie wiem jakie to mają być ciastka. Ale nie mogłam zbyt
+długo kręcić się po ośrodku i nie zauważyłam niczego podejrzanego.
+Zamówienie odwołali, ponieważ z powodu zdemontowania radiowęzła
+potańcówka się nie odbędzie.
+
+— No cóż, może ja będę miał więcej szczęścia — powiedziałem,
+podnosząc się od stolika i żegnając Krwawą Mary.
+
+Odprowadziła mnie aż na kawiarniany pomost. Nie chciało się jej
+pomieścić w głowie, że jakiś obcy człowiek, który tu pierwszy raz
+przyjechał, nagle zechciał się zająć trudnymi sprawami
+mieszkańców Złotego Rogu, ba, zdecydował się poświęcić na to swój
+urlop.
+
+— Pan pracuje w Ministerstwie Kultury i Sztuki? — upewniła się.
+
+— Jestem muzealnikiem.
+
+Zaśmiała się cicho.
+
+— Czy to śmieszne?
+
+— Troszeczkę — przyznała. — Zawsze wyobrażałam sobie muzealnika
+jako zasuszonego staruszka z pietyzmem wycierającego kurz ze
+starych obrazów. A pan wczoraj powiedział: „Lubię przygody”. I
+zdecydował pan w Złotym Rogu spędzić urlop. Dziwne...
+
+— Dziwne — zgodziłem się. — Ale taki już jestem. Może po prostu
+doszedłem do wniosku, że póki Purtak rządzi się tutaj jak szara gęś,
+staremu zamkowi wciąż grozi niebezpieczeństwo rozbiórki? A może
+przeraziła mnie perspektywa urlopu, polegającego na bezczynnym
+przewracaniu się z boku na bok, w zależności od tego, który bok już
+się bardziej opalił?
+
+— A może jest pan współczesnym Don Kichotem?
+
+— Czyżby sądziła pani, że walka z Purtakiem przypomina walkę z
+wiatrakami?
+
+— Za Purtakiem stoi potężne ministerstwo, ogromny zakład. A za
+panem? Za Winnetou?
+
+Wzruszyłem ramionami.
+
+— Myli się pani. Za Purtakiem nikt nie stoi, bo on nie ma racji. Cała
+sztuka polega na tym, aby tego dowieść. A wtedy cała jego potęga runie
+w gruzy.
+
+To mówiąc wskoczyłem do łódki, odbiłem od pomostu i na pożegnanie
+kiwnąłem jej ręką.
+
+— Do widzenia, Don Kichocie! — zawołała.
+
+— Do widzenia, Krwawa Mary! — odkrzyknąłem.
+
+Złożyła rękę w trąbkę i zawołała:
+
+— Nie lubię tego przezwiska...
+
+Uśmiechnąłem się i jeszcze raz kiwnąłem jej ręką. Byłem już dość daleko
+od pomostu i nie mogłem jej odkrzyknąć, że mnie się to przezwisko
+bardzo podoba. Ale warkot przejeżdżającej blisko motorówki i tak
+zagłuszyłby moje słowa.
+
+Dziewczyna nie zapytała mnie, w jaki sposób zamierzam spenetrować
+ośrodek wczasowy. W ogóle odniosłem wrażenie, że nie bardzo wierzy w
+możliwość odnalezienia psa. Jak sama stwierdziła, brała mnie za
+kogoś, kto porywa się z motyką na słońce. I chociaż ofiarowała mi
+wczoraj swoją pomoc — rozmawiała z ojcem, nawet odwiedziła ośrodek
+wczasowy w poszukiwaniu psa — to przecież nie wierzyła w
+skuteczność tych przedsięwzięć.
+
+Tak rozmyślając kierowałem łódź w stronę pomostu ośrodka wczasowego.
+Lecz gdy podpłynąłem dość blisko, ominąłem pomost, bo wydało mi się,
+że w natłoku plażujących tam wczasowiczów dostrzegłem instruktora
+Noska.
+
+Domyślacie się chyba, Drodzy Czytelnicy, że szukałem panny Haliny,
+którą wczoraj poznałem w ośrodku. Jakże ją jednak mogłem wyróżnić w
+tłumie okupującym brzeg jeziora i deski pomostu? Leżało tam na kocach
+i leżakach mnóstwo osób, na wodzie krążyło kilkadziesiąt kajaków,
+rowerów wodnych i łódek. W tej masie pływającego sprzętu
+pozostawałem niezauważalny, ale i mnie również trudno było
+dostrzec pożądaną osobę. Może zresztą panna Halinka dziś
+zrezygnowała z opalania i poszła na spacer do lasu?
+
+Krążyłem chyba z godzinę wzdłuż brzegu. I powoli traciłem nadzieję,
+gdy raptem ktoś do mnie zawołał z przepływającego obok roweru
+wodnego. Była to panna Halinka.
+
+— Nie odjechał pan jednak, panie Tomaszu.
+
+— Psst! — syknąłem, przykładając znacząco palec do ust i robiąc
+tajemniczą minę. — Czy może pani podpłynąć bliżej? Mam ważną sprawę do
+pani.
+
+Zaciekawiona pokręciła pedałami roweru i po chwili znalazła się
+koło mojej łódki.
+
+— Czy to pani unieszkodliwiła radiowęzeł ośrodka? — zapytałem
+żartobliwie. — Słyszałem, że spełniły się pani życzenia i
+zaprzestano nadawać stare melodie.
+
+— Nie, to nie ja. Zrobiła to jakaś Liga do Walki z Hałasem.
+
+Uśmiechnąłem się zagadkowo.
+
+— Czy ma pani coś przeciw małej randce, o tam, za tymi trzcinami?
+Będziemy mogli swobodnie porozmawiać. Mam dużo do opowiedzenia.
+
+Nie byłaby kobietą, gdyby się nie dała skusić na propozycję odbycia
+rozmowy, która zapowiadała się tajemniczo. Zakręciła pedałami
+roweru, a ja poruszyłem wiosłami, i oto znaleźliśmy się za kępą
+trzcin, osłaniających nas od brzegu.
+
+— Jak pani widzi, zostałem w Złotym Rogu. I będę tu nadal. Zafrapowało
+mnie tu kilka spraw, o których się dowiedziałem. Chciałbym je
+wyjaśnić. Wydaje mi się, że warto na to poświęcić urlop.
+
+Opowiedziałem jej o kradzieży psa nadleśniczego, o wizycie u
+Winnetou, o moich podejrzeniach wobec Purtaka i tajnej ligi.
+
+— Fiuuu — aż gwizdnęła panna Halina. — Toż to prawdziwy kryminał. I
+pan tego nie zmyślił?
+
+— Nie — podniosłem dwa palce jak do przysięgi.
+
+— I pan sądzi, że ów Winnetou jest niewinny i nie ma nic wspólnego z
+włamaniem do naszego radiowęzła?
+
+— Jestem tego niemal pewien.
+
+— Pan Purtak wezwał dziś rano milicję. Przyjechali, obejrzeli
+zdemontowane urządzenie radiowęzła, potem wsiedli na naszą
+motorówkę i podobno popłynęli do domu Winnetou. Widziano go tutaj
+ostatniej nocy. Niektórzy mówią, że to właśnie on przewodzi Lidze do
+Walki z Hałasem.
+
+— To nieprawda. Wiem, że dopiero wczoraj zwrócili się do niego, aby
+został ich honorowym prezesem i zjawił się o dwunastej w nocy na
+waszej przystani. Podejrzewam, że była to pułapka, w którą go
+wciągnięto, aby na niego rzucić podejrzenia o włamanie do radiowęzła.
+
+— To wstrętne. Na niewinnego człowieka rzucać podejrzenia! —
+oburzyła się panna Halinka. — Czy można mu jakoś pomóc?
+
+— Oczywiście. Właśnie w tym celu szukałem pani. Chodzi o psa
+nadleśniczego. Jestem przekonany, że pies został ukryty w waszym
+ośrodku. Czy są tu miejsca, gdzie pies może pozostawać nie zauważony?
+
+— Ale co ma ten pies wspólnego z Winnetou?
+
+— Psa ukradła liga. Jeśli zdołamy udowodnić, że zrobił to Purtak, tym
+samym udowodnimy, że to on kryje się za działalnością ligi. I
+pośrednio pomożemy tym Winnetou.
+
+— Rozumiem. Domyślam się również, że chce pan, abym to ja zajęła się
+w ośrodku poszukiwaniem psa nadleśniczego. A jak ten pies wygląda?
+
+Stuknąłem się palcem w głowę.
+
+— Nawet nie zapytałem, jak on się wabi i jakiej jest maści. A to ze
+mnie gapa. Wiem tylko tyle, że to wyżeł. Musi pani wypatrzyć, czy po
+obiedzie Purtak lub Nosek nie wynoszą gdzieś resztek jedzenia.
+Wydaje mi się, że pies znajduje się w jakiejś piwnicy albo szopie.
+Chyba są tu takie miejsca?
+
+— Oczywiście. Służą jako magazyny na łódki, narzędzia i tak dalej.
+
+— No właśnie. Zajmie się tym pani, panno Halinko?
+
+— Naturalnie. Ta historia wygląda jak z kryminału — stwierdziła z
+entuzjazmem. — A ja bardzo lubię czytać i słuchać przeróżnych
+sensacyjnych opowieści. Pan naprawdę pracuje w Ministerstwie
+Kultury i Sztuki? Bo jak się z panem rozmawia, odnosi się wrażenie,
+że jest pan, no... prywatnym detektywem — uśmiechnęła się z
+zadowoleniem, że znalazła dla mnie właściwe określenie.
+
+— Zdaje mi się, że za dużo jednak czyta pani kryminałów. Przysięgam,
+że pracuję jako muzealnik, a nie detektyw.
+
+— Muzealnik? — w głosie jej zabrzmiało rozczarowanie.
+
+— Zaręczam pani, że również muzealnicy potrafią brać udział w
+przeróżnych sensacyjnych historiach. Przeżyłem ich wiele i kiedyś
+pani o nich opowiem.
+
+— Świetnie — ucieszyła się. Podała mi rękę i potrząsnęła nią. — Aha
+— przypomniała coś sobie — czy wolno pana o coś zapytać?
+
+— Słucham...
+
+— Pan jest żonaty?
+
+— Nie.
+
+— I nie ma pan tu żadnej dziewczyny?
+
+— Nie.
+
+— To dobrze.
+
+— Dlaczego?
+
+— Bo ja strasznie nie lubię innych dziewcząt. Mam mnóstwo kolegów, a
+żadnej koleżanki. Dziewczyny są na ogół zazdrosne i lubią rządzić,
+zawsze są z nimi jakieś kłopoty, dąsy, obrażania się. Jednym słowem,
+lepiej, że działamy we dwójkę.
+
+— Może będzie nas więcej... — powiedziałem ostrożnie, myśląc o
+Krwawej Mary i leśniczym.
+
+— Nie chcę, żeby nas było więcej. We dwoje też odnajdziemy tego psa.
+Jeśli będzie nas więcej, to ja się wypisuję z tej zabawy.
+
+I zrobiła obrażoną minę.
+
+— Dobrze, dobrze — rzekłem polubownie.
+
+Na pożegnanie poinformowałem ją, że mieszkam w leśniczówce.
+Kiwnąłem jej głową i popłynąłem w stronę drugiego brzegu. Gdy już
+oddaliłem się nieco, westchnąłem ciężko. Uświadomiłem sobie, że
+Halinka pływa samotnie na dwuosobowym rowerze wodnym. Innymi
+słowy: dotąd nie znalazła żadnej koleżanki i żadnego kolegi.
+Pomyślałem, że zapewne w jej przypadku sprawdza się przysłowie:
+„Przygania kocioł garnkowi, a sam smoli”. To ona lubiła rządzić i była
+zazdrosna o każdą koleżankę. Och, będą z nią jeszcze kłopoty —
+medytowałem. I ogarnęły mnie złe przeczucia.
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ PIĄTY [top] <#toc>
+
+CZY LUBIĘ KWIATY? • ŚLEDZTWO W SPRAWIE WŁAMANIA • GDZIE UKRYTO
+SKRADZIONE LAMPY? • FAŁSZYWE OSKARŻENIE I MOJA OBRONA • KTÓRĘDY PRZYBYLI
+ZŁODZIEJE? • NA TROPIE PRZESTĘPCÓW • JEDNA CZY DWIE KOBIETY • SZMINKA I
+ŁUSKA NABOJU • KRWAWA MARY MA PODWÓJNY JĘZYK
+
+ 
+
+Bez trudu odnalazłem na drugim brzegu niewielką zatoczkę,
+wrzynającą się w ląd. W głębi zatoki, w tle starych buków i świerków,
+bielał eternitowy dach domu Winnetou. Stał on, jak już wcześniej
+wspomniałem, na niewysokim pagórku, otoczonym palisadą z
+zaostrzonych okrąglaków. Zatoka leżała nieco poniżej — wąski pas
+wysokich trzcin oddzielał ląd od wody. W jednym miejscu trzciny były
+wycięte: tu znajdował się drewniany pomost, a przy nim cumowały jol
+Milczącego Wilka i motorówka, którą zapewne przybyli tu
+milicjanci. Zauważyłem także wyciągnięte na brzeg dwie kanu Winnetou.
+
+Wokół domu i na brzegu zatoki nie było nikogo. Ale chyba zauważono mnie
+przez okno, bo po chwili otworzyły się drzwi i podszedł do mnie jakiś
+młody mężczyzna w koszuli z przekrzywionym krawatem. Miał jasne
+włosy i wesołe spojrzenie.
+
+— Dzień dobry — skłonił się — witam pana i od razu zadaję pytanie: czy
+jest pan członkiem Ligi do Walki z Hałasem?
+
+Żachnąłem się:
+
+— Broń Boże. Należę do wrogów ligi.
+
+— Czyżby? — zdumiał się szczerze ów osobnik. — Pierwszy raz w życiu
+widzę człowieka, który lubi hałas.
+
+— Tego przecież nie powiedziałem. Nie lubię hałasu, ale nie mam
+także nic wspólnego z tajemnicza ligą. Nie podobają mi się metody jej
+działania. Jestem, proszę pana, przeciw terrorowi.
+
+— To świetnie. To, można rzec, nawet znakomicie. Bo ja, proszę pana,
+jestem z milicji. Nazywam się Frączak, kapitan.
+
+I machnął mi przed nosem legitymacją Milicji Obywatelskiej.
+
+Pokazałem mu legitymację służbowa Ministerstwa Kultury i Sztuki.
+
+Popatrzył na mnie z uśmiechem:
+
+— Pan reprezentuje kulturę czy sztukę? — zapytał.
+
+— I jedno, i drugie.
+
+— A radiowęzeł, czy to wchodzi w zakres kultury, czy sztuki?
+
+— To zależy, co się przez niego nadaje — odparłem.
+
+— A jeśli nic się nie nadaje, bo ktoś ukradł dwie lampy?
+
+— No, to wtedy taki radiowęzeł wchodzi w zasięg działania milicji.
+
+— A właśnie — zgodził się ze mną — dlatego tu jestem.
+
+— Zdawało mi się, że radiowęzeł jest po tamtej stronie jeziora.
+
+— Słusznie — pokiwał smutnie głową — ale lampy z radiowęzła
+znalazłem tutaj. O, w tej drewnianej łódce — wskazał na kanu
+należące do Winnetou.
+
+— Hm...
+
+— Ale plastyka, proszę pana, wchodzi w zakres zainteresowania
+Ministerstwa Kultury i Sztuki?
+
+— Oczywiście.
+
+— Pisanie na deskach...
+
+— To nie plastyka, proszę pana.
+
+— A już miałem nadzieję, że może pan coś wie o napisach /Strefa
+Ciszy/, rozmieszczonych nad jeziorem.
+
+— Czy i tutaj ich pan szuka? — zapytałem.
+
+— Niezupełnie — odparł. — Napisów tu nie ma. Ale znalazły się pędzle
+i farby. Leżały w rogu podwórza za domem.
+
+— Hm...
+
+Pomilczał chwilę, a potem zapytał:
+
+— Od dawna zna pan obywatela, którego tu nazywają Winnetou?
+
+— Od wczoraj. Właśnie wczoraj złożyłem mu pierwszą wizytę. Dziwię
+się jednak, że posądza go pan o włamanie do radiowęzła i malowanie
+napisów.
+
+Milicjant podniósł obydwie ręce do góry.
+
+— Wiem równie dobrze jak pan, że to człowiek nieposzlakowanej
+uczciwości, ale nawet człowiek o nieposzlakowanej uczciwości może
+zdobyć się na czyn kolidujący z prawem, jeśli się go bez przerwy
+bombarduje hałasem. Czyż nie tak?
+
+W tym momencie otworzyły się drzwi i wyszedł z nich Winnetou. Szedł
+do mnie z wyciągniętą ręką. Zdawało mi się, że mój widok sprawia mu
+radość.
+
+— Witam bladą twarz, którą wczoraj nazwałem greenhornem, a dziś
+wydaje mi się mądrą jak sowa — powiedział ściskając moją dłoń. — Blada
+twarz odradzała mi wczoraj spotkania z przedstawicielami tajnej
+ligi. Nie posłuchałem tej rady i wraz z Milczącym Wilkiem
+popłynęliśmy do przystani ośrodka wczasowego. Niestety, nikt z
+członków ligi nie zjawił się na spotkanie. Czekaliśmy na próżno chyba
+godzinę, a potem powróciliśmy do wigwamu. Rano przybyła milicja i
+odkryła w mojej kanu dwie lampy skradzione z radiowęzła, a w rogu
+mego podwórza farby i pędzle, którymi robiono napisy /Strefa Ciszy/,
+na tablicach rozstawionych potem wzdłuż brzegu. Winnetou i
+Milczący Wilk nie posłuchali rady greenhorna i dali się wciągnąć w
+pułapkę.
+
+Zwróciłem się do milicjanta:
+
+— W której kanu znaleźliście, panowie, lampy? W tej, w której
+Winnetou popłynął na przystań ośrodka, czy w tej, która tu pozostała?
+
+— W tej, która tu pozostała — odparł po chwili milicjant i popatrzył
+na mnie z uwagą.
+
+— Wydaje mi się, że mógłbym rzucić nowe światło na te dziwne sprawy —
+oświadczyłem.
+
+Milicjant szerokim gestem wskazał drzwi domu Winnetou:
+
+— Może tam dokończymy tej rozmowy, panowie.
+
+Weszliśmy do wigwamu Winnetou, gdzie za stołem siedział
+umundurowany porucznik milicji i pisał coś pilnie na arkuszu
+papieru. Przed nim, na zydlu, siedział Milczący Wilk. Zapewne
+spisywano protokół z przesłuchania.
+
+— Nie przybyłem tutaj, aby sycić wzrok klęską mężów, którzy podobnie
+jak i ja kochają przyrodę — oświadczyłem Milczącemu Wilkowi. —
+Przybyłem, aby wypalić fajkę pokoju i wykopać topór wojenny przeciw
+bladej twarzy nazwiskiem Purtak.
+
+— Howgh — rzekł Milczący Wilk i podał mi rękę.
+
+Kapitan Frączak zaprotestował:
+
+— Za pozwoleniem, panowie. Obywatele nie będą tu teraz wykopywać
+żadnych toporów. Obecnie przeprowadzimy śledztwo w sprawie
+włamania do radiowęzła. Czy protokół z przesłuchania już gotowy? —
+zapytał umundurowanego porucznika milicji.
+
+Porucznik przytaknął, ale miał bardzo niezadowoloną minę.
+
+— Obywatelu kapitanie — zwrócił się do kolegi — w drodze do tego domu
+wspomniałem, że pragnę wycofać się ze śledztwa, albowiem mogą
+powstać wątpliwości co do mojego obiektywizmu.
+
+— Czy podejrzani — kapitan zerknął na Winnetou i Milczącego Wilka —
+wyrazili wątpliwość co do waszego obiektywizmu, poruczniku?
+
+— Nie. Ale nie wiem, czy wam wiadomo, że mnie i Winnetou łączy wiele
+więzów i zależności pozasłużbowych. On jest prezesem koła
+wędkarskiego, do którego i ja należę. Ja zaś jestem prezesem koła
+łowieckiego, do którego on należy. Poza tym zostałem członkiem Ligi
+Ochrony Przyrody, w której on jest przewodniczącym oddziału
+gminnego, a także członkiem Wojewódzkiego Komitetu Ochrony
+Przyrody. Jednym słowem, w pewnym sensie jestem mu podległy.
+Wspomnę także, iż złożyłem swój podpis na jego memoriale skierowanym
+do Państwowej Rady Ochrony Przyrody i Rady Ministrów, aby nasze
+jezioro objąć strefą ciszy.
+
+— Hm — mruknął zakłopotany kapitan — ale czy uczynił pan to jako
+komendant tutejszego posterunku, czy jako prywatna osoba?
+
+— Jako prywatna osoba, Jan Kluźniak.
+
+— W takim razie nie widzę przeszkód, aby pan dalej prowadził
+dochodzenie. Korzystając z okazji, również jako prywatna osoba,
+złożę koledze wyrazy podziękowania za ten czyn. Albowiem i
+milicjanci lubią niekiedy powędkować w rybnym jeziorze oraz
+pospacerować z żoną po lesie.
+
+Głos zabrał Winnetou. Przemówił do porucznika Kluźniaka:
+
+— Wypaliliśmy fajkę pokoju. Ale teraz występuje pan tu w majestacie
+prawa i dlatego niech panu nie zadrży ręka, gdy wyjmie pan kajdanki,
+aby skuć nimi moje dłonie.
+
+— Obywatele, więcej powagi — zgromił ich kapitan i zwrócił się do
+mnie. — Nareszcie może dowiemy się, co obywatel ma do powiedzenia w
+interesującej nas sprawie. Lecz na wstępie: jak się obywatel nazywa
+i w jakim charakterze przebywa w okolicach Złotego Rogu?
+
+Opowiedziałem im o celu mego przyjazdu w te okolice i o dewastacji
+ruin, dokonywanej przez Purtaka. Mówiłem dalej:
+
+— Od dziś rozpoczął się mój urlop. Zdecydowałem pozostać w tej
+okolicy, ponieważ wydała mi się piękna i interesująca pod wieloma
+względami. Do rzeczy jednak. Otóż wiadomo mi, że działa tutaj jakaś
+tajna Liga do Walki z Hałasem. Wczoraj przysłała ona do Winnetou
+list, w którym ogłosiła go swoim honorowym prezesem i zaprosiła na
+spotkanie o dwunastej w nocy koło przystani ośrodka wczasowego. W
+tym czasie ktoś włamał się do radiowęzła...
+
+Przerwał mi kapitan:
+
+— Czytaliśmy list tajnej ligi i załączyliśmy go do akt sprawy.
+Wynika z niego, że liga zaplanowała na tę noc jakąś swoją akcję, być
+może właśnie włamanie do radiowęzła. Jaką jednak mamy gwarancję, że
+nie wziął w niej udziału ani Winnetou, ani Milczący Wilk?
+
+Odezwał się Winnetou. Oświadczył z ogromną godnością:
+
+— Winnetou nie splamił ust kłamstwem. Przybył z Milczącym Wilkiem
+na spotkanie z ligą, ale do tego spotkania nie doszło. Gdy
+powróciliśmy do wigwamu i położyliśmy się spać, ktoś przypłynął tu
+i do mojej kanu podrzucił skradzione lampy. Podobnie zrobiono z
+puszką farby i pędzlem. Powód takiego postępowania wydaje się
+oczywisty. Wszyscy tu wiedzą o moim memoriale do Wielkich Wodzów w
+Warszawie. Ale nie wszystkim się on podoba. Blade twarze z ośrodka
+wczasowego zamierzają zdobyć nowe tereny: bindugę i wyspę, chcą także
+wykurzyć stąd Winnetou. O tajnych planach Purtaka dowiedziała się
+wczoraj blada twarz, niesłusznie przezwana przeze mnie greenhornem.
+Ostrzegała mnie przed Ligą do Walki z Hałasem. Nie posłuchałem jednak,
+bo wydawało mi się, że ludzie z ligi są moimi braćmi. Niestety, to
+była pułapka. Chodziło o to, aby skompromitować mnie w oczach
+Wielkich Wodzów i nie dopuścić do zatwierdzenia memoriału. Howgh.
+
+Kapitan potrząsnął głową:
+
+— Nas obchodzą fakty.
+
+— Chwileczkę, pozwólcie mi mówić — odezwałem się. — Otóż, jak
+wywnioskowałem, Winnetou i Milczący Wilk sądzą, że po ich powrocie
+do domu ktoś tu przypłynął łódką i podrzucił dowody przeciw nim. Ale
+czy tak naprawdę było? Jestem przekonany, że to w czasie
+nieobecności Winnetou i Milczącego Wilka podrzucono dowody ich
+winy. Dlatego lampy znalazły się w tej kanu, która pozostała na
+brzegu. Twierdzę, że tajemniczy „ktoś” przybył tu z dowodami
+rzeczowymi nie wodą, ale lądem.
+
+Kapitan zastanowił się:
+
+— Załóżmy, że ma pan rację...
+
+— Ten „ktoś” musiał pozostawić ślady — powiedziałem.
+
+Winnetou gwałtownie wstał ze swego zydla:
+
+— Ależ tak! Na rogi największego byka, ten greenhorn ma rację! Koło
+palisady i na bagnach musiały pozostać jakieś ślady.
+
+Zerwaliśmy się ze swoich miejsc i wyszliśmy na podwórze.
+
+— Zacznijmy szukać śladów po drugiej stronie palisady —
+zaproponował Winnetou. — Nie zrobiliśmy tego, bo sądziliśmy, że
+wroga blada twarz przypłynęła łódka. Jeśli jednak przybyła lądem, to
+musiała w którymś miejscu przejść przez palisadę.
+
+Ogrodzenie było wysokie na dwa metry, zaostrzone.
+
+Okorowane pnie nie dawały żadnego oparcia dla rąk i nóg. Wydawało się
+niemożliwe, aby ktoś zdołał przez nie przejść.
+
+Ale Winnetou nie dał się zwieść pozorom. Przyklęknął i zaczął
+uważnie badać ziemię w narożniku. Po chwili wskazał nam dwa niemal
+niewidoczne zagłębienia w ziemi.
+
+— Czy moi przyjaciele widzą te dwa znaki? — zapytał. — Tutaj
+zagłębiły się w trawie dwa długie drągi. Wróg wyciął je w lesie,
+dostawił do palisady i wdrapał się po sękach jak po szczeblach
+drabiny. Potem przełożył drążki na drugą stronę i zlazł po nich.
+Podrzucił dowody rzeczowe i wrócił tym samym sposobem. Winnetou
+jest pewien, że w bliskiej odległości od tego miejsca znajdziemy te
+dwa drągi. A na bagnie będą dalsze ślady.
+
+Spostrzeżenie okazało się trafne. Nie dalej niż dwadzieścia metrów
+od palisady znaleźliśmy dwa drążki świerkowe o sękach tak
+przyciętych, że mogły służyć dla nóg jako oparcie. Nieco dalej
+odkryliśmy w błotnistym terenie ścieżkę splątanych z sobą śladów
+ludzkich.
+
+— Tędy przyszedł i tędy wrócił — oświadczył Winnetou.
+
+Wskazałem dalsze ślady na błocie.
+
+— Było ich dwóch lub dwoje. Szli w gumiakach, co poznać po
+prążkowanym wzorze podeszew.
+
+— Nasz greenhorn dobrze tropi ślady — stwierdził z uznaniem
+Winnetou. — Szkoda, że jest bladą twarzą.
+
+Roześmiałem się:
+
+— Za dwa tygodnie będę opalony tak jak i pan. I nikt nie ośmieli się
+nazwać mnie bladą twarzą.
+
+— O, to nie będzie aż takie proste — stwierdził Milczący Wilk. — Nie
+wystarczy się opalić, aby przestać być bladą twarzą. Nie kolor skóry
+trzeba zmienić, ale swoje nastawienie do świata przyrody. Surowy
+egzamin czeka każdego, kto chce zostać członkiem plemienia ludzi
+kochających przyrodę.
+
+Winnetou zatrzymał się, położył mi rękę na ramieniu i zaglądając w
+twarz zapytał z powagą:
+
+— Czy blada twarz, zwana greenhornem, pragnie poddać się takiemu
+egzaminowi?
+
+— Tak — odpowiedziałem.
+
+— W takim razie niech blada twarz przybędzie dziś wieczorem do
+wigwamu Winnetou na egzamin. Jeśli wyjdzie z niego zwycięsko,
+Winnetou i Milczący Wilk wypalą z nim fajkę pokoju i nazwą go swoim
+bratem. A później wykopiemy topór i odtańczymy taniec wojenny.
+
+Kapitan podrapał się w głowę.
+
+— Nie jestem pewien, czy wykopywanie toporów wojennych i tego
+rodzaju tańce są prawnie dozwolone. A jak wygląda ów topór? Czy nie
+należy zaliczyć go do białej broni, a ta, jak wiadomo, wymaga jednak
+specjalnego zezwolenia?
+
+— Winnetou posiada takie zezwolenie — odpowiedział. — Albowiem
+jest to biała broń o charakterze zabytkowym. Topór wojenny
+plemienia Irokezów.
+
+— Używać białej broni nie wolno — wtrącił żartobliwie komendant
+posterunku — ale prawo nasze nie wyraża się negatywnie o
+zakopywaniu i wykopywaniu białej broni. Również o tańcach
+wojennych nie ma mowy w naszym kodeksie karnym. Uważam, że możecie
+wykopać topór, trochę potańczyć.
+
+— Ale czy mają prawo walczyć z ligą? — podchwycił żart kapitan. — Od
+spraw wojennych jest Ministerstwo Obrony Narodowej, a od
+bezpieczeństwa i spokoju publicznego — organa milicji oraz
+Ministerstwo Spraw Wewnętrznych. Jeśli jednak założymy, że owa liga
+nie jest jak na razie ciałem materialnym, ale wyobrażeniem zła, to
+nawet jest wskazane, aby obywatele walczyli ze złem, każdy na swoim
+odcinku.
+
+— Walka z ligą to walka o ochronę środowiska naturalnego —
+powiedziałem.
+
+— No, jeśli tak przedstawia się ta sprawa, to i ja nie widzę żadnych
+przeciwwskazań — rzekł kapitan.
+
+— W takim razie może i blada twarz z organów ścigania przyjdzie
+dziś wieczór na naszą uroczystość — zaproponował Winnetou.
+
+— Niestety, nie umiem tańczyć — wykręcił się kapitan.
+
+Tak żartobliwie rozmawiając, ani przez chwilę nie traciliśmy z oczu
+podwójnego śladu. Nie ulegało wątpliwości, że kierował się ku
+brzegowi jeziora. Grunt był tu bagnisty, w błocie gniły przewrócone
+wiatrem pnie olszyn i jesionów, wędrówkę utrudniały gęste krzaki i
+rozlewiska wody, które nasi wrogowie spod znaku ligi musieli omijać.
+Jeśli drogę tę przebyli dwukrotnie, i to w nocy, nietrudno się
+domyślić, że wrócili od stóp do głów umazani błotem. Ślady, jakie po
+nich pozostały, świadczyły, że niejeden raz się przewrócili.
+
+— Proszę tu spojrzeć — w pewnej chwili przywołał nas Milczący Wilk.
+
+I wskazał nam miejsce, gdzie osoba, która niosła pudełko z farbami,
+przewróciła się. Podczas upadku wieczko pudełka odskoczyło i trochę
+czerwonej farby wylało się w błoto.
+
+Brzeg jeziora okazał się już bardzo bliski. Obrastały go wysokie
+trzciny, wyraźnie jednak widniał w nich przesmyk pozostawiony przez
+łódkę. Na wąskim skrawku piasku rzucił się nam w oczy trójkątny ślad
+po dziobie łodzi, wyciągniętej na ląd. W najbliższym sąsiedztwie
+piasek był zdeptany ludzkimi stopami.
+
+— Łódka miała kil, a nie była płaskodenna — stwierdził Winnetou. —
+Takie łodzie spacerowe posiada ośrodek wczasowy.
+
+— Podobnych łódek jest wiele na naszym jeziorze — odparował
+komendant posterunku. — Ja też mam taką.
+
+Winnetou znalazł na piasku trzy niedopałki papierosów. Każdy z nich
+nosił czerwoną obwódkę szminki do ust.
+
+— W akcji przeciw Winnetou — odezwałem się — brały udział trzy
+osoby. Prawdopodobnie dwóch mężczyzn i jedna kobieta.
+
+— Nasz greenhorn ma rację — poparł mnie Winnetou. — Kobieta nie
+wysiadała z łódki. Czekała w niej, aż tamtych dwóch wypełni swoją
+misję. Gryzły ją tu komary i siedząc w łódce nieustannie paliła
+papierosy. Dlatego są ślady aż po trzech niedopałkach.
+
+— To były giewonty — stwierdził komendant, chowając niedopałki do
+koperty. — Na szminkach, niestety, nie znam się. Trzeba by dać do
+ekspertyzy. Zresztą, mogę zapytać żony, bo chyba nie będziemy wysyłać
+tych niedopałków do zakładu kryminalistyki.
+
+Nagle komendant posterunku pochylił się ku ziemi, podniósł coś,
+obejrzał i schował do kieszeni.
+
+— A może w łódce czekały dwie kobiety, a nie jedna? — odezwał się
+nieoczekiwanie. — Innymi słowy, może w wyprawie do domu Winnetou
+brały udział aż cztery osoby?
+
+— Z czego pan to wywnioskował? — zaciekawiłem się.
+
+— Jedna kobieta paliła papierosy giewont i miała usta wymalowane
+szminką. Druga natomiast nie używa szminki i nie pali papierosów.
+Natomiast miała ze sobą strzelbę. A że jest zapalonym myśliwym, gdy
+zobaczyła w świetle księżyca wypływającą z szuwarów łyskę, oddała
+do niej jeden strzał. Znalazłem na piasku łuskę naboju śrutowego.
+
+— Skąd pan wie, że to była łyska? — zdumiał się kapitan.
+
+— Bo teraz wolno strzelać tylko do łysek — odparł komendant. — A ja
+znam tę panią i wiem, że ona nie kłusuje.
+
+— Zgoda, Ale na jakiej podstawie twierdzi pan, że to była ta właśnie
+kobieta? — dopytywał się kapitan.
+
+Porucznik wyjaśnił:
+
+— W naszym kole łowieckim jest tylko jedna dubeltówka o kalibrze
+dwadzieścia. A to są tereny łowieckie naszego koła. Dubeltówka
+taka jest własnością Krwawej Mary. Ma ją oprócz swego sztucera.
+Znalazłem tu łuskę dwudziestkę.
+
+Wyjął z kieszeni łuskę i pokazał ją nam na swej otwartej dłoni.
+
+Winnetou pokiwał głową:
+
+— Krwawa Mary. Wiedziałem, że mnie nie cierpi...
+
+Odzyskałem głos, który na chwilę odebrało mi zdumienie:
+
+— Nigdy w to nie uwierzę! Może ta łuska leżała tu wcześniej? Czy o
+dwunastej w nocy słyszeliście strzały?
+
+— Tak — powiedział Milczący Wilk — nawet kilka.
+
+— Och, to nie żaden dowód — rzekł komendant. — Około dwunastej ja
+również polowałem. Niedaleko stąd, w polu, oddałem trzy strzały do
+wielkiego odyńca. Niestety, spudłowałem. Tym niemniej, nie ulega
+wątpliwości, że ta łuska należy do Krwawej Mary.
+
+Znowu odezwał się Winnetou:
+
+— Nie można się niczego dobrego spodziewać po skwaw, która zamiast
+gotować obiady i niańczyć dzieci, ugania się po lesie ze sztucerem.
+Usta niewiasty są gładkie, a oczy błyszczące jak gwiazdy. Ale kto
+uwierzy jej słowom i zapatrzy się w jej oczy, ten posmakuje napoju
+z piołunu. Nie cierpi mnie, ponieważ ją głośno gromię za to, że
+strzela ze sztucera i ma japońską lunetę. Można było się domyślić, że
+należy do ligi.
+
+— Nie, to niemożliwe — zaprotestowałem — ona bardzo boleje nad tym,
+że Winnetou wykluczył ją z grona swych przyjaciół.
+
+Winnetou popatrzył na mnie z odrobiną współczucia:
+
+— Blada twarz, zwana niesłusznie greenhornem, jest jeszcze młoda.
+
+— Ona nie należy do ligi. Rozmawiałem z nią szczerze! — zawołałem.
+
+Winnetou z ubolewaniem potrząsnął głową:
+
+— Dziwnie mówi teraz blada twarz. Wczoraj przez jego usta płynęły
+rozsądek i prawda, której nie posłuchaliśmy. A w tej chwili jakby
+zasłona spadła mu na oczy. Purtak to przystojny mężczyzna. Może
+obiecał Krwawej Mary, że jeśli pomoże mu opanować jezioro, to gdy
+zostanie awansowany do Warszawy, zabierze ją ze sobą?
+
+Nie miałem żadnych kontrargumentów. Czułem tylko, że ta dziewczyna
+nie mogła być zdolna do podłości. Ale żegnając się ze mną powiedziała
+tak dziwnie: „Do widzenia, Don Kichocie”. Nie wierzyła, że uda się
+walka z ligą. Skąd ten brak wiary? Czy nie dlatego, że i sama zaliczała
+się po cichu do zwolenników Purtaka? Zdawała sobie sprawę, że będę
+walczył samotnie, otoczony utajonymi wrogami, i muszę przegrać.
+
+Powróciliśmy do domu Winnetou.
+
+— Rzeczywiście, rzucił pan nowy snop światła na tę historię —
+oświadczył kapitan. — Śledztwo w sprawie włamania do radiowęzła
+pójdzie teraz szerszym frontem, musimy bowiem uwzględnić możliwość
+fałszywych oskarżeń. Odnalezione lampy zwrócimy, oczywiście,
+ośrodkowi wczasowemu. Myślę, że wkrótce, niestety odezwą się
+gigantofony.
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ SZÓSTY [top] <#toc>
+
+PRZYSMAK, PASSAT I DZIEWCZYNA MOICH MARZEŃ • LADY ELISABETH I ANNA
+ORZELSKA • CZY MOŻNA ZAKOCHAĆ SIĘ W PORTRECIE DAMY? • PANI DO
+TOWARZYSTWA PURTAKA • PIĘKNY ANTONIO • ZAPROSZENIE NA BAL GAŁGANIARZY •
+DZIEWCZYNA W KŁOPOTACH • POZNAJĘ PRAWDZIWĄ LADY • WYKOPUJEMY TOPÓR
+WOJENNY • MILADY WYMYŚLA PODSTĘP
+
+ 
+
+Zwróciłem leśniczemu jego łódkę i zdałem mu relację z porannych
+wydarzeń u Winnetou. Potem zasiadłem w swym wehikule i wyruszyłem
+do Złotego Rogu, aby w bezpośredniej rozmowie z Krwawą Mary
+wyjaśnić tajemniczą sprawę łuski z jej strzelby. Ani przez chwilę nie
+wierzyłem, że to ona brała udział w próbie zrzucenia na Winnetou
+winy za włamanie do radiowęzła.
+
+Zanim jednak doszło do tej rozmowy, zjadłem obiad w restauracji w
+Złotym Rogu. A gdy zająłem wreszcie miejsce na parkingu przed
+kawiarnią, tuż za mną wjechał tam wspaniały passat z doczepnym
+wózkiem, na którym znajdowała się czerwona plastykowa motorówka. Z
+passata wysiadł mężczyzna lat około trzydziestu, niezwykle
+przystojny i znakomicie ubrany. Był bardzo podobny do włoskiego
+aktora nazwiskiem Mastroianni — ten sam czarny zabójczy mały wąsik,
+ten sam owal twarzy i krucze włosy. Razem z nim opuściła wóz
+dziewczyna, ciemna blondynka uczesana na pazia.
+
+Wyznaję, że na jej widok aż mi dech zaparło w piersiach. Nie, nie
+dlatego, że odznaczała się aż tak wielką urodą, choć była ładna, z
+niebieskimi oczami, małymi ustami i mocno zarysowanymi ciemnymi
+brwiami. Ona po prostu ubrana była w kretonową błękitną sukienkę z
+dużym dekoltem i krótkimi rękawkami. Sukienka miała dół kloszowy,
+wiatr odsłonił zgrabne, opalone nogi w pantofelkach na wysokim
+obcasie. Na szyi zobaczyłem białe, duże korale, w raku trzymała białą
+torebkę.
+
+Patrząc na nią z zachwytem, raptem uświadomiłem sobie, że chyba od
+bardzo dawna nie widziałem dziewczyny w sukience i dlatego ta
+zrobiła na mnie aż tak silne wrażenie. Nie nosiła elastycznych spodni
+jak moje koleżanki w biurze. Nie miała na sobie powycieranych
+dżinsów i powyciąganego na wszystkie strony swetra z fantazyjnymi
+łatami jak dziewczęta motorowodniaków lub żeglarzy. Jednym słowem
+— nareszcie prawdziwa dziewczyna, taka, jakie kiedyś widywało się
+często, a dziś są zjawiskiem rzadkim, niemal wyjątkowym.
+
+— Spójrz, Elisabeth — powiedział Przystojniak, wskazując mój
+wehikuł — jaki śmieszny samochód. Prawdziwe straszydło. Czy nie
+przypomina ci wehikułu z „Wakacji pana Hulot”?
+
+Nie wiedziałem, obrazić się czy też udać, że nie słyszałem tej uwagi.
+Ostatecznie, pan Hulot z filmów Tatiego był postacią bardzo
+sympatyczną. Mój wehikuł zaś wyglądał rzeczywiście szkaradnie i
+choć ja, świadomy jego niezwykłych zalet, przyzwyczaiłem się do
+jego wyglądu, to przecież nie mogłem mieć pretensji, że u innych
+wzbudzał drwiny i śmiech. Przypominał skrzyżowanie czółna na
+kołach z namiotem turystycznym lub domkiem campingowym. Z przodu
+wyglądał jak jakaś larwa dziwnego owada o czterech oczach ogromnych
+wypukłych reflektorów, z zadartym ku górze odwłokiem, pod którym
+kryła się śruba napędowa, używana, gdy pojazd mój pływał po wodzie.
+Jego blaszana karoseria była wyklepana młotkiem i źle leżał na niej
+lakier. Patrząc na tę brzydką, pokraczną sylwetkę, trudno było
+przypuszczać, że kryje wspaniały silnik ferrari 410.
+
+Ale dziewczyna tylko musnęła wzrokiem mój samochód i odrzekła z
+nutką krytyki w głosie:
+
+— Straszydło? Dlaczego, Antoni, używasz zawsze aż tak ostrych
+określeń? Czy nie wystarczy zauważyć, że samochód, który tu stoi,
+jest po prostu nieco odmienny od tych, jakie zazwyczaj oglądamy na
+szosach?
+
+Przystojniak wzruszył ramionami:
+
+— Ech, Elisabeth, czy ty zawsze musisz być aż taka wytworna? Teraz,
+gdy jesteśmy już daleko od Warszawy, mogę ci szczerze wyznać: uważam
+cię za kawałek lodu. Na litość boską, czy zawsze musisz pamiętać, że
+jesteś tłumaczką w Ministerstwie Spraw Zagranicznych? Nie
+przebywasz na raucie w ambasadzie, przyjechałaś na camping do mego
+przyjaciela.
+
+Dziewczyna udała, że nie dostrzegła tego wybuchu złości.
+
+— Czy jesteś pewien, Antoni — zapytała — że będzie on miał dla mnie
+wolny domek campingowy?
+
+— Ech, stara, oczywiście...
+
+— Nie mów do mnie „stara” — zażądała stanowczo.
+
+Przystojniak znowu zareagował gniewnie:
+
+— Będę mówił tak, jak zechcę. W słowie „stara” nie ma nic obraźliwego,
+to po prostu wyraz pewnej poufałości.
+
+— Nie zgadzam się na żadne poufałości.
+
+— Jesteś moim kumplem, czy nie?
+
+— Nie jestem i nie będę niczyim kumplem — potrząsnęła energicznie
+głową, aż jej włosy przez moment rozpierzchły się na wietrze. Po
+chwili jednak znowu leżały gładko ułożone.
+
+W Przystojniaku narastał gniew:
+
+— Ejże, Elisabeth, czy naprawdę jeszcze nikt nie nauczył cię rozumu?
+Chcesz wiedzieć, jak cię nazywają twoi koledzy i koleżanki? „Lady
+Elisabeth”. Inaczej na ciebie nie mówią tylko „lady”. Żałosne, prawda?
+
+— Lady? — zdumiała się odrobinę. — Zawsze chciałam być lady.
+
+— Teraz żadne lady nie są w modzie. Teraz jest moda na fajne dziewczyny.
+
+— Więc nie jestem modna — odrzekła pogodnie.
+
+W Przystojniaku gniew osiągnął szczyty. Wybuchnął ze złością:
+
+— Powiem prawdę, przywiozłem cię dla swego kolegi, który prowadzi tu
+ośrodek campingowy. Ja znam mnóstwo dziewcząt milszych od ciebie.
+Ale on mnie kiedyś prosił, żebym poznał go z jakąś prawdziwą damą, bo
+towarzystwo wczasowiczek już mu się znudziło. Przywiozłem mu więc
+ciebie. Musisz być dla niego miła, bo inaczej obrazi się i każe ci
+mieszkać we wspólnym pokoju.
+
+Dziewczyna zerknęła na niego z nowym zainteresowaniem.
+
+— Zdaje mi się, że czeka cię podróż do Warszawy — powiedziała cicho.
+
+— Nie zwariowałem — roześmiał się bezczelnie. — Jeśli chcesz wracać
+do Warszawy, raz na dzień odchodzi stąd autobus. To znaczy już dziś
+odszedł. A teraz chodź napić się kawy — i schwycił dziewczynę za łokieć.
+
+Stanowczym gestem wyjęła z jego ręki swoje ramię.
+
+— Bardzo cię proszę, podaj mi z samochodu mój neseser — zażądała.
+
+Wzruszył ramionami i rzekł pojednawczo:
+
+— Dobra, dobra, nie gniewaj się, Elisabeth. Najpierw napijemy się
+kawy i przy stoliku omówimy nasze sprawy.
+
+Dziewczyna zastanowiła się chwilę, zanim dała odpowiedź:
+
+— Zgoda, napiję się kawy. Ale nie wydaje mi się, aby ta rozmowa była
+już dla mnie ciekawa. Wiem z góry, co mi zechcesz powiedzieć i jaką
+usłyszysz odpowiedź.
+
+Obydwoje wolnym krokiem ruszyli do kawiarni, a ja siedziałem w
+swym wehikule — bezwiedny świadek ich rozmowy — i patrzyłem za
+nimi, a szczególnie za nią, która wydawała mi się jakąś nadzwyczajną
+istotą, kimś, o kim się marzy, ale nigdy nie spotyka.
+
+— Lady. Młoda lady. Prawdziwa lady — szeptałem do siebie i ze
+zdumieniem aż potrząsnąłem głową.
+
+Do tej pory tylko w starych książkach i przeróżnych romansach
+angielskich czytałem o młodych damach, czyli „lady”. W życiu
+powszednim spotykałem dziewczęta i młode kobiety, które poufale
+poklepywały mnie po plecach albo trącały łokciem i mówiły: „Jak się
+masz, stary. Jak ci leci, chłopie? Chodź, bracie, napijemy się kawy”.
+Nosiły spodnie, powyciągane swetry, sprawiały wrażenie wiecznie
+zajętych i zabieganych. Objuczone siatkami wystawały w kolejkach
+do rzeźnika, godzinami rozmawiały przez telefon o ciuchach, które
+miały nadejść do jakiegoś sklepu albo właśnie nadeszły. Usiłowały być
+dobrymi kumplami, świetnie zdawały egzamin podczas urlopów, bo
+znakomicie wiosłowały i silnie trzymały szoty żagli. Można było
+przy nich opowiadać słone kawały, nie obrażały się o byle co. I
+podobały się wielu moim kolegom, którzy żenili się z nimi, tworzyli
+rodziny, mieli dzieci. A ja? Dopiero teraz zrozumiałem, że
+podświadomie marzyłem o prawdziwej lady. Albowiem w dobie, gdy
+strojem i sposobem bycia dziewczęta upodobniały się do chłopców, ten
+i ów mężczyzna zaczynał smętnie zastanawiać się nad portretami
+dam, które prezentowały minione epoki. Czy nie stała się moim
+ideałem owa słynna Anna Orzelska, córka króla Augusta Mocnego, zwana
+„błękitną”, bo stroje swe, liberie i pałac w Warszawie, wszystko miała
+w kolorze błękitnym? Jej portret zobaczyłem w pałacu w Nieborowie,
+zrobiłem jego fotografię i zawiesiłem nad biurkiem w swoim pokoju.
+To była kobieta moich marzeń.
+
+A teraz tu, w Złotym Rogu, minęła mnie dziewczyna, którą nazywano
+„lady”. Nosiła niebieską, kretonową sukienkę...
+
+Z trzaskiem zamknąłem drzwi wehikułu i pośpieszyłem do kawiarni.
+
+Gdy wszedłem, Przystojniak z młodą damą stali obok stolika, przy
+którym siedział kierownik Purtak w towarzystwie instruktora Noska.
+Następowała właśnie scena powitania i prezentacji.
+
+— Oto jest dama dla ciebie, przyjacielu — mówił Przystojniak,
+wskazując lady.
+
+Purtak chciał z największą galanterią ucałować dłoń panny
+Elisabeth, ale młoda dama skinęła lekko głową i powiedziała z
+największą swobodą:
+
+— Panowie wybaczą, ale jestem zmęczona podróżą i chcę chwilę
+wypocząć. Tym bardziej, że jeszcze dziś czeka mnie powrotna droga do
+Warszawy.
+
+To mówiąc, mimo ich protestów, zajęła miejsce przy wolnym stoliku w
+najbliższym sąsiedztwie tego, gdzie i ja zdążyłem się usadowić.
+
+— Ależ, proszę pani — zawołał Purtak i zaczął bezradnie wymachiwać
+rękami. Słów mu brakło dla wyrażenia zdumienia i oburzenia na
+zachowanie młodej damy.
+
+Przystojniak położył mu rękę na ramieniu.
+
+— Młode damy mają to do siebie, że lubią się obrażać o byle co —
+powiedział uspokajająco. — Ale nie przejmuj się tym, stary. Z nimi
+trzeba jak z zającem. Musi skruszeć. To znaczy, trzeba je pozostawić
+jakiś czas w samotności, aby przemyślały to i owo.
+
+Purtak usiadł posłusznie, ale ciągle odwracał głowę w stronę młodej
+damy. Natomiast dama nie odwracała głowy w żadną stronę, jak
+przystało na lady. Wyjęła z torebki płaską skórzaną papierośnicę,
+zapaliła długiego papierosa z ustnikiem i gdy podeszła kelnerka,
+zamówiła dużą kawę. Z jej zachowania i wyrazu twarzy nikt by nie
+poznał, że przeżyła wielką przykrość i czeka ją nie lada kłopot:
+powrót do Warszawy w sytuacji, gdy autobus już odszedł. Ciekawe, czy
+damy jeżdżą autostopem — zastanawiałem się, bo ani przez chwilę nie
+przyszło mi na myśl, aby młoda dama zdecydowała się zamieszkać w
+ośrodku wczasowym.
+
+Tymczasem przy stoliku Purtaka dość głośno rozmawiano. Może zależało
+im na tym, aby młoda lady bezwiednie słyszała, o czym mówią?
+
+— Dobrze, że przyjechałeś, Antonio — mówił Purtak. — Na dziś wieczór
+zaplanowaliśmy bal gałganiarzy, czołową imprezę turnusu. Mieliśmy
+obawy, że impreza się nie odbędzie, bo wyobraź sobie, włamano się do
+naszego radiowęzła i skradziono dwie lampy. Ale na szczęście
+znalazły się.
+
+— Czy masz dla mnie wolny domek? I dla tej... damy?
+
+— Oczywiście. Byłem przecież przygotowany na wasz przyjazd.
+
+Z zaplecza wyszła Krwawa Mary. Trzymała w ręku duże, blaszane pudło,
+zawierające ciastka na wieczorną zabawę w ośrodku. Postawiła je na
+stoliku przed Noskiem. Zobaczyła Przystojniaka i uśmiechnęła się.
+
+— O, Piękny Antonio — zawołała — przypomniał pan sobie o Złotym Rogu?
+
+Piękny Antonio poufałym gestem objął ramieniem Krwawą Mary i
+serdecznie ją uściskał.
+
+— Zapomnieć o Złotym Rogu? Nigdy — wyrzekł. — A Złoty Róg to przede
+wszystkim piękna Mary.
+
+Krwawa Mary wysunęła się z jego objęć.
+
+— Przez cały rok nie raczyłeś nawet napisać kartki — stwierdziła sucho.
+
+Piękny Antonio zakłopotał się:
+
+— To prawda, Mary. Ale czy wiesz, ile miałem zajęć? Chyba słyszałaś, że
+w tym roku startowałem w wyścigu do Monte Carlo.
+
+— I zająłeś przedostatnie miejsce — zaśmiała się Krwawa Mary.
+
+— To także prawda — zgodził się potulnie. — Ale to nie moja wina.
+Miałem wóz źle przygotowany. W przyszłym sezonie będzie lepiej.
+
+I zmienił temat, który wydawał mu się kłopotliwy.
+
+— Przybyłem tu z pewną propozycją, Mary — rzekł. — W naszym
+zakładzie otwieramy kawiarnię klubową. Wydaje mi się, że istnieje
+pewna szansa dla ciebie. Mogłabyś objąć stanowisko kierowniczki.
+Szkoda takiej dziewczyny dla Złotego Rogu.
+
+— Ach, nie wiem, czy nadawałabym się...
+
+Odezwał się Purtak:
+
+— Ja też obiecałem zabrać do Warszawy pannę Mary. Mam nadzieję, że
+przyjdzie pani na nasz bal gałganiarzy. Jak nazwa wskazuje, stroje
+będą dowolne. Im gorsze, tym lepsze.
+
+Nie wiem, o czym dalej rozmawiali, bo zauważyłem, że od stolika w
+rogu kawiarni ktoś daje mi jakieś znaki.
+
+To była Halina. Siedziała samotnie, z mocno skwaszoną miną.
+Oczywiście pośpieszyłem na jej wezwanie, przywitałem się i
+usiadłem na wskazanym mi krześle.
+
+— Widzi pan to towarzystwo — wskazała oczami Purtaka, Pięknego
+Antonia, Noska i Krwawą Mary. — Dobrana paczka, prawda?
+
+— Pani zna tego Przystojniaka? — zapytałem.
+
+— Oczywiście. Pracuje w dziale zaopatrzenia naszej fabryki. Tak
+naprawdę jednak, to działa w klubie sportowym. Nasz zakład bowiem
+rokrocznie wystawia załogę do rajdu samochodowego. Piękny Antonio,
+bo tak go nazywają, jest właśnie naszym czołowym rajdowcem.
+
+— Ma piękny nowy wóz. Passat — stwierdziłem. — I rzeczywiście jest
+bardzo przystojny. Dziewczęta za nim szaleją, prawda?
+
+— O wa — uśmiechnęła się drwiąco. — W ubiegłym roku właśnie szalał za
+mną. Byliśmy na wczasach w Złotym Rogu. Wszystko między nami
+zapowiadało się tak pięknie, aż nagle wtrąciła się ta Krwawa Mary.
+Niech mi pan powie, dlaczego ona się tak podoba mężczyznom?
+
+— Nie wiem. Co do mnie, większe wrażenie robi na mnie ta dama w
+niebieskiej sukience.
+
+— To jakaś lala z Warszawy. A co do Krwawej Mary i Antonia, to tym
+razem ja im popsuję szyki. Znajdę sposób, aby zemścić się za
+ubiegłoroczne postępowanie.
+
+Niebezpieczna zazdrośnica — westchnąłem w duchu. Potem pomyślałem
+o Krwawej Mary i także doznałem uczucia przykrości. Do tej chwili
+bowiem dałbym sobie uciąć głowę, że łuska od naboju Krwawej Mary
+znalazła się przypadkowo w miejscu, gdzie wylądowała łódka, którą
+przybyli ci, co włamali się do radiowęzła. Teraz nie byłem tego aż
+tak pewien. Okazało się, że Purtak, Nosek, Piękny Antonio i Krwawa
+Mary to była paczka przyjaciół czy też kolegów wakacyjnych. Krwawa
+Mary mogła oczywiście mieć do Purtaka takie czy inne zastrzeżenia,
+ale zapewne stanowił on dla niej szansę wyjazdu ze Złotego Rogu. I
+pomyślałem: owszem, latem w Złotym Rogu jest pięknie i ona znajduje
+tu ciekawe towarzystwo. Ale jesienią? Zimą? Winnetou miał rację,
+Purtak obiecał jej, że gdy dyrektor zabierze go do Warszawy, on i dla
+Mary znajdzie tam miejsce.
+
+— Co się pan tak zamyślił? — doszło do mnie pytanie Halinki.
+
+Ocknąłem się z zamyślenia:
+
+— Czy nie mogłaby pani zaprosić mnie na bal gałganiarzy? Skorzystam
+z okazji, żeby pokręcić się po ośrodku. Może trafię na ślad psa
+nadleśniczego?
+
+Panna Halinka skinęła głową:
+
+— Zgoda. Zapraszam pana. Ale ja już domyślam się, gdzie jest ten pies.
+U Purtaka, w jego domku.
+
+— Co też pani mówi? Naprawdę?
+
+— A tak. Dziś po obiedzie Purtak wziął ze stołówki miskę z resztkami
+jedzenia i zaniósł ją do swego domku. A trzeba panu wiedzieć, że on ma
+domek nieco na osobności, ogrodzony żywopłotem. Gdy wrócił do swego
+biura, zakradłam się tam i starałam się zajrzeć do jego pokoju przez
+okno. Niestety, nic nie widziałam, bo w oknie są bardzo gęste
+firanki. Usłyszały mnie psy i zaczęły szczekać.
+
+— Psy?!
+
+— No tak. Purtak ma jamniczkę. Otóż dawniej ta jamniczka biegała po
+całym ośrodku, a teraz jest zamknięta w jego domku. To właśnie wydało
+mi się podejrzane i dlatego tam poszłam. Nie omyliłam się.
+Usłyszałam szczekanie dwóch psów. On trzyma swoją jamniczkę w domu,
+bo wraz z nią ukrywa psa nadleśniczego.
+
+— Wspaniale — szepnąłem — pani jest nadzwyczajnym detektywem.
+
+— Tak pan sądzi? — ucieszyła się.
+
+— Dziś wieczorem, podczas balu, zakradniemy się pod domek Purtaka i
+upewnimy się, czy to rzeczywiście pies nadleśniczego.
+
+— Jak się pan upewni, skoro nigdy pan nie widział tego psa ani nie
+rozpozna pan jego szczekania? Pan nawet nie wie, jak on się wabi.
+
+— Racja. Ale myślę, że na balu również będzie Krwawa Mary. Ją o to
+poproszę.
+
+— Krwawa Mary? — oburzyła się.
+
+— To przecież córka nadleśniczego. Im zginął ten pies.
+
+Panna Halinka chytrze przymrużyła oko.
+
+— Krwawa Mary należy do jednej paczki z Purtakiem i Pięknym Antonio.
+Jeśli dowie się, że Purtak skradł im psa, pokłócą się. I skończy się
+przyjaźń. A to bardzo dobrze — aż ręce zatarła, taka była zadowolona.
+— Purtak jest przyjacielem Antonia, który na pewno będzie się z nim
+solidaryzował. Krwawa Mary wypadnie więc z ich towarzystwa za to,
+że narobiła Purtakowi kłopotów.
+
+Panna Halinka, zdaje się, lubiła intrygi. Ale mnie ta jej intryga
+była na rękę. Chodziło przecież o odnalezienie psa nadleśniczego.
+
+— Spotkamy się więc na balu gałganiarzy — upewniłem się, ściskając
+na pożegnanie dłoń Haliny.
+
+— Tak. Proszę oczywiście zabrać odpowiedni strój — uśmiechnęła się do
+mnie.
+
+Wróciłem do swojego stolika. A w tym czasie Krwawa Mary pożegnała
+paczkę Purtaka i wróciła do swych zajęć na zapleczu. Piękny Antonio i
+jego przyjaciele zapłacili za kawę. Nosek zabrał pudło z ciastkami i
+cała trójka skierowała się do wyjścia.
+
+Piękny Antonio na krótką chwilę zatrzymał się przy stoliku Elisabeth.
+
+— Jedziesz do ośrodka, czy zostajesz tutaj? — zapytał.
+
+— Oczywiście zostaję. Bądź tak uprzejmy i przynieś mi z samochodu
+mój neseser.
+
+Roześmiał się bezczelnie:
+
+— O nie, moja droga. Zgłoś się po niego do ośrodka, gdzie czeka na
+ciebie twój domek campingowy. I przestań robić minę wielkiej damy.
+
+W tej chwili gotów byłem zerwać się ze swego miejsca i zażądać, aby
+przyniósł Elisabeth jej neseser. Ale powstrzymałem się. Przecież nie
+znalem młodej damy. Nie upoważniła mnie do takiego kroku. Nie znałem
+w ogóle tych ludzi i nie miałem najmniejszego prawa wtrącać się w ich
+sprawy.
+
+Opuszczając kawiarnię Piękny Antonio zauważył Halinę.
+
+— O, jeszcze jedna znajoma — stwierdził głośno. — Może chcesz jechać
+do ośrodka? Pojedziemy moim nowym wozem. Chodź z nami, Halinka.
+Cieszę się bardzo, że cię tu spotkałem.
+
+Zrobił to specjalnie, aby Elisabeth zrozumiała, że on zna naprawdę
+mnóstwo dziewcząt, które nie są tak obraźliwe jak ona.
+
+Halina wstała od stolika i dołączyła się do towarzystwa. Widziałem
+przez okno, jak wsiadali do passata i odjechali śmiejąc się z czegoś.
+Może z Elisabeth, która pozostała w kawiarni? Ta dziewczyna
+znalazła się rzeczywiście w trudnej sytuacji. Autobus do Warszawy
+już odszedł. Piękny Antonio zatrzymał jej neseser, w którym być
+może miała nie tylko swoje osobiste rzeczy, ale i pieniądze.
+
+Serce zabiło mi bardzo mocno. Oto miałem wspaniałą szansę, aby poznać
+młodą damę. Ale jak to zrobić, żeby jej nie urazić? Czy wypadało
+podejść do jej stolika i zaofiarować swoją bezinteresowną pomoc? Jak
+na takie postępowanie reagują prawdziwe lady?
+
+Pomyślałem, że prawdziwe damy cechuje chyba rozsądek. Nie obrazi się
+na mnie, bo nie jest gęsią czy głupią kozą. Prawdziwa dama zawsze
+zachowuje się właściwie, czyli rozsądnie.
+
+Odważnie więc stanąłem przy jej stoliku i skłoniwszy się grzecznie
+powiedziałem:
+
+— Pani wybaczy, ale mimo woli byłem świadkiem pani konfliktu z jej
+znajomym. Wiem, że pozostała pani tu w dość kłopotliwej sytuacji.
+Proszę nie brać mi za złe, że gotów jestem zaofiarować swoją
+bezinteresowną pomoc.
+
+— Ach tak — zarumieniła się jakby zawstydzona świadomością, że wiem
+o jej kłopotach.
+
+— Autobus do Warszawy będzie dopiero jutro. W leśniczówce, gdzie
+mieszkam, są wolne pokoje.
+
+Podniosła na mnie swoje duże niebieskie oczy.
+
+— Nie wiem, czy mam prawo wykorzystywać pańską uprzejmość. Ale
+rzeczywiście nie widzę innego wyjścia, jak tylko przenocować tutaj i
+jutro odjechać do Warszawy.
+
+— W takim razie podwiozę panią do leśniczówki, gdzie załatwi pani
+nocleg. Możemy to zrobić zaraz.
+
+— No tak, naturalnie — z roztargnieniem skinęła głową, ciągle
+spoglądając na mnie uważnie, jakby jeszcze zastanawiając się, czy
+wypada przyjąć moją pomoc.
+
+Ale rozsądek zwyciężył.
+
+— Dziękuję panu — powiedziała i poprosiła kelnerkę, aby przyjęła od
+niej pieniądze za kawę.
+
+Zaprowadziłem Elisabeth do wehikułu, otworzyłem drzwiczki.
+Jednocześnie pilnie obserwowałem jej twarz, oczekując, że pojawi
+się na niej wyraz niechęci, bo mój wehikuł przypominał odrapane
+czółno na kółkach. Ale ona usiadła w wehikule z taką miną, jakby to
+był mercedes.
+
+— Pani wybaczy, że jeżdżę takim śmiesznym pojazdem — tłumaczyłem —
+ale, niestety, nie stać mnie na inny. A poza tym to bardzo dobry wehikuł.
+
+— Rozumiem — uprzejmie kiwnęła głową i ucięła rozmowę na ten temat.
+
+Nic nie wskazywało na to, że ma ochotę słuchać moich zwierzeń o
+samochodzie. Zobowiązałem się zawieźć ją do leśniczówki i
+czekała, aż to zrobię. Robiła wrażenie, że nie oczekuje, abym się
+jej przedstawił, ani sama nie zamierza tego uczynić. Uraziło mnie to
+trochę, bo byłem przyzwyczajony do łatwego zawierania znajomości.
+Piękny Antonio ma racją — pomyślałem — to zapewne sopel lodu.
+
+W zupełnym milczeniu, już nie zabierając głosu, zawiozłem lady do
+leśniczówki i zaprezentowałem ją żonie leśniczego, która
+zaprowadziła ją do wolnego pokoju. Młoda dama podziękowała mi
+grzecznie za okazaną jej pomoc, poza tym oświadczyła, że nigdy mi nie
+zapomni wyświadczonej uprzejmości. Jej ton dawał mi jednak do
+zrozumienia, że naszą znajomość uważa za skończoną, a w każdym
+razie nie pragnie jej kontynuować. I wymówiwszy się zmęczeniem,
+natychmiast zniknęła w swoim pokoju, który zresztą sąsiadował z moim.
+
+Wyznaję, że i mnie przeszła ochota na kontynuowanie znajomości z
+„prawdziwą lady”.
+
+Sopel lodu, kawałek drewna, manekin — określałem ją w myślach. Moja
+męska próżność została urażona. Spodziewałem się przynajmniej, że
+po tym, co dla niej zrobiłem, okaże mi trochę zainteresowania. Ale
+cóż, to była może naprawdę prawdziwa dama, a takie przyjmują każdą
+grzeczność za coś naturalnego i oczywistego. Z goryczą pomyślałem,
+że być może tak samo wobec mnie postąpiłaby słynna piękność sprzed
+lat, Anna Orzelska z portretu w Nieborowie. I postanowiłem, że po
+powrocie do domu zdejmę ze ściany fotografię jej portretu.
+
+Znowu pożyczyłem łódkę od leśniczego i obmyślając plan
+postępowania na balu, powiosłowałem do wigwamu Winnetou, aby wziąć
+udział w wykopaniu topora wojennego przeciw Purtakowi.
+
+Ale zanim to się stało, Winnetou pokazał mi swoje szkice do
+ilustracji nowego wydania książek Karola Maya. Zobaczyłem
+straszliwe postacie czerwonoskórych i białych rabusiów, Winnetou
+i Old Surehanda oraz innych znakomitych westmanów.
+
+Potem, gdy dzięki rysunkom wprowadziłem się w odpowiedni nastrój,
+Winnetou i Milczący Wilk sięgnęli do szafy w ścianie i wyjęli z niej
+indiańskie stroje. Przebrali się w nie, twarze pomalowali sobie na
+kolor wojenny.
+
+Dla mnie wynaleźli oryginalne sombrero, zamszową bluzę z mnóstwem
+kieszeni i jedwabną apaszkę pod szyję. Wyglądałem w tym jak król
+cowbojów.
+
+— To mój podarunek dla bladej twarzy zwanej greenhornem — oświadczył
+mi Winnetou. — Przyda ci się na balu gałganiarzy.
+
+— Świetnie — ucieszyłem się — zrobię sobie maskę z pończochy i będę
+występował jako „Zorro-jeździec w masce”.
+
+Następnie Winnetou i Milczący Wilk podsunęli ławę do kominka, na
+którym paliły się brzozowe polana, i usiedli na niej. Mnie wskazali
+zydel.
+
+— Czy blada twarz imieniem Pan Samochodzik, a przeze mnie zwana
+greenhornem, pragnie poddać się egzaminowi i stać się członkiem
+plemienia ludzi miłujących przyrodę? — zapytał Winnetou.
+
+Zrobiłem w myślach rachunek sumienia. Przyrodą interesowałem się
+od najwcześniejszego dzieciństwa. Wiedziałem, jak się zachować w
+lesie, w górach, nad wodami. Znałem przepisy o ochronie środowiska
+naturalnego.
+
+— Tak — odparłem po chwili zastanowienia.
+
+Winnetou i Milczący Wilk wymienili między sobą spojrzenia. Zapewne
+porozumiewali się co do kolejności pytań.
+
+— Nie wystarczy kochać przyrodę. Ją trzeba także chronić — rzekł
+Milczący Wilk. — A więc pierwszy warunek wstępny: czy blada twarz
+jest członkiem Ligi Ochrony Przyrody?
+
+— Tak. Oto moja legitymacja — sięgnąłem do portfela i podałem
+legitymację.
+
+— Dobrze. Jakie gatunki drzew podlegają ścisłej ochronie? — zapytał
+Winnetou.
+
+— Cis. Limba. Brzoza ojcowska. Brzęk. Jarząb szwedzki.
+
+— A jakie rośliny zielne?
+
+— Paproć, widłaki, pełnik, orlik pospolity, tojad, sasanka, zawilec,
+miłek, rosiczka, kotewka, dyptam, mikołajek nadmorski, goryczki,
+szarotka, arnika, dziewięćsił, pajęcznica, lilia złotogłów...
+
+— Dosyć. Słyszę, że blada twarz zna rośliny chronione. A krzewy i
+krzewinki?
+
+Zacząłem wymieniać:
+
+— Kosodrzewina, wiśnia karłowata, wawrzynek wilcze łyko, wawrzynek
+główkowy, kłokoczka południowa, bluszcz, różanecznik żółty,
+wiciokrzew pomorski...
+
+— W porządku — skinął głową Milczący Wilk. — A teraz następne
+pytanie: jakie zwierzęta podlegają ścisłej ochronie?
+
+— Jeż, wszystkie gatunki ryjówkowatych, kret, nietoperz, zając
+bielak, świstak, bóbr, pilchowate, niedźwiedź, gronostaj, łasica,
+łaska, norka europejska, kuna domowa, żbik, żubr, kozica.
+
+— Blada twarz mówi słusznie — ucieszył się Winnetou. — A płazy?
+
+— Salamandra, kumak nizinny i kumak górski, traszki, grzebiuszka
+ziemna, rzekotka drzewna, ropucha paskówka...
+
+— A gady?
+
+— Żółw błotny, jaszczurka zwinka, jaszczurka żyworodka, padalec
+zwyczajny, wąż Eskulapa, gniewosz plamisty, zaskroniec zwyczajny.
+
+Winnetou i Milczący Wilk powstali ze swych miejsc.
+
+— Blada twarz imieniem Pan Samochodzik — rzekł uroczyście Winnetou
+— od tej chwili przestała być bladą twarzą. Czy Milczący Wilk widzi
+potrzebę, aby pytać ją jeszcze, jak powinien człowiek zachowywać
+się w lesie lub nad wodą?
+
+— Nie — odparł Milczący Wilk — on wie to wszystko. Dlatego wypalimy z
+nim fajkę pokoju i uczynimy go swoim bratem.
+
+— Nasz nowy brat — powiedział o mnie Winnetou — okazał rozwagę i
+mądrość godną wielkiego wojownika. Dlatego nie będziemy więcej
+nazywać go greenhornem. Czy nasz nowy brat zgadza się wraz z Winnetou
+i Milczącym Wilkiem zasiąść przy jednym ognisku i wypalić z nimi
+fajkę pokoju?
+
+— Będę tym zaszczycony.
+
+— Imię naszego brata brzmi Tomasz. Nosi on przezwisko Pan
+Samochodzik, ale przypomina to śmierdzące spalinami maszyny. Nasz
+brat, jak już powiedziałem, jest mądry i rozważny jak sowa. Niech mi
+będzie wolno nazwać go Szarą Sową. Winnetou ma przeczucie że imię to
+stanie się wkrótce sławne nad mazurskimi jeziorami. Przy
+wieczornych ogniskach będą o nim opowiadać harcerze i myśliwi,
+żeglarze i wędkarze. Howgh.
+
+Winnetou zdjął ze ściany wiszącą na gwoździu długą fajkę, ozdobioną
+piórami. Napełnił ją tytoniem o nazwie amfora, zapalił, wydmuchał
+dym ku niebu i ku ziemi, a potem na cztery strony świata. Następnie
+podał fajkę mnie, a ja postąpiwszy podobnie, podałem ją Milczącemu
+Wilkowi.
+
+— Niech mi będzie wolno — rzekł Winnetou — zwać Szarą Sowę swoim
+bratem. A Szara Sowa niechaj uważa Winnetou za swego brata. Mój wigwam
+jest twoim wigwamem, a moje myśli nie będą tajemnicą dla Szarej Sowy.
+
+Te same słowa usłyszałem i od Milczącego Wilka. A wtedy powiedziałem:
+
+— Szara Sowa jest tylko przelotnym ptakiem nad tym pięknym jeziorem.
+Przybył tu, aby bronić piękna tego zakątka przeciw zaborczym planom
+bladej twarzy o nazwisku Purtak. Mój wigwam pozostał daleko stąd, aż
+w Warszawie. Lecz Winnetou i Milczący Wilk niech wiedzą, że jego
+wigwam jest także ich wigwamem, a myśli Szarej Sowy nie będą dla nich
+tajemnicą. Szara Sowa ma przed sobą dwa tygodnie, które postanowił
+spędzić w Złotym Rogu. Swoje ramię oddaje do pomocy Winnetou wiedząc,
+że wykorzysta on je w dobrej sprawie ochrony przyrody.
+
+A gdy wypowiedziałem te słowa, Winnetou wziął z domu szpadel i
+skinął na nas, abyśmy wyszli z nim na dwór. Kilkoma ruchami szpadla
+odsunął ziemię obok małego krzaka dzikiego bzu i wyjął owinięty w
+natłuszczony papier — ogromny indiański topór. Ujął go w rękę,
+zamachnął się nim parę razy i przemówił:
+
+— Blade twarze z ośrodka wczasowego dowiedzą się tej nocy, że
+przyroda ma także swoich obrońców. Winnetou, Milczący Wilk i Szara
+Sowa dopiszą dziś nowy rozdział do kroniki swoich czynów. Nie
+pozwolimy, aby nasze jezioro stało się śmierdzącym bajorem, które
+omijać będzie dzikie ptactwo, a zatrute ryby ukażą swoje brzuchy. Oto
+jest nasz topór wojenny. Niech myśl o nim spędza sen z powiek bladym
+twarzom z ośrodka wczasowego i wszystkim tym, którzy niszczą
+naturalne środowisko człowieka. Blade twarze chcą posiąść te tereny
+za pomocą gwałtu, przekupstwa, intryg i fałszywych oskarżeń. Ale
+wszystkie ich knowania przetnie ostrze tego topora. Howgh.
+
+To mówiąc Winnetou uderzył toporem w jedną z odrośli krzaka bzu i
+przeciął je jak zapałkę. A później mówił dalej:
+
+— Przysięgam, że nie spocznę, nie zaznam spokojnego snu ani nie
+najem się do syta, dopóki nad tym jeziorem nie zapanuje cisza.
+Wypędzimy stąd śmierdzące motorówki, zmusimy do milczenia
+krzyczące usta gigantofonów. Kto będzie chciał przebywać nad
+jeziorem, będzie musiał szanować prawa przyrody.
+
+— Howgh — rzekł Milczący Wilk.
+
+— Howgh — powiedziałem i ja, Szara Sowa. I dodałem: — Blada twarz
+nazwiskiem Purtak musi doznać stokrotnych cierpień przy palu
+męczeństwa. Nie żądam jego krwi. Męka zawiedzionych ambicji jest
+niekiedy gorsza od mąk fizycznych. Purtak odejdzie stąd w niesławie,
+a cóż może być gorszego dla mężczyzny?
+
+Usłyszeliśmy skoczną muzykę gigantofonów na drugim brzegu. Głos
+niosły wody jeziora, odbijał go i zwielokrotniał las na naszej
+stronie. W ośrodku wczasowym rozpoczynała się zabawa.
+
+Winnetou wyniósł na podwórko zrobiony ze skóry bęben wojenny.
+Przykucnął i zaczął w niego uderzać dłońmi. Usłyszałem rytm
+wojennego bębna Irokezów, który popłynął przez wodę w stronę ośrodka
+wczasowego i musiał tam być słyszalny mimo wrzaskliwej muzyki z
+gigantofonów.
+
+I ja również, wiosłując do leśniczówki, długo słyszałem warkot
+bębna. Rytm zwiastujący wojnę dochodził mych uszu jeszcze i wówczas,
+gdy dobiłem do przystani w leśniczówce i wyciągając na brzeg łódkę
+ujrzałem siedzącą na leżaku lady Elisabeth.
+
+— Och, jaki piękny ma pan ubiór — raczyła zauważyć młoda dama. — A czy
+nie wie pan, któż to tak bębni w lesie przez cały wieczór?
+
+— To mój przyjaciel Winnetou ogłasza całemu światu, że wstąpił na
+ścieżkę wojenną.
+
+— Winnetou? — zdziwiła się lekko — zdaje mi się, że znam tę osobę. Ale
+raczej z literatury.
+
+— Słusznie, milady — rzekłem, zdejmując kapelusz i kłaniając się z
+największą galanterią — w istocie rzeczy, Winnetou jest postacią
+literacką. Ale w tej okolicy zamieszkał pewien człowiek, który
+zbudował wigwam i stara się tu żyć na sposób indiański. On to
+przybrał sobie imię Winnetou. I on to właśnie uderza w bęben.
+
+— Dlaczego to robi? Czyżby nie lubił ciszy?
+
+— A słyszy pani muzykę z ośrodka wczasowego? To ich gigantofony
+zakłócają ciszę nad jeziorem. Ich motorówka hałasuje bez przerwy
+na wodzie, wypłasza ptactwo i brudzi wodę. Kierownik Purtak, który
+został pani dziś przedstawiony, chce za pomocą najróżniejszych
+intryg stać się panem całego jeziora i rozbudować ośrodek. To właśnie
+przeciw jego knowaniem swój topór wojenny wykopał Winnetou.
+
+— Rozumiem, bawicie się, panowie, w Indian. Zapewne w
+dzieciństwie mieliście zbyt surowych rodziców — stwierdziła lady i
+jak przystało na bardzo wytworną osobę, znowu nie okazała większego
+zainteresowania tematem.
+
+O czym z nią rozmawiać? Chyba tylko o pogodzie — pomyślałem,
+wspominając książki o angielskich lady, gdzie temat pogody bywał
+zawsze mile widziany. A przecież mógłbym jej powiedzieć, że to może
+dzięki takim jak Winnetou i Milczący Wilk jezioro w Złotym Rogu
+uniknie zagłady swego życia biologicznego i stanie się oazą spokoju
+i prawdziwego wypoczynku.
+
+Jak rozkruszyć ten sopel lodu? — zastanawiałem się.
+
+Wyjąłem z kieszeni przygotowaną u Winnetou pończochę z dziurami
+na nos, usta i oczy, naciągnąłem ją na twarz i zawołałem do lady,
+udając zbira:
+
+— U hu hu...
+
+Nareszcie jakby nikły uśmiech pojawił się na jej ustach.
+
+— Pan jest bardzo wesołym człowiekiem — stwierdziła. — Czy wybiera
+się pan na bal maskowy?
+
+— Tak. Dziś wieczorem w ośrodku wczasowym jest bal gałganiarzy.
+
+Uśmiech pierzchnął natychmiast z jej ust.
+
+— Ach, tak — szepnęła i zamyśliła się.
+
+Poszedłem do swego pokoju i kończyłem ostatnie przygotowania do
+wyjścia, gdy ktoś zapukał do moich drzwi.
+
+— Milady?
+
+— Przepraszam pana — odezwała się nieśmiało, z wyrazem
+zażenowania na ładnej buzi. — Ośmielam się jednak zapytać, czy nie
+mógłby pan wziąć mnie ze sobą do ośrodka wczasowego. Jak panu wiadomo,
+zabrano tam mój neseser. Mam w nim przybory toaletowe, szlafrok,
+nocną koszulę — zarumieniła się przy tych słowach, jakby noszenie
+nocnych koszul było czymś nad wyraz wstydliwym i niestosownym, a w
+każdym razie nie należało o tym mówić w towarzystwie mężczyzny.
+
+— I sądzi pani, że Piękny Antonio bez żadnych oporów wyda pani neseser?
+
+— Och, użyję podstępu. Powiem mu, że zdecydowałam się pozostać w
+ośrodku, zażądam domku i nesesera. On zaprowadzi mnie do domku i da
+neseser, a ja zaniosę go do pana samochodu. O ile, rzecz jasna, da mi
+pan klucze od wozu i pojedzie pan tam samochodem. Potem powrócę tu
+razem z panem. I neseserem.
+
+— O, milady! — zawołałem z udanym zdumieniem — przenigdy nie
+sądziłbym, że stać panią na podobne podstępy. Choć pomysł
+oczywiście jest bardzo dobry.
+
+— Czy rzeczywiście postąpię bardzo niestosownie? — zakłopotała
+się. — Ale i ja zostałam tutaj zwabiona podstępem. Wydaje mi się, że
+winnam panu pewne wyjaśnienia w związku z tą sprawą. Otóż Piękny
+Antonio jest moim znajomym. Przedwczoraj spotkałam go na ulicy i
+powiedziałam mu, że niespodziewanie otrzymałam urlop, a nie mam
+załatwionych wczasów. Oświadczył mi, że on jedzie do swego
+przyjaciela, który prowadzi ośrodek wczasowy, i znajdzie się tam
+dla mnie domek campingowy. Zgodziłam się. A potem okazało się, że
+mam być damą do towarzystwa dla kierownika.
+
+— Nie spodobał się pani?
+
+— Nie odpowiada mi taka rola.
+
+— Rozumiem. Ale okolice Złotego Rogu chyba są bardzo ładne, prawda?
+
+— Tak. Podoba mi się tutaj. Po raz pierwszy znalazłam się na Mazurach.
+
+— Więc może pani tu pozostanie?
+
+— W ośrodku wczasowym? — wyraz wstrętu pojawił się na jej twarzy.
+
+— Nie. U leśniczego. Na złość Pięknemu Antonio i Purtakowi.
+
+— Nie zależy mi na tym, aby komuś robić na złość — rzekła ta wytworna
+osóbka.
+
+ 
+
+------------------------------------------------------------------------
+
+
+    ROZDZIAŁ SIÓDMY [top] <#toc>
+
+NA BALU GAŁGANIARZY • LADY WRACA DO NIEWOLI • TAJEMNICA DOMKU
+CAMPINGOWEGO • POJAWIENIE SIĘ CZERWONOSKÓRYCH • KTO ROZPOZNA PSA? • CZY
+MOŻNA ZAUFAĆ KRWAWEJ MARY? • SEKRETARKA KRZYŻUJE NASZE PLANY • LADY
+ELISABETH I LADY MAKBET • MAM OSTRY START • PODEJRZLIWOŚĆ PURTAKA •
+PODWÓJNY JĘZYK SKWAW
+
+ 
+
+Zaparkowałem wehikuł przed bramą ośrodka wczasowego, wręczyłem
+milady klucze od mojego samochodu. Wąsaty portier wpuścił nas bez
+przepustek, ponieważ z okazji balu zaproszono wiele osób ze Złotego
+Rogu.
+
+Zapadł już zmierzch, w ośrodku paliły się jarzeniowe lampy,
+rozrzucające wokoło swoje trupie światło. Gigantofony ryczały
+melodię tanga milonga.
+
+Bal, a raczej zabawa taneczna, odbywał się w stołówce, mieszczącej
+się w długim baraku, jednym z tych szpetnych budynków, którymi
+upstrzono brzeg przepięknego jeziora. Przez otwarte okna widać było
+tańczące pary. Prawie wszyscy goście byli przebrani — nosili zawoje
+z ręczników na głowach, fezy, burnusy z prześcieradeł. Najwięcej
+było, rzecz jasna, przeróżnych piratów oraz Cyganek w kolorowych
+bluzkach i przydługich sukienkach. Zobaczyłem przez okno Krwawą
+Mary tańczącą z Purtakiem, była w stroju myśliwskim — na głowie
+miała kapelusik z piórkiem, Purtak miał na twarzy wąską maseczkę.
+
+Podobnie wąską, wytworną, czarną maseczkę nosił i Piękny Antonio.
+O, jakże rozpromienił się na widok Elisabeth. Potem zmarszczył
+groźnie brwi, zobaczywszy, że przybywa w męskim towarzystwie Zorra.
+
+— Widzę, że poszłaś po rozum do głowy — powiedział do lady. — A kim
+jest ten pan?
+
+— Jestem Hulot — przedstawiłem się.
+
+Ale on chyba już zapomniał o rozmowie przed kawiarnią, bo moje
+nazwisko przyjął jako prawdziwe.
+
+— Miło mi niezmiernie, panie Hulot — rzekł z fałszywą grzecznością. —
+Mam nadzieję, że nie znajdę w panu przeciwnika, który zechce odebrać
+mi moją brankę. Bo trzeba panu wiedzieć, że pani Elisabeth została
+wzięta w jasyr.
+
+— Ten pan — rzekła mu Elisabeth, skłaniając głowę w moim kierunku —
+po prostu podwiózł mnie tutaj z wioski. A teraz, Antonio, zaprowadź
+mnie do mojego domku i daj mi mój neseser. Chciałabym się przebrać i
+przyjść także na bal.
+
+— Tak, tak, oczywiście — zgodził się Antonio. Ujął pod rękę
+Elisabeth i poprowadził ją do długiego rzędu kolorowych budek, które
+nazwano domkami campingowymi.
+
+W drzwiach sali tanecznej natknąłem się na Halinę. Przebrana była
+za Cygankę, miała kolorową bluzkę i duże kółka-klipsy przyczepione
+do uszu. Na włosach nosiła barwną, pstrokatą chusteczkę. Patrzyła w
+ślad za Antoniem i Elisabeth, odchodzącymi alejką między domkami.
+
+— To pan przyprowadził tu tę lalę z Warszawy? — burknęła niechętnie.
+
+— Tak. Ale ona nie chce tu zostać. Powiem pani w tajemnicy, że
+wynajęła już pokój w leśniczówce, a teraz przyszła po neseser,
+którego Antonio nie chciał jej oddać. Ona nie stanie pani na drodze
+do Antonia.
+
+— To dobrze. Starczy mi Krwawej Mary — rzekła ze złością. — A teraz
+chodźmy się bawić. Jeszcze chyba za wcześnie, aby zakraść się do domku
+Purtaka.
+
+Zatańczyłem z Haliną dwa tańce — co sprawiło mi zresztą dużą
+przyjemność, ponieważ lubię tańczyć, a Halina była dobrą tancerką —
+gdy na sali zjawił się Piękny Antonio. Był sam, zapewne Elizabeth
+powiedziała mu. że zamierza się przebrać i kazała mu wrócić na
+zabawę. Antonio podszedł zaraz do Purtaka, bawiącego się z Krwawą
+Mary, zatrzymał ich i coś im mówił z ożywieniem. Purtak śmiał się
+bardzo głośno, przypuszczać mogłem, że Antonio opowiadał mu o
+powrocie Elisabeth.
